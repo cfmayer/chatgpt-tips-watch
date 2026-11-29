@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-11-28T05:09:43-07:00",
+ "last_run": "2026-11-29T05:08:17-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -116,6 +116,14 @@
    "at": "2026-11-28T05:09:43-07:00",
    "edition": "2026-11-28",
    "window": "2026-11-27/2026-11-28",
+   "tips_added": 3,
+   "sources_added": 1,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-11-29T05:08:17-07:00",
+   "edition": "2026-11-29",
+   "window": "2026-11-28/2026-11-29",
    "tips_added": 3,
    "sources_added": 1,
    "source_summaries_updated": 0
@@ -2329,6 +2337,90 @@
    "source_id": "x-2126372238853112227",
    "added_at": "2026-11-28T05:09:43-07:00",
    "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126949833424707721",
+   "posted_at": "2026-11-29T08:02:11Z",
+   "author": "reach_vb",
+   "date": "2026-11-29",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Build a code-first three.js game with Astra plus reusable skills",
+   "tip": "@MengTo ran GPT-6.2 Astra for 3 days on a three.js cyberpunk driving game where every car and the whole city are code; the characters are the only 3D models he generated (in Tripo 3D). He published the three agent skills he used: image-to-3d-character (characters), model-procedural-3d-cars (cars) and build-retrofuturistic-3d-worlds (worlds).",
+   "source_type": "post",
+   "tags": [
+    "astra",
+    "three.js",
+    "agent skills",
+    "game development"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2126949833424707721",
+   "credit": "Post by @MengTo, shared by @reach_vb",
+   "related_urls": [
+    "https://x.com/MengTo/status/2126904192682033293",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/image-to-3d-character",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/model-procedural-3d-cars",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/build-retrofuturistic-3d-worlds"
+   ],
+   "source_id": "x-2126949833424707721",
+   "added_at": "2026-11-29T05:08:17-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126949833424707721-2",
+   "posted_at": "2026-11-29T08:02:11Z",
+   "author": "reach_vb",
+   "date": "2026-11-29",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Lock a character's multiview sheet before generating the 3D model",
+   "tip": "The characters skill makes a full-body neutral A-pose reference with the same camera, scale, clothes and lighting for front, left, back and right, then traces one asymmetric detail all the way around; if a zip switches sides or the hood disappears at the back, fix the sheet before spending on a mesh. Only then generate a textured Tripo master, inspect it through 360 degrees, and rig it with Tripo's humanoid rig and Idle preset as a skinned GLB.",
+   "source_type": "post",
+   "tags": [
+    "agent skills",
+    "tripo",
+    "3d characters",
+    "rigging"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2126949833424707721",
+   "credit": "Post by @MengTo, shared by @reach_vb",
+   "related_urls": [
+    "https://x.com/MengTo/status/2126904192682033293",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/image-to-3d-character",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/model-procedural-3d-cars",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/build-retrofuturistic-3d-worlds"
+   ],
+   "source_id": "x-2126949833424707721",
+   "added_at": "2026-11-29T05:08:17-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126949833424707721-3",
+   "posted_at": "2026-11-29T08:02:11Z",
+   "author": "reach_vb",
+   "date": "2026-11-29",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Model game cars in Three.js from measured hard points",
+   "tip": "The cars skill builds the fleet directly in Three.js from front, side and rear references instead of generated meshes. Work in metres with +Y up and +Z toward the nose, and record overall length, track, both axle centers, tire radius and width, rocker height, windshield base and roof peak before forming panels; give each car its own wheelbase, overhangs and roofline so paint is the last thing that tells them apart.",
+   "source_type": "post",
+   "tags": [
+    "agent skills",
+    "three.js",
+    "procedural modeling",
+    "cars"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2126949833424707721",
+   "credit": "Post by @MengTo, shared by @reach_vb",
+   "related_urls": [
+    "https://x.com/MengTo/status/2126904192682033293",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/image-to-3d-character",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/model-procedural-3d-cars",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/build-retrofuturistic-3d-worlds"
+   ],
+   "source_id": "x-2126949833424707721",
+   "added_at": "2026-11-29T05:08:17-07:00",
+   "edition": "2026-11-29"
   }
  ],
  "sources": [
@@ -2918,6 +3010,16 @@
    "date": "2026-11-27",
    "added_at": "2026-11-28T05:09:43-07:00",
    "edition": "2026-11-28"
+  },
+  {
+   "type": "post",
+   "title": "GPT-6.2 Astra for 3D & game development (MengTo's three.js driving game and skills)",
+   "id": "x-2126949833424707721",
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2126949833424707721",
+   "date": "2026-11-29",
+   "added_at": "2026-11-29T05:08:17-07:00",
+   "edition": "2026-11-29"
   }
  ],
  "schema_version": 2

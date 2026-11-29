@@ -5,8 +5,21 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-11-28T05:09:43-07:00</updated>
+  <updated>2026-11-29T05:08:17-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Models › 3D &amp; game workflows: GPT-6.2 Astra for 3D &amp; game development (MengTo&#x27;s three.js driving game and skills)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126949833424707721"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2126949833424707721"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126949833424707721</id>
+    <published>2026-11-29T08:02:11Z</published>
+    <updated>2026-11-29T05:08:17-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>• Build a code-first three.js game with Astra plus reusable skills: @MengTo ran GPT-6.2 Astra for 3 days on a three.js cyberpunk driving game where every car and the whole city are code; the characters are the only 3D models he generated (in Tripo 3D). He published the three agent skills he used: image-to-3d-character (characters), model-procedural-3d-cars (cars) and build-retrofuturistic-3d-worlds (worlds).
+• Lock a character&#x27;s multiview sheet before generating the 3D model: The characters skill makes a full-body neutral A-pose reference with the same camera, scale, clothes and lighting for front, left, back and right, then traces one asymmetric detail all the way around; if a zip switches sides or the hood disappears at the back, fix the sheet before spending on a mesh. Only then generate a textured Tripo master, inspect it through 360 degrees, and rig it with Tripo&#x27;s humanoid rig and Idle preset as a skinned GLB.
+• Model game cars in Three.js from measured hard points: The cars skill builds the fleet directly in Three.js from front, side and rear references instead of generated meshes. Work in metres with +Y up and +Z toward the nose, and record overall length, track, both axle centers, tire radius and width, rocker height, windshield base and roof peak before forming panels; give each car its own wheelbase, overhangs and roofline so paint is the last thing that tells them apart. (Source: https://x.com/reach_vb/status/2126949833424707721)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Sites: Giving Websites a Voice with Codex (merch store you can talk to)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126372238853112227"/>
