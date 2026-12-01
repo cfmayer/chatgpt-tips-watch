@@ -5,8 +5,62 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-11-29T05:08:17-07:00</updated>
+  <updated>2026-12-01T05:12:55-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Dots: Giving dots a head start with Custom Instructions</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127663526978400517"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2127663526978400517"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127663526978400517</id>
+    <published>2026-12-01T07:18:09Z</published>
+    <updated>2026-12-01T05:12:55-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Have Codex draft your dot&#x27;s Custom Instructions from your Computer History: Custom Instructions give a new dot a head start before it learns your habits (think AGENTS.md for how you work). @gabrielchua asks Codex to refer to his Computer History and draft paste-ready Custom Instructions covering recurring work (trigger, action, what done looks like), responsibilities and follow-ups to track, working preferences, and autonomy (what Dot handles alone, when to bring a draft, when to ask first), prioritizing repeated patterns, flagging tentative inferences and leaving sensitive details out.
+• Let your dot interview you and set its own Custom Instructions: Alternatively, ask your dot to interview you about what you&#x27;d actually like to hand off, then have it set its own Custom Instructions from your answers. (Source: https://x.com/gabrielchua/status/2127663526978400517)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Cloud environments: Codex Cloud: browser and desktop use, Default environment, GitLab</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127535412822659537"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2127535412822659537"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127535412822659537</id>
+    <published>2026-11-30T22:49:04Z</published>
+    <updated>2026-12-01T05:12:55-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>OpenAIDevs demo: starting a Codex Cloud task in the Default environment with no repo, letting it work while the laptop is closed, having it playtest a game in a phone-size browser with computer use (Take over control), reproducing a support ticket from a build and repro steps, and connecting GitLab and saving a new environment.
+• 0:06 Start a Codex Cloud task in the Default environment, no repo needed: To build an idea without setting up a project, open the Work in menu in Codex and choose Cloud &gt; Default environment, then give your prompt (the demo asks for a 2D two-player fighting game). Codex Cloud has its own computer, so it keeps working after you close your laptop.
+• 0:28 Have Codex Cloud playtest what it built in a browser: Codex Cloud can use a browser and desktop to test features. In the demo the prompt &quot;Start the game and open it in the browser at phone size and landscape and playtest a round&quot; makes Codex open an 844 x 390 viewport and play a round; a &quot;Codex has control&quot; bar with a Take over button lets you step in, and results can be watched live or as a recorded artifact. You can also try the app yourself through a private preview link or connect over SSH.
+• 0:51 Reproduce a support ticket with Codex Cloud computer use: For a bug report such as &quot;rematch gets stuck on my phone&quot;, give Codex the customer&#x27;s reported build and repro steps and let it diagnose the problem with computer and browser use.
+• 1:04 Connect GitLab or GitHub and save the setup as a new environment: Codex Cloud now supports GitLab as well as GitHub. In Cloud environment configuration, click Manage under Repositories, add the repo, Save, then use Save as a new environment and name it so you can keep working on the project later. (Source: https://x.com/OpenAIDevs/status/2127535412822659537)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Dots show an emoji while working</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127501855140061519"/>
+    <link rel="related" href="https://x.com/_samirism/status/2127501855140061519"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127501855140061519</id>
+    <published>2026-11-30T20:35:43Z</published>
+    <updated>2026-12-01T05:12:55-07:00</updated>
+    <author><name>@_samirism</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>Short animation of the dot working indicator, where one dot turns into emojis hinting at the current activity.
+• 0:01 Watch the dot&#x27;s emoji to see what it&#x27;s working on: While your dot is working, it now shows an emoji in its working indicator that hints at what it&#x27;s up to. (Source: https://x.com/_samirism/status/2127501855140061519)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Use cases &amp; starter prompts: ChatGPT at four: use cases and starter prompts</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127461001696248298"/>
+    <link rel="related" href="https://x.com/kagigz/status/2127461001696248298"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127461001696248298</id>
+    <published>2026-11-30T17:53:23Z</published>
+    <updated>2026-12-01T05:12:55-07:00</updated>
+    <author><name>@kagigz</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>Birthday video from @kagigz walking through three use cases with starter prompts shown in learn.chatgpt.com mockups (subscriptions with @Finances, tasks from messages with @Computer, meeting prep) and pointing to learn.chatgpt.com/use-cases.
+• 0:00 Find forgotten subscriptions with an @Finances prompt: The starter prompt shown is: &quot;@Finances Find recurring charges across my accounts and flag any subscriptions that increased in price or that I may no longer use.&quot;
+• 0:15 Turn a message thread into finished work with @Computer: In the ChatGPT desktop app, point @Computer at a conversation: &quot;Look at my messages from [person]&quot;, then have it understand the request, complete the task across the apps involved and draft a reply in the same thread, and tell it to pause before anything irreversible, such as placing an order or confirming a booking.
+• 0:27 Prep for a meeting from named sources only: Ask &quot;Help me prepare for [meeting] on [date]&quot; and list the only sources to use: the calendar event, the docs or notes, and optionally Slack channels or threads and a Gmail thread or sender.
+• 0:37 Browse learn.chatgpt.com/use-cases for ready-made prompts: OpenAI&#x27;s use-case library at learn.chatgpt.com/use-cases is searchable (&quot;What do you want to do with ChatGPT or Codex?&quot;) and each use case comes with example prompts to try, such as filling out an expense report, making a custom flyer or revising a slide deck. (Source: https://x.com/kagigz/status/2127461001696248298)</summary>
+  </entry>
   <entry>
     <title>Models › 3D &amp; game workflows: GPT-6.2 Astra for 3D &amp; game development (MengTo&#x27;s three.js driving game and skills)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126949833424707721"/>

@@ -53,6 +53,10 @@
     "hot reload",
     "dictation"
    ]
+  },
+  {
+   "name": "Cloud environments",
+   "keywords": []
   }
  ],
  "ChatGPT features": [
@@ -107,6 +111,10 @@
     "slides",
     "collaborate"
    ]
+  },
+  {
+   "name": "Use cases & starter prompts",
+   "keywords": []
   }
  ],
  "Models": [
