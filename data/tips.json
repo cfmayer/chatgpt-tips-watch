@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-01T05:12:55-07:00",
+ "last_run": "2026-12-02T05:10:55-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -134,6 +134,14 @@
    "window": "2026-11-30T12:09:23Z/2026-12-01T12:10:00Z",
    "tips_added": 11,
    "sources_added": 4,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-02T05:10:55-07:00",
+   "edition": "2026-12-02",
+   "window": "2026-12-01/2026-12-02",
+   "tips_added": 3,
+   "sources_added": 2,
    "source_summaries_updated": 0
   }
  ],
@@ -2677,6 +2685,74 @@
    "source_id": "x-2127461001696248298",
    "added_at": "2026-12-01T05:12:55-07:00",
    "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127968331781341282",
+   "posted_at": "2026-12-02T03:29:20Z",
+   "author": "gabrielchua",
+   "date": "2026-12-01",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Write your dot's Custom Instructions procedurally, by app and time of day",
+   "tip": "@gabrielchua starts his Custom Instructions with how he likes to communicate, then gets procedural with sections per app and per part of the day. Verbatim lines: \"Give copy-ready messages and prompts as one standalone message with no introduction or outro\" (Communication style); \"React with 👀 when looking into a request instead of replying 'on it.'\" (Slack); \"Emails are drafts by default. Do not send an email unless Gabriel explicitly says 'send.'\" (Drafting); \"Look beyond today's meetings: check approaching deadlines, next week's preparation, unanswered requests, dependencies, changed plans and people waiting on Gabriel\" (Morning brief); \"Highlight tomorrow's first commitments and preparation still needed\" (End of each workday).",
+   "source_type": "post",
+   "tags": [
+    "dots",
+    "custom instructions",
+    "procedural",
+    "slack",
+    "gmail",
+    "morning brief"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2127968331781341282",
+   "source_id": "x-2127968331781341282",
+   "added_at": "2026-12-02T05:10:55-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127968331781341282-2",
+   "posted_at": "2026-12-02T03:29:20Z",
+   "author": "gabrielchua",
+   "date": "2026-12-01",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "When your dot gets it wrong, clarify and have it add the rule to its Custom Instructions",
+   "tip": "You often only realise you have a preference when your dot gets it wrong, so use that moment: clarify, then tell it to save the rule. Example: \"By 'reply', I mean save a draft in Gmail unless I say 'send'. Add this to your Custom Instructions.\"",
+   "source_type": "post",
+   "tags": [
+    "dots",
+    "custom instructions",
+    "corrections",
+    "gmail drafts"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2127968331781341282",
+   "source_id": "x-2127968331781341282",
+   "added_at": "2026-12-02T05:10:55-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127908766104621540",
+   "posted_at": "2026-12-01T23:32:39Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-01",
+   "topic": "Codex",
+   "subcategory": "Plugins & design workflows",
+   "title": "Ask the SVG & 3D Design plugin open-ended design questions",
+   "tip": "When you don't know how to improve a design, ask Codex for advice instead of a specific edit. In the demo @craigsdennis asks \"What can we do to make that kangaroo look more ... kangaroo-y?\" and Codex suggests changes to the illustration.",
+   "source_type": "video",
+   "tags": [
+    "codex",
+    "plugin",
+    "svg",
+    "design feedback",
+    "video"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2127908766104621540",
+   "video_timestamp": "2:42",
+   "source_id": "x-2127908766104621540",
+   "credit": "Video with @craigsdennis",
+   "added_at": "2026-12-02T05:10:55-07:00",
+   "edition": "2026-12-02"
   }
  ],
  "sources": [
@@ -3328,6 +3404,30 @@
    "date": "2026-11-30",
    "added_at": "2026-12-01T05:12:55-07:00",
    "edition": "2026-12-01"
+  },
+  {
+   "type": "post",
+   "title": "Two tips for dot Custom Instructions",
+   "id": "x-2127968331781341282",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2127968331781341282",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T05:10:55-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "type": "video",
+   "title": "SVG & 3D Design plugin in Codex (Craig Dennis)",
+   "duration_s": 296,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Same OpenAI video as the YouTube 'Experiment with SVG & 3D Design with the Codex Plugin' (Nov 24 edition), reposted natively by OpenAIDevs: editable SVGs, interactive graphics and Blender 3D models from descriptions and reference images, refined with plain-language prompts. This card adds the open-ended design-advice prompt not covered earlier.",
+   "id": "x-2127908766104621540",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2127908766104621540",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T05:10:55-07:00",
+   "edition": "2026-12-02"
   }
  ],
  "schema_version": 2
