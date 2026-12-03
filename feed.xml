@@ -5,8 +5,72 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-02T05:10:55-07:00</updated>
+  <updated>2026-12-03T05:15:15-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Codex › Cloud environments: The new Codex Cloud</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128285110596207096"/>
+    <link rel="related" href="https://x.com/pvncher/status/2128285110596207096"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128285110596207096</id>
+    <published>2026-12-03T00:28:06Z</published>
+    <updated>2026-12-03T05:15:15-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>• Let Codex Cloud threads use your own machine, and close the laptop: @pvncher: cloud threads running in Codex on your machine can use your local computer&#x27;s environment, and keep working even if it goes offline. @romainhuet, whose post he quotes, says Codex Cloud was rebuilt with plugins, computer use and live previews: &quot;Give it a hard task and close your laptop!&quot; (Source: https://x.com/pvncher/status/2128285110596207096)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Meet max: @reach_vb&#x27;s dot</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128225028382552094"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2128225028382552094"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128225028382552094</id>
+    <published>2026-12-02T20:29:21Z</published>
+    <updated>2026-12-03T05:15:15-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>@reach_vb walks through his dot &quot;max&quot;: scheduling weekly catch-ups from a Slack thread (Slack + Google Calendar plugins), and turning a screenshot of a broken mobile checkout into a Codex fix with a draft PR, tests and a test video (GitHub plugin), plus the admin-setup note for work plans.
+• 0:44 Tag your dot in a Slack thread to hand it a task: @reach_vb&#x27;s dot &quot;max&quot; lives in Slack: he tags it in a thread (&quot;max can you do the same too please&quot;) and it schedules 25-minute weekly catch-ups with teammates he hasn&#x27;t spoken to recently. The dot has the Slack and Google Calendar plugins connected.
+• 1:14 Connect the GitHub plugin so your dot can fix bugs with Codex: The GitHub plugin (&quot;Access repositories, issues, and pull requests&quot;) is marked as required for some dot features such as Codex. With it connected, @reach_vb sends his dot a screenshot of a broken mobile layout and it plans &quot;Investigate the checkout feedback. Prepare a fix and a short test video for my review.&quot;
+• 1:25 Follow a dot&#x27;s coding work as separate tracked tasks: Multi-step coding work shows up as separate tasks below the chat (for example &quot;Fix mobile checkout&quot; and &quot;Investigate related reports&quot;), each tracking the draft PR, passing tests and a test video, and the dot messages a link when the fix is live.
+• 1:42 Workspace admins must set up dots for work first: For work plans, an admin has to enable dots for the workspace. The on-screen note points workspace admins to &quot;Set up dots for work&quot; at learn.chatgpt.com/docs/dots#access. (Source: https://x.com/reach_vb/status/2128225028382552094)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Responses API &amp; reasoning: OpenAI Developers plugin: Responses API migration skill</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128203645791641664"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2128203645791641664"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128203645791641664</id>
+    <published>2026-12-02T19:04:23Z</published>
+    <updated>2026-12-03T05:15:15-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>• Migrate an existing LLM app to the Responses API with the OpenAI Developers plugin: The OpenAI Developers plugin for ChatGPT and Codex now has a built-in skill that migrates existing LLM apps to the OpenAI Responses API. Install the plugin and ask it to migrate your app instead of porting the calls by hand. (Source: https://x.com/OpenAIDevs/status/2128203645791641664)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Andrew Ambrosino on Codex and dots (Every podcast)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128176755274113260"/>
+    <link rel="related" href="https://x.com/danshipper/status/2128176755274113260"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128176755274113260</id>
+    <published>2026-12-02T17:17:32Z</published>
+    <updated>2026-12-03T05:15:15-07:00</updated>
+    <author><name>@danshipper</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>Stage interview at Every&#x27;s Thesis conference: why new models make product features (plan mode, goal mode) obsolete, why dots ship inside ChatGPT and act like coworkers, how the Codex team uses dots for desktop releases, Slack and meeting transcripts, cutting app clutter, and an audience Q&amp;A. Mostly product philosophy; the cards pull out the concrete dot workflows.
+• 10:11 Turn a recurring on-call chore into a dot, like the Codex team&#x27;s releases: The Codex desktop app ships several releases a week; instead of keeping someone on call, the team made release management a dot. Andrew Ambrosino: they ask it things like &quot;We need to get a release out today because this feature is going live. What&#x27;s the status?&quot; and &quot;it does the whole thing now.&quot;
+• 11:32 Watch permissions when you put team dots in Slack: The Codex team runs dots in Slack; Ambrosino warns that team dots raise permission questions: &quot;you don&#x27;t want to exfil somebody&#x27;s Slack private messages about this other person.&quot; Scope what a shared dot can read before adding it to team channels.
+• 12:00 Have your dot read meeting transcripts and flag decisions that need you: Ambrosino: &quot;I have my dot read meeting transcripts and then tell me ... where is there a decision that I should put my finger on, like a 50/50 decision in meetings that I&#x27;m not in.&quot;
+• 21:54 Let your dot triage replies when you ask for feedback on X: When Ambrosino posts asking for feedback or complaints, his dot triages the replies so they don&#x27;t get lost: &quot;those are not going to the trash can, like the dot is triaging that.&quot; (Source: https://x.com/danshipper/status/2128176755274113260)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Dots now in ChatGPT Plus</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128140721911988418"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2128140721911988418"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128140721911988418</id>
+    <published>2026-12-02T14:54:21Z</published>
+    <updated>2026-12-03T05:15:15-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>Short clip: a lock-screen notification from @gabrielchua&#x27;s dot announcing dots in ChatGPT Plus, then a lineup of dot characters, with chatgpt.com/dots on screen.
+• 0:04 Create your dot at chatgpt.com/dots: Dots are now included in ChatGPT Plus worldwide (including the EU and UK). The clip points Plus users to chatgpt.com/dots to set one up. (Source: https://x.com/gabrielchua/status/2128140721911988418)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Dots: Two tips for dot Custom Instructions</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127968331781341282"/>
@@ -692,50 +756,5 @@
     <author><name>@simonw</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• The external sandbox pattern: In the external sandbox pattern, the coding agent runs on your Mac but executes code inside a WebAssembly, QEMU or Apple Container sandbox. The write-up includes a demo for Codex (plus Claude Code and Pi). (Source: https://x.com/simonw/status/2122500307557265651)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Send your dot a reference photo to edit video remotely</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122417421327737077"/>
-    <link rel="related" href="https://x.com/dkundel/status/2122417421327737077"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122417421327737077</id>
-    <published>2026-11-16T19:52:00Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@dkundel</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>The clip shows the finished, edited video (a chef with a blowtorch); it contains no AI tips of its own.
-• Send your dot a reference photo to edit video remotely: He sends an edited photo to his dot, and it color-grades and edits a video on his laptop at the other end of the country. (Source: https://x.com/dkundel/status/2122417421327737077)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Wallet &amp; payments: Let your dot pay with ChatGPT Wallet</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2121283151729496235"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2121283151729496235"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2121283151729496235</id>
-    <published>2026-11-13T16:44:49Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Let your dot pay with ChatGPT Wallet: Your dot can complete purchases for you, with your approval. With ChatGPT Wallet, agents pay without access to your actual card details and every purchase requires a security check. Rolling out to dots for Pro subscribers in the US. (Source: https://x.com/ChatGPT/status/2121283151729496235)</summary>
-  </entry>
-  <entry>
-    <title>Agents &amp; security › Cyber tools: Daybreak Defense Factory</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2120984789767365069"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2120984789767365069"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2120984789767365069</id>
-    <published>2026-11-12T20:59:14Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Daybreak Defense Factory: Daybreak Defense Factory scans code in a connected GitHub repository and shares the findings with your team. (Source: https://x.com/TheRealAdamG/status/2120984789767365069)</summary>
-  </entry>
-  <entry>
-    <title>Agents &amp; security › Persistent agents: Manage persistent agents like contractors</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2120962631788114377"/>
-    <link rel="related" href="https://x.com/kevins8/status/2120962631788114377"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2120962631788114377</id>
-    <published>2026-11-12T19:31:11Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@kevins8</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Manage persistent agents like contractors: Persistent agents like OpenClaw or dots act more like contractors than SaaS: they take proactive actions in the background and can take misaligned actions or write code with unintended consequences. OpenAI published the practices it uses to manage fleets of them internally. (Source: https://x.com/kevins8/status/2120962631788114377)</summary>
   </entry>
 </feed>

@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-02T05:10:55-07:00",
+ "last_run": "2026-12-03T05:15:15-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -142,6 +142,14 @@
    "window": "2026-12-01/2026-12-02",
    "tips_added": 3,
    "sources_added": 2,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03",
+   "window": "2026-12-02T12:10:56Z/2026-12-03T12:08:00Z",
+   "tips_added": 11,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -2753,6 +2761,263 @@
    "credit": "Video with @craigsdennis",
    "added_at": "2026-12-02T05:10:55-07:00",
    "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2128203645791641664",
+   "posted_at": "2026-12-02T19:04:23Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-02",
+   "topic": "OpenAI API",
+   "subcategory": "Responses API & reasoning",
+   "title": "Migrate an existing LLM app to the Responses API with the OpenAI Developers plugin",
+   "tip": "The OpenAI Developers plugin for ChatGPT and Codex now has a built-in skill that migrates existing LLM apps to the OpenAI Responses API. Install the plugin and ask it to migrate your app instead of porting the calls by hand.",
+   "source_type": "post",
+   "tags": [
+    "openai developers plugin",
+    "responses api",
+    "migration",
+    "skill",
+    "codex"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+   "source_id": "x-2128203645791641664",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128285110596207096",
+   "posted_at": "2026-12-03T00:28:06Z",
+   "author": "pvncher",
+   "date": "2026-12-02",
+   "topic": "Codex",
+   "subcategory": "Cloud environments",
+   "title": "Let Codex Cloud threads use your own machine, and close the laptop",
+   "tip": "@pvncher: cloud threads running in Codex on your machine can use your local computer's environment, and keep working even if it goes offline. @romainhuet, whose post he quotes, says Codex Cloud was rebuilt with plugins, computer use and live previews: \"Give it a hard task and close your laptop!\"",
+   "source_type": "post",
+   "tags": [
+    "codex cloud",
+    "local environment",
+    "offline",
+    "computer use",
+    "live previews"
+   ],
+   "source_url": "https://x.com/pvncher/status/2128285110596207096",
+   "source_id": "x-2128285110596207096",
+   "related_urls": [
+    "https://x.com/romainhuet/status/2128283985193402508"
+   ],
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128140721911988418",
+   "posted_at": "2026-12-02T14:54:21Z",
+   "author": "gabrielchua",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Create your dot at chatgpt.com/dots",
+   "tip": "Dots are now included in ChatGPT Plus worldwide (including the EU and UK). The clip points Plus users to chatgpt.com/dots to set one up.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "plus",
+    "setup",
+    "video"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2128140721911988418",
+   "video_timestamp": "0:04",
+   "source_id": "x-2128140721911988418",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128225028382552094",
+   "posted_at": "2026-12-02T20:29:21Z",
+   "author": "reach_vb",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Tag your dot in a Slack thread to hand it a task",
+   "tip": "@reach_vb's dot \"max\" lives in Slack: he tags it in a thread (\"max can you do the same too please\") and it schedules 25-minute weekly catch-ups with teammates he hasn't spoken to recently. The dot has the Slack and Google Calendar plugins connected.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "slack",
+    "google calendar",
+    "scheduling",
+    "video"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2128225028382552094",
+   "video_timestamp": "0:44",
+   "source_id": "x-2128225028382552094",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128225028382552094-2",
+   "posted_at": "2026-12-02T20:29:21Z",
+   "author": "reach_vb",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Connect the GitHub plugin so your dot can fix bugs with Codex",
+   "tip": "The GitHub plugin (\"Access repositories, issues, and pull requests\") is marked as required for some dot features such as Codex. With it connected, @reach_vb sends his dot a screenshot of a broken mobile layout and it plans \"Investigate the checkout feedback. Prepare a fix and a short test video for my review.\"",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "github plugin",
+    "codex",
+    "bug fix",
+    "screenshot",
+    "video"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2128225028382552094",
+   "video_timestamp": "1:14",
+   "source_id": "x-2128225028382552094",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128225028382552094-3",
+   "posted_at": "2026-12-02T20:29:21Z",
+   "author": "reach_vb",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Follow a dot's coding work as separate tracked tasks",
+   "tip": "Multi-step coding work shows up as separate tasks below the chat (for example \"Fix mobile checkout\" and \"Investigate related reports\"), each tracking the draft PR, passing tests and a test video, and the dot messages a link when the fix is live.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "codex",
+    "pull requests",
+    "tests",
+    "video"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2128225028382552094",
+   "video_timestamp": "1:25",
+   "source_id": "x-2128225028382552094",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128225028382552094-4",
+   "posted_at": "2026-12-02T20:29:21Z",
+   "author": "reach_vb",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Workspace admins must set up dots for work first",
+   "tip": "For work plans, an admin has to enable dots for the workspace. The on-screen note points workspace admins to \"Set up dots for work\" at learn.chatgpt.com/docs/dots#access.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "enterprise",
+    "business",
+    "admin",
+    "video"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2128225028382552094",
+   "video_timestamp": "1:42",
+   "source_id": "x-2128225028382552094",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128176755274113260",
+   "posted_at": "2026-12-02T17:17:32Z",
+   "author": "danshipper",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Turn a recurring on-call chore into a dot, like the Codex team's releases",
+   "tip": "The Codex desktop app ships several releases a week; instead of keeping someone on call, the team made release management a dot. Andrew Ambrosino: they ask it things like \"We need to get a release out today because this feature is going live. What's the status?\" and \"it does the whole thing now.\"",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "releases",
+    "codex app",
+    "automation",
+    "video"
+   ],
+   "source_url": "https://x.com/danshipper/status/2128176755274113260",
+   "video_timestamp": "10:11",
+   "source_id": "x-2128176755274113260",
+   "credit": "Andrew Ambrosino (@ajambrosino) with @danshipper",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128176755274113260-2",
+   "posted_at": "2026-12-02T17:17:32Z",
+   "author": "danshipper",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Watch permissions when you put team dots in Slack",
+   "tip": "The Codex team runs dots in Slack; Ambrosino warns that team dots raise permission questions: \"you don't want to exfil somebody's Slack private messages about this other person.\" Scope what a shared dot can read before adding it to team channels.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "slack",
+    "permissions",
+    "team",
+    "video"
+   ],
+   "source_url": "https://x.com/danshipper/status/2128176755274113260",
+   "video_timestamp": "11:32",
+   "source_id": "x-2128176755274113260",
+   "credit": "Andrew Ambrosino (@ajambrosino) with @danshipper",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128176755274113260-3",
+   "posted_at": "2026-12-02T17:17:32Z",
+   "author": "danshipper",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Have your dot read meeting transcripts and flag decisions that need you",
+   "tip": "Ambrosino: \"I have my dot read meeting transcripts and then tell me ... where is there a decision that I should put my finger on, like a 50/50 decision in meetings that I'm not in.\"",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "meeting transcripts",
+    "decisions",
+    "video"
+   ],
+   "source_url": "https://x.com/danshipper/status/2128176755274113260",
+   "video_timestamp": "12:00",
+   "source_id": "x-2128176755274113260",
+   "credit": "Andrew Ambrosino (@ajambrosino) with @danshipper",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128176755274113260-4",
+   "posted_at": "2026-12-02T17:17:32Z",
+   "author": "danshipper",
+   "date": "2026-12-02",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Let your dot triage replies when you ask for feedback on X",
+   "tip": "When Ambrosino posts asking for feedback or complaints, his dot triages the replies so they don't get lost: \"those are not going to the trash can, like the dot is triaging that.\"",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "feedback",
+    "triage",
+    "x",
+    "video"
+   ],
+   "source_url": "https://x.com/danshipper/status/2128176755274113260",
+   "video_timestamp": "21:54",
+   "source_id": "x-2128176755274113260",
+   "credit": "Andrew Ambrosino (@ajambrosino) with @danshipper",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
   }
  ],
  "sources": [
@@ -3428,6 +3693,69 @@
    "date": "2026-12-01",
    "added_at": "2026-12-02T05:10:55-07:00",
    "edition": "2026-12-02"
+  },
+  {
+   "type": "post",
+   "title": "OpenAI Developers plugin: Responses API migration skill",
+   "id": "x-2128203645791641664",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "type": "post",
+   "title": "The new Codex Cloud",
+   "id": "x-2128285110596207096",
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2128285110596207096",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "type": "video",
+   "title": "Dots now in ChatGPT Plus",
+   "duration_s": 9,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Short clip: a lock-screen notification from @gabrielchua's dot announcing dots in ChatGPT Plus, then a lineup of dot characters, with chatgpt.com/dots on screen.",
+   "id": "x-2128140721911988418",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2128140721911988418",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "type": "video",
+   "title": "Meet max: @reach_vb's dot",
+   "duration_s": 125,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "@reach_vb walks through his dot \"max\": scheduling weekly catch-ups from a Slack thread (Slack + Google Calendar plugins), and turning a screenshot of a broken mobile checkout into a Codex fix with a draft PR, tests and a test video (GitHub plugin), plus the admin-setup note for work plans.",
+   "id": "x-2128225028382552094",
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2128225028382552094",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "type": "video",
+   "title": "Andrew Ambrosino on Codex and dots (Every podcast)",
+   "duration_s": 1766,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Andrew Ambrosino (@ajambrosino) with @danshipper",
+   "summary": "Stage interview at Every's Thesis conference: why new models make product features (plan mode, goal mode) obsolete, why dots ship inside ChatGPT and act like coworkers, how the Codex team uses dots for desktop releases, Slack and meeting transcripts, cutting app clutter, and an audience Q&A. Mostly product philosophy; the cards pull out the concrete dot workflows.",
+   "id": "x-2128176755274113260",
+   "author": "danshipper",
+   "url": "https://x.com/danshipper/status/2128176755274113260",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T05:15:15-07:00",
+   "edition": "2026-12-03"
   }
  ],
  "schema_version": 2
