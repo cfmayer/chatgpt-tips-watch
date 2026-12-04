@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-03T05:15:15-07:00",
+ "last_run": "2026-12-04T05:15:44-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -150,6 +150,14 @@
    "window": "2026-12-02T12:10:56Z/2026-12-03T12:08:00Z",
    "tips_added": 11,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04",
+   "window": "2026-12-03T12:08:00Z/2026-12-04T12:13:00Z",
+   "tips_added": 20,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -3018,6 +3026,548 @@
    "credit": "Andrew Ambrosino (@ajambrosino) with @danshipper",
    "added_at": "2026-12-03T05:15:15-07:00",
    "edition": "2026-12-03"
+  },
+  {
+   "id": "yt-tivikEpFTIY-19",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Start a Site by mentioning @Sites or asking for a website",
+   "tip": "In ChatGPT or Codex, mention @Sites or just ask for a website, and describe the problem you want solved. You can dictate the request with the microphone instead of typing.",
+   "source_type": "video",
+   "tags": [
+    "getting started",
+    "dictation",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=tivikEpFTIY&t=19s",
+   "video_timestamp": "0:19",
+   "source_id": "yt-tivikEpFTIY",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-tivikEpFTIY-54",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Ask for clarifying questions and three layouts before it builds",
+   "tip": "Before any code is written, prompt: \"Can you ask me some clarifying questions so we can sharpen the idea together? Please also show me three different layouts before you start building.\" Then mix the mockups you like, e.g. \"Combine 1 and 2.\"",
+   "source_type": "video",
+   "tags": [
+    "prompting",
+    "layouts",
+    "planning",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=tivikEpFTIY&t=54s",
+   "video_timestamp": "0:54",
+   "source_id": "yt-tivikEpFTIY",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-tivikEpFTIY-88",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Answer one question at a time by highlighting it",
+   "tip": "When ChatGPT asks several questions at once, highlight the part you're answering in its reply and respond to that selection directly, instead of writing one long answer.",
+   "source_type": "video",
+   "tags": [
+    "desktop app",
+    "selection reply",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=tivikEpFTIY&t=88s",
+   "video_timestamp": "1:28",
+   "source_id": "yt-tivikEpFTIY",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-tivikEpFTIY-115",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Click an element in the preview to ask for a specific change",
+   "tip": "Use the annotation tool at the top left of the Site preview (\"Point at items to ask about or change\"): click an element or drag to select an area, then type the change, e.g. \"Show the pace per km too.\" Hold Space to use the webpage normally while annotating.",
+   "source_type": "video",
+   "tags": [
+    "annotation mode",
+    "editing",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=tivikEpFTIY&t=115s",
+   "video_timestamp": "1:55",
+   "source_id": "yt-tivikEpFTIY",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-la8wDFOcAbM-67",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Check your Site's Database and Analytics tabs",
+   "tip": "Sites come with a built-in database and file storage. Open the Site's Database tab to see the stored tables, and the Analytics tab for unique visitors, requests, page views, traffic over time and top paths.",
+   "source_type": "video",
+   "tags": [
+    "database",
+    "analytics",
+    "file storage",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=la8wDFOcAbM&t=67s",
+   "video_timestamp": "1:07",
+   "source_id": "yt-la8wDFOcAbM",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-la8wDFOcAbM-104",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Change your Site's URL in Settings",
+   "tip": "To pick a different web address, go to Settings > General, click Change next to URL, type the new name and confirm with Change URL.",
+   "source_type": "video",
+   "tags": [
+    "settings",
+    "url",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=la8wDFOcAbM&t=104s",
+   "video_timestamp": "1:44",
+   "source_id": "yt-la8wDFOcAbM",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-la8wDFOcAbM-88",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Limit a Site to specific people with Sign in with ChatGPT",
+   "tip": "Add a \"Sign in with ChatGPT\" button so the Site knows who's visiting. To restrict access, say it in plain language, e.g. \"I only want my family to access it. Use Sign in with ChatGPT. Their emails are ...\" and the Site checks signed-in users against that list.",
+   "source_type": "video",
+   "tags": [
+    "sign in with chatgpt",
+    "access control",
+    "permissions",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=la8wDFOcAbM&t=88s",
+   "video_timestamp": "1:28",
+   "source_id": "yt-la8wDFOcAbM",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-la8wDFOcAbM-151",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Keep a guest passcode in a secret environment variable",
+   "tip": "Ask for a simple passcode (\"Add a simple passcode for guests\"), then store it under Settings > Environment variables with the Secret toggle on. If you change the value later, re-deploy the Site for it to take effect.",
+   "source_type": "video",
+   "tags": [
+    "passcode",
+    "environment variables",
+    "secrets",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=la8wDFOcAbM&t=151s",
+   "video_timestamp": "2:31",
+   "source_id": "yt-la8wDFOcAbM",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-la8wDFOcAbM-120",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Know how sharing differs by plan",
+   "tip": "On personal plans (Plus or Pro) a Site is either private or public, meaning anyone with the link. On Business and Enterprise, sharing works like workplace tools: add people or teams by email and set Link access to \"Only those invited.\"",
+   "source_type": "video",
+   "tags": [
+    "sharing",
+    "plus",
+    "pro",
+    "business",
+    "enterprise",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=la8wDFOcAbM&t=120s",
+   "video_timestamp": "2:00",
+   "source_id": "yt-la8wDFOcAbM",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-Y0TCFh57s2A-52",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Tag plugins to build a live dashboard from your tools",
+   "tip": "Click @ Plugins in the composer and tag the apps to pull from, e.g. @Stripe, @HubSpot and @Linear: \"Build me a private dashboard with a summary of payments, my sales pipeline and key product milestones from Linear. Add a few useful charts.\" Visitors see the data on the Site but don't get access to the underlying accounts.",
+   "source_type": "video",
+   "tags": [
+    "plugins",
+    "dashboard",
+    "stripe",
+    "hubspot",
+    "linear",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=Y0TCFh57s2A&t=52s",
+   "video_timestamp": "0:52",
+   "source_id": "yt-Y0TCFh57s2A",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-Y0TCFh57s2A-96",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Keep a Site's data fresh with a scheduled task",
+   "tip": "Ask \"please update this dashboard every morning at 9 a.m.\", click Set up scheduled task, choose repeat and time, then Create. Review or change the prompt and timing later under Scheduled in the sidebar.",
+   "source_type": "video",
+   "tags": [
+    "scheduled tasks",
+    "automation",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=Y0TCFh57s2A&t=96s",
+   "video_timestamp": "1:36",
+   "source_id": "yt-Y0TCFh57s2A",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-Y0TCFh57s2A-110",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "No plugin for your tool? Use computer use",
+   "tip": "If there isn't a plugin for a tool you rely on, consider computer use so Codex or ChatGPT can get the information it needs when building or updating your Site.",
+   "source_type": "video",
+   "tags": [
+    "computer use",
+    "codex",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=Y0TCFh57s2A&t=110s",
+   "video_timestamp": "1:50",
+   "source_id": "yt-Y0TCFh57s2A",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-Y0TCFh57s2A-127",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Let visitors act through their own connected apps",
+   "tip": "A Site can use the visitor's own apps: they sign in with Continue with ChatGPT, turn on \"Allow this site to use connected apps\", check the permission level (e.g. Read and write for Slack) and continue. The demo then posts a Slack discussion and saves a Gmail draft for them.",
+   "source_type": "video",
+   "tags": [
+    "connected apps",
+    "permissions",
+    "slack",
+    "gmail",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=Y0TCFh57s2A&t=127s",
+   "video_timestamp": "2:07",
+   "source_id": "yt-Y0TCFh57s2A",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-7WAElql7uJM-33",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Use the OpenAI Developers plugin to add AI to a Site",
+   "tip": "Prompt \"@OpenAI Developers Help me add AI to my Site.\" It walks you through creating an OpenAI API Platform account and API key. API billing is pay-as-you-go and separate from your ChatGPT subscription and its credits.",
+   "source_type": "video",
+   "tags": [
+    "openai developers plugin",
+    "openai api",
+    "billing",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=7WAElql7uJM&t=33s",
+   "video_timestamp": "0:33",
+   "source_id": "yt-7WAElql7uJM",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-7WAElql7uJM-52",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Store your API key as a Site secret and call the API from the server",
+   "tip": "Save the API key as a secret in Site settings and make API calls from the server, so the key never ends up in the page's client-side code.",
+   "source_type": "video",
+   "tags": [
+    "api key",
+    "secrets",
+    "security",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=7WAElql7uJM&t=52s",
+   "video_timestamp": "0:52",
+   "source_id": "yt-7WAElql7uJM",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-7WAElql7uJM-157",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Ask ChatGPT which model fits, then check the model catalog",
+   "tip": "To choose a model for a Site feature, ask e.g. \"Which model should I use for my workshop guide? Compare response time, answer quality and cost.\" and confirm pricing in the API platform's Model catalog.",
+   "source_type": "video",
+   "tags": [
+    "models",
+    "cost",
+    "model catalog",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=7WAElql7uJM&t=157s",
+   "video_timestamp": "2:37",
+   "source_id": "yt-7WAElql7uJM",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-rjs6HzIq_xc-28",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Have your dot update a Site by voice",
+   "tip": "A dot can create a Site or update one it has access to. From the phone: \"could you add dark mode to this site and show me a preview when it's ready?\" and add \"show me a before and after image and then if it's good, I'll approve it.\"",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "voice",
+    "preview",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=rjs6HzIq_xc&t=28s",
+   "video_timestamp": "0:28",
+   "source_id": "yt-rjs6HzIq_xc",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-rjs6HzIq_xc-73",
+   "posted_at": "2026-12-04T09:57:09Z",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Make before-and-after screenshots a standing dot instruction",
+   "tip": "Click the dot's name at the top left of its chat to open its instructions and save a rule like \"Whenever you update a Site, send me before and after screenshots.\" so you don't have to ask each time.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "custom instructions",
+    "screenshots",
+    "sites",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=rjs6HzIq_xc&t=73s",
+   "video_timestamp": "1:13",
+   "source_id": "yt-rjs6HzIq_xc",
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "related_urls": [
+    "https://www.youtube.com/playlist?list=PLHA88RfagV0o"
+   ],
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128611485635227789",
+   "posted_at": "2026-12-03T22:05:00Z",
+   "author": "ChatGPT",
+   "date": "2026-12-03",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Open a live Figma canvas inside ChatGPT",
+   "tip": "With the Figma plugin, ask \"Open Figma so I can design with my team\": ChatGPT adds your prototype as editable layers and opens the canvas in the side panel, where teammates can edit with you live.",
+   "source_type": "video",
+   "tags": [
+    "collaboration",
+    "prototype",
+    "figma",
+    "plugin",
+    "video"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2128611485635227789",
+   "video_timestamp": "0:08",
+   "source_id": "x-2128611485635227789",
+   "related_urls": [
+    "https://chatgpt.com/plugins/figma",
+    "https://x.com/figma/status/2128584174324031709"
+   ],
+   "credit": "Video by @figma, shared by @ChatGPT",
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128611485635227789-2",
+   "posted_at": "2026-12-03T22:05:00Z",
+   "author": "ChatGPT",
+   "date": "2026-12-03",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Select Figma frames, then prompt ChatGPT to edit them or update your code",
+   "tip": "Select a component or frames on the canvas so they attach to your message, then prompt, e.g. \"Revise card layout to be more compact\" or \"Update my prototype with these new designs\" to bring the HTML prototype in line with the Figma frames.",
+   "source_type": "video",
+   "tags": [
+    "selection",
+    "prototype",
+    "design to code",
+    "figma",
+    "plugin",
+    "video"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2128611485635227789",
+   "video_timestamp": "0:26",
+   "source_id": "x-2128611485635227789",
+   "related_urls": [
+    "https://chatgpt.com/plugins/figma",
+    "https://x.com/figma/status/2128584174324031709"
+   ],
+   "credit": "Video by @figma, shared by @ChatGPT",
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
   }
  ],
  "sources": [
@@ -3756,6 +4306,101 @@
    "date": "2026-12-02",
    "added_at": "2026-12-03T05:15:15-07:00",
    "edition": "2026-12-03"
+  },
+  {
+   "id": "yt-tivikEpFTIY",
+   "type": "video",
+   "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+   "url": "https://www.youtube.com/watch?v=tivikEpFTIY",
+   "posted_in": "https://x.com/gabrielchua/status/2128790705866997958",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "duration_s": 220,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "summary": "Gabriel Chua builds a run-training tracker from one prompt: asking for clarifying questions and three layouts, replying to highlighted text, combining mockups, editing with the annotation tool and publishing for mobile.",
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-la8wDFOcAbM",
+   "type": "video",
+   "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+   "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+   "posted_in": "https://x.com/gabrielchua/status/2128790705866997958",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "duration_s": 207,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "summary": "Making Sites others can use: real-time multiplayer sync, built-in database and file storage, Sign in with ChatGPT, custom URL, analytics, email allow-lists, passcodes in secret environment variables, and sharing on personal vs Business/Enterprise plans.",
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-Y0TCFh57s2A",
+   "type": "video",
+   "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+   "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
+   "posted_in": "https://x.com/gabrielchua/status/2128790705866997958",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "duration_s": 196,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "summary": "Plugins with Sites: tagging Stripe, HubSpot and Linear to build a dashboard, scheduling daily refreshes, computer use when no plugin exists, and letting visitors act through their own connected apps.",
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-7WAElql7uJM",
+   "type": "video",
+   "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+   "url": "https://www.youtube.com/watch?v=7WAElql7uJM",
+   "posted_in": "https://x.com/gabrielchua/status/2128790705866997958",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "duration_s": 194,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "summary": "Adding AI with the OpenAI API: the OpenAI Developers plugin, API keys stored as Site secrets and called server-side, separate pay-as-you-go billing, example apps, and picking a model.",
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "yt-rjs6HzIq_xc",
+   "type": "video",
+   "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+   "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+   "posted_in": "https://x.com/gabrielchua/status/2128790705866997958",
+   "author": "gabrielchua",
+   "date": "2026-12-04",
+   "duration_s": 102,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Video by @gabrielchua (OpenAI)",
+   "summary": "Using a dot to update a Site by voice from a phone, reviewing before-and-after previews, and saving a dot instruction to always send screenshots.",
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "video",
+   "title": "Figma, now inside ChatGPT",
+   "duration_s": 56,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Video by @figma, shared by @ChatGPT",
+   "summary": "56-second Figma promo (no narration): opening a live Figma canvas from a ChatGPT prototype, collaborating with teammates, then selecting components or frames and prompting ChatGPT to revise them and update the HTML prototype. A mockup, so setup steps aren't shown.",
+   "id": "x-2128611485635227789",
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2128611485635227789",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T05:15:44-07:00",
+   "edition": "2026-12-04"
   }
  ],
  "schema_version": 2

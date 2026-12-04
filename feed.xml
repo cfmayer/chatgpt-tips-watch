@@ -5,8 +5,94 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-03T05:15:15-07:00</updated>
+  <updated>2026-12-04T05:15:44-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Sites: Build your first Site | Getting Started with ChatGPT Sites · Ep. 1</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-tivikEpFTIY"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=tivikEpFTIY"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-tivikEpFTIY</id>
+    <published>2026-12-04T09:57:09Z</published>
+    <updated>2026-12-04T05:15:44-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-04"/>
+    <summary>Gabriel Chua builds a run-training tracker from one prompt: asking for clarifying questions and three layouts, replying to highlighted text, combining mockups, editing with the annotation tool and publishing for mobile.
+• 0:19 Start a Site by mentioning @Sites or asking for a website: In ChatGPT or Codex, mention @Sites or just ask for a website, and describe the problem you want solved. You can dictate the request with the microphone instead of typing.
+• 0:54 Ask for clarifying questions and three layouts before it builds: Before any code is written, prompt: &quot;Can you ask me some clarifying questions so we can sharpen the idea together? Please also show me three different layouts before you start building.&quot; Then mix the mockups you like, e.g. &quot;Combine 1 and 2.&quot;
+• 1:28 Answer one question at a time by highlighting it: When ChatGPT asks several questions at once, highlight the part you&#x27;re answering in its reply and respond to that selection directly, instead of writing one long answer.
+• 1:55 Click an element in the preview to ask for a specific change: Use the annotation tool at the top left of the Site preview (&quot;Point at items to ask about or change&quot;): click an element or drag to select an area, then type the change, e.g. &quot;Show the pace per km too.&quot; Hold Space to use the webpage normally while annotating. (Source: https://www.youtube.com/watch?v=tivikEpFTIY)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Sites: Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-la8wDFOcAbM"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=la8wDFOcAbM"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-la8wDFOcAbM</id>
+    <published>2026-12-04T09:57:09Z</published>
+    <updated>2026-12-04T05:15:44-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-04"/>
+    <summary>Making Sites others can use: real-time multiplayer sync, built-in database and file storage, Sign in with ChatGPT, custom URL, analytics, email allow-lists, passcodes in secret environment variables, and sharing on personal vs Business/Enterprise plans.
+• 1:07 Check your Site&#x27;s Database and Analytics tabs: Sites come with a built-in database and file storage. Open the Site&#x27;s Database tab to see the stored tables, and the Analytics tab for unique visitors, requests, page views, traffic over time and top paths.
+• 1:28 Limit a Site to specific people with Sign in with ChatGPT: Add a &quot;Sign in with ChatGPT&quot; button so the Site knows who&#x27;s visiting. To restrict access, say it in plain language, e.g. &quot;I only want my family to access it. Use Sign in with ChatGPT. Their emails are ...&quot; and the Site checks signed-in users against that list.
+• 1:44 Change your Site&#x27;s URL in Settings: To pick a different web address, go to Settings &gt; General, click Change next to URL, type the new name and confirm with Change URL.
+• 2:00 Know how sharing differs by plan: On personal plans (Plus or Pro) a Site is either private or public, meaning anyone with the link. On Business and Enterprise, sharing works like workplace tools: add people or teams by email and set Link access to &quot;Only those invited.&quot;
+• 2:31 Keep a guest passcode in a secret environment variable: Ask for a simple passcode (&quot;Add a simple passcode for guests&quot;), then store it under Settings &gt; Environment variables with the Secret toggle on. If you change the value later, re-deploy the Site for it to take effect. (Source: https://www.youtube.com/watch?v=la8wDFOcAbM)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Sites: Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-Y0TCFh57s2A"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=Y0TCFh57s2A"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-Y0TCFh57s2A</id>
+    <published>2026-12-04T09:57:09Z</published>
+    <updated>2026-12-04T05:15:44-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-04"/>
+    <summary>Plugins with Sites: tagging Stripe, HubSpot and Linear to build a dashboard, scheduling daily refreshes, computer use when no plugin exists, and letting visitors act through their own connected apps.
+• 0:52 Tag plugins to build a live dashboard from your tools: Click @ Plugins in the composer and tag the apps to pull from, e.g. @Stripe, @HubSpot and @Linear: &quot;Build me a private dashboard with a summary of payments, my sales pipeline and key product milestones from Linear. Add a few useful charts.&quot; Visitors see the data on the Site but don&#x27;t get access to the underlying accounts.
+• 1:36 Keep a Site&#x27;s data fresh with a scheduled task: Ask &quot;please update this dashboard every morning at 9 a.m.&quot;, click Set up scheduled task, choose repeat and time, then Create. Review or change the prompt and timing later under Scheduled in the sidebar.
+• 1:50 No plugin for your tool? Use computer use: If there isn&#x27;t a plugin for a tool you rely on, consider computer use so Codex or ChatGPT can get the information it needs when building or updating your Site.
+• 2:07 Let visitors act through their own connected apps: A Site can use the visitor&#x27;s own apps: they sign in with Continue with ChatGPT, turn on &quot;Allow this site to use connected apps&quot;, check the permission level (e.g. Read and write for Slack) and continue. The demo then posts a Slack discussion and saves a Gmail draft for them. (Source: https://www.youtube.com/watch?v=Y0TCFh57s2A)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Sites: Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-7WAElql7uJM"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=7WAElql7uJM"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-7WAElql7uJM</id>
+    <published>2026-12-04T09:57:09Z</published>
+    <updated>2026-12-04T05:15:44-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-04"/>
+    <summary>Adding AI with the OpenAI API: the OpenAI Developers plugin, API keys stored as Site secrets and called server-side, separate pay-as-you-go billing, example apps, and picking a model.
+• 0:33 Use the OpenAI Developers plugin to add AI to a Site: Prompt &quot;@OpenAI Developers Help me add AI to my Site.&quot; It walks you through creating an OpenAI API Platform account and API key. API billing is pay-as-you-go and separate from your ChatGPT subscription and its credits.
+• 0:52 Store your API key as a Site secret and call the API from the server: Save the API key as a secret in Site settings and make API calls from the server, so the key never ends up in the page&#x27;s client-side code.
+• 2:37 Ask ChatGPT which model fits, then check the model catalog: To choose a model for a Site feature, ask e.g. &quot;Which model should I use for my workshop guide? Compare response time, answer quality and cost.&quot; and confirm pricing in the API platform&#x27;s Model catalog. (Source: https://www.youtube.com/watch?v=7WAElql7uJM)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Sites: Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-rjs6HzIq_xc"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=rjs6HzIq_xc"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-rjs6HzIq_xc</id>
+    <published>2026-12-04T09:57:09Z</published>
+    <updated>2026-12-04T05:15:44-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-04"/>
+    <summary>Using a dot to update a Site by voice from a phone, reviewing before-and-after previews, and saving a dot instruction to always send screenshots.
+• 0:28 Have your dot update a Site by voice: A dot can create a Site or update one it has access to. From the phone: &quot;could you add dark mode to this site and show me a preview when it&#x27;s ready?&quot; and add &quot;show me a before and after image and then if it&#x27;s good, I&#x27;ll approve it.&quot;
+• 1:13 Make before-and-after screenshots a standing dot instruction: Click the dot&#x27;s name at the top left of its chat to open its instructions and save a rule like &quot;Whenever you update a Site, send me before and after screenshots.&quot; so you don&#x27;t have to ask each time. (Source: https://www.youtube.com/watch?v=rjs6HzIq_xc)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: Figma, now inside ChatGPT</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128611485635227789"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2128611485635227789"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128611485635227789</id>
+    <published>2026-12-03T22:05:00Z</published>
+    <updated>2026-12-04T05:15:44-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-04"/>
+    <summary>56-second Figma promo (no narration): opening a live Figma canvas from a ChatGPT prototype, collaborating with teammates, then selecting components or frames and prompting ChatGPT to revise them and update the HTML prototype. A mockup, so setup steps aren&#x27;t shown.
+• 0:08 Open a live Figma canvas inside ChatGPT: With the Figma plugin, ask &quot;Open Figma so I can design with my team&quot;: ChatGPT adds your prototype as editable layers and opens the canvas in the side panel, where teammates can edit with you live.
+• 0:26 Select Figma frames, then prompt ChatGPT to edit them or update your code: Select a component or frames on the canvas so they attach to your message, then prompt, e.g. &quot;Revise card layout to be more compact&quot; or &quot;Update my prototype with these new designs&quot; to bring the HTML prototype in line with the Figma frames. (Source: https://x.com/ChatGPT/status/2128611485635227789)</summary>
+  </entry>
   <entry>
     <title>Codex › Cloud environments: The new Codex Cloud</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128285110596207096"/>
@@ -690,71 +776,5 @@
     <category term="edition-2026-11-19"/>
     <summary>• How a 1:1 Singapore was built: A 1:1-scale Singapore (200,000+ building footprints, 160,000+ road segments, 120,000+ streetlights) took 100+ Astra Codex threads, 1,000+ subagents and over 100 hours of work.
 • Let a dot coordinate many Codex threads: His dot coordinated the 100+ GPT-6.2 Astra threads over the 100+ hours of the Singapore build. (Source: https://x.com/gabrielchua/status/2122762679760883967)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Plugins &amp; design workflows: Guide 3D work with an image reference</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122755434758967623"/>
-    <link rel="related" href="https://x.com/pvncher/status/2122755434758967623"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122755434758967623</id>
-    <published>2026-11-17T18:15:09Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Guide 3D work with an image reference: GPT-6.2 Astra is especially strong at 3D graphics when an image reference guides it; the demo runs in a desktop browser with WebGPU. (Source: https://x.com/pvncher/status/2122755434758967623)</summary>
-  </entry>
-  <entry>
-    <title>Models › Choosing Astra vs Sol: Sol as the day-to-day default</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122753991000133943"/>
-    <link rel="related" href="https://x.com/thsottiaux/status/2122753991000133943"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122753991000133943</id>
-    <published>2026-11-17T18:09:24Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@thsottiaux</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Sol as the day-to-day default: GPT-6.2 Sol is his go-to model for most day-to-day things, and Ultrafast now covers Sol on Pro 200 plans. (Source: https://x.com/thsottiaux/status/2122753991000133943)</summary>
-  </entry>
-  <entry>
-    <title>Models › Choosing Astra vs Sol: Astra for the hardest work, Sol for cost</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122751206900838904"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2122751206900838904"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122751206900838904</id>
-    <published>2026-11-17T17:58:21Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Astra for the hardest work, Sol for cost: Use GPT-6.2 Astra for your hardest projects and Sol for strong results at a fraction of the cost: on FrontierCode 2.0, Sol nearly matches Astra on merge-ready changes to real codebases at about one-fifth the cost. API pricing per 1M tokens: Astra $8 input / $0.40 cached / $40 output; Sol $2 / $0.10 / $10. (Source: https://x.com/reach_vb/status/2122751206900838904)</summary>
-  </entry>
-  <entry>
-    <title>Models › Choosing Astra vs Sol: Where 6.2 is available, and Ultrafast</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122750135608528984"/>
-    <link rel="related" href="https://x.com/OpenAI/status/2122750135608528984"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122750135608528984</id>
-    <published>2026-11-17T17:54:05Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@OpenAI</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Where 6.2 is available, and Ultrafast: GPT-6.2 Astra and Sol are in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu. Pro 500 can use Ultrafast with either model; Pro 200 gets Ultrafast with Sol. In the API they are gpt-6.2-astra and gpt-6.2-sol, with Ultrafast available. (Source: https://x.com/OpenAI/status/2122750135608528984)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Your dot&#x27;s own email address (testing)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122530589681291754"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2122530589681291754"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122530589681291754</id>
-    <published>2026-11-17T03:21:41Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Your dot&#x27;s own email address (testing): Dots are getting their own email address (testing has started): cc your dot and ask it to &quot;find a time that works for everyone&quot;, or forward it a receipt and ask it to help negotiate a refund, without leaving your inbox. (Source: https://x.com/TheRealAdamG/status/2122530589681291754)</summary>
-  </entry>
-  <entry>
-    <title>Agents &amp; security › Sandboxing: The external sandbox pattern</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122500307557265651"/>
-    <link rel="related" href="https://x.com/simonw/status/2122500307557265651"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122500307557265651</id>
-    <published>2026-11-17T01:21:22Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@simonw</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• The external sandbox pattern: In the external sandbox pattern, the coding agent runs on your Mac but executes code inside a WebAssembly, QEMU or Apple Container sandbox. The write-up includes a demo for Codex (plus Claude Code and Pi). (Source: https://x.com/simonw/status/2122500307557265651)</summary>
   </entry>
 </feed>
