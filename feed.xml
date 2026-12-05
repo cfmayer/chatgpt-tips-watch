@@ -5,8 +5,45 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-04T05:15:44-07:00</updated>
+  <updated>2026-12-05T05:10:55-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Models › 3D &amp; game workflows: Building creative ideas with Codex: Chad Nelson with Romain Huet</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128996835369042311"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2128996835369042311"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128996835369042311</id>
+    <published>2026-12-04T23:36:15Z</published>
+    <updated>2026-12-05T05:10:55-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>OpenAI creative specialist Chad Nelson shows Romain Huet projects he built with Codex: a custom ad design tool, a 3D forest scene generated from one reference image, a Lake Tahoe ski game built from home videos and an elevation map (refined with an in-game slope editor), and a space game with a GPT-Live voice wingman. Ends with advice to just dive in and ask.
+• 1:41 Turn a reference image into a 3D browser scene with a quality-bar prompt: Attach a reference image and spell out the bar: &quot;Build me this in 3D ... Use 2K textures for the trees, rocks, plants and details (have imagegen render images based on this image). Capture the atmosphere, water motion and surface reflections. Don&#x27;t stop until you get it to exceptional visual quality ... It can be high-polygon, but make sure it works in a browser.&quot;
+• 2:49 Feed videos, maps and controls into a game-building prompt: For a game, attach real references (home videos, an elevation map, summer terrain photos) and say what each is for, e.g. use the elevation map for the terrain and the videos for the winter look. State the poly budget (&quot;med-high poly but play in a web browser&quot;) and list the controls explicitly (arrow keys to tuck, brake and turn; Space to jump).
+• 3:57 Ask Codex to build an in-game editor instead of perfecting one prompt: Rather than chasing a perfect single prompt, have the model build an editing tool inside your project (here a slope editor for painting ski runs, placing trees and adding jumps) so you can fine-tune the result by hand while playing.
+• 4:54 Give a GPT-Live game character a backstory: To make an in-game companion you can talk to, power it with GPT-Live and give it a backstory (the demo&#x27;s wingman was &quot;born and raised on Mars&quot;) so it holds dynamic voice conversations instead of scripted dialogue. (Source: https://x.com/OpenAIDevs/status/2128996835369042311)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Usage &amp; monitoring: Try the API playgrounds on the OpenAI Developers site without logging in</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128973874465571298"/>
+    <link rel="related" href="https://x.com/dkundel/status/2128973874465571298"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128973874465571298</id>
+    <published>2026-12-04T22:05:00Z</published>
+    <updated>2026-12-05T05:10:55-07:00</updated>
+    <author><name>@dkundel</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>• Try the API playgrounds on the OpenAI Developers site without logging in: developers.openai.com now has live API playgrounds you can try with no sign-in: Responses, Images, Decisions, GPT-Live and Voice expression, each with the code behind the example. Sign in to use the full OpenAI Playground with more models. (Source: https://x.com/dkundel/status/2128973874465571298)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Underwhelmed by your dot? Give it access to more</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128865341006918132"/>
+    <link rel="related" href="https://x.com/pvncher/status/2128865341006918132"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128865341006918132</id>
+    <published>2026-12-04T14:53:44Z</published>
+    <updated>2026-12-05T05:10:55-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>• Underwhelmed by your dot? Give it access to more: If a dot feels underwhelming after setup, give it access to things: connectors, and the other computers you have the ChatGPT app on. It can spawn threads that do work, including computer use on each of those machines, and it gets better the more you use it. (Source: https://x.com/pvncher/status/2128865341006918132)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Sites: Build your first Site | Getting Started with ChatGPT Sites · Ep. 1</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-tivikEpFTIY"/>
@@ -742,39 +779,5 @@
     <author><name>@OpenAIDevs</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Investigate usage in the Analytics dashboard: The API usage dashboard&#x27;s Analytics view now tracks usage and spend, shows rate limits and rate-limited requests, and lets you explore errors by model, project or API key. (Source: https://x.com/OpenAIDevs/status/2122824859491205152)</summary>
-  </entry>
-  <entry>
-    <title>Models › Reviews &amp; evaluations: Same prompt, Astra vs Sol</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122822310428279136"/>
-    <link rel="related" href="https://x.com/simonw/status/2122822310428279136"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122822310428279136</id>
-    <published>2026-11-17T22:40:53Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@simonw</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Same prompt, Astra vs Sol: Simon Willison ran the same three.js prompt (a mech stomping around New York using OpenStreetMap data) on GPT-6.2 Astra and Sol and wrote up the results. (Source: https://x.com/simonw/status/2122822310428279136)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Plugins &amp; design workflows: Saturating Pelican Bench with GPT 6.2 Astra</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122775415999623663"/>
-    <link rel="related" href="https://x.com/pvncher/status/2122775415999623663"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122775415999623663</id>
-    <published>2026-11-17T19:34:33Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• SVG &amp; 3D Design plugin for Codex: The SVG &amp; 3D Design plugin for Codex guides Astra to ask GPT Image for a reference suited to the medium, refine it and use it as concept art, for anything from editable app icons to parametric CAD. For vector graphics, it has Sol and Astra generate references with details that convert well to curves and gradients in code. (Source: https://x.com/pvncher/status/2122775415999623663)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Large builds &amp; agent fleets: Building a 1:1 Singapore with 100+ Codex threads</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122762679760883967"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2122762679760883967"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122762679760883967</id>
-    <published>2026-11-17T18:43:56Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• How a 1:1 Singapore was built: A 1:1-scale Singapore (200,000+ building footprints, 160,000+ road segments, 120,000+ streetlights) took 100+ Astra Codex threads, 1,000+ subagents and over 100 hours of work.
-• Let a dot coordinate many Codex threads: His dot coordinated the 100+ GPT-6.2 Astra threads over the 100+ hours of the Singapore build. (Source: https://x.com/gabrielchua/status/2122762679760883967)</summary>
   </entry>
 </feed>
