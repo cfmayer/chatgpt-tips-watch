@@ -5,8 +5,31 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-05T05:10:55-07:00</updated>
+  <updated>2026-12-06T05:05:59-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Dots: Let your dot read iMessage and WhatsApp without computer use</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129329840520339954"/>
+    <link rel="related" href="https://x.com/steipete/status/2129329840520339954"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129329840520339954</id>
+    <published>2026-12-05T21:39:29Z</published>
+    <updated>2026-12-06T05:05:59-07:00</updated>
+    <author><name>@steipete</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• Let your dot read iMessage and WhatsApp without computer use: Ask your dot to install imsgcrawl or wacrawl so it can read your iMessage or WhatsApp messages directly instead of driving the apps with computer use. Then give it a standing job like &quot;check my messages every 10 minutes and help me be a better friend&quot; to catch replies you owe.
+• Or skip the install: a dot can query the Mac&#x27;s message databases: On a Mac, Messages and WhatsApp Desktop already keep local SQLite databases, and a dot can query them read-only with the Mac&#x27;s built-in SQLite tools, no extra install needed. steipete confirmed newer models just open the SQLite files; the crawl tools are still handy if you want a separate searchable archive. (Source: https://x.com/steipete/status/2129329840520339954)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Share your location with your dot over iMessage</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129331569391550546"/>
+    <link rel="related" href="https://x.com/steipete/status/2129331569391550546"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129331569391550546</id>
+    <published>2026-12-05T21:46:21Z</published>
+    <updated>2026-12-06T05:05:59-07:00</updated>
+    <author><name>@steipete</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• Share your location with your dot over iMessage: You can share your location with your dot through iMessage. Pair it with a tool like spogo (a Spotify CLI) and the dot can act on where you are; steipete&#x27;s dot now DJs whenever he gets to the gym. (Source: https://x.com/steipete/status/2129331569391550546)</summary>
+  </entry>
   <entry>
     <title>Models › 3D &amp; game workflows: Building creative ideas with Codex: Chad Nelson with Romain Huet</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128996835369042311"/>
@@ -756,28 +779,5 @@
     <author><name>@pvncher</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Read the Codex prompting guide, not the API guide: The API prompt guide&#x27;s advice is already built into Codex&#x27;s system prompt. For best practices on working with GPT-6.2 Astra and Sol inside Codex, read the Codex-specific guide instead. (Source: https://x.com/pvncher/status/2122858340308996430)</summary>
-  </entry>
-  <entry>
-    <title>Models › Reviews &amp; evaluations: Every&#x27;s vibe check of GPT-6.2 Astra and Sol</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122754729012777052"/>
-    <link rel="related" href="https://x.com/danshipper/status/2122754729012777052"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122754729012777052</id>
-    <published>2026-11-17T18:12:20Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@danshipper</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Every&#x27;s early read on Astra 6.2: Every&#x27;s testing found Astra 6.2 a step back on writing (very concise, sometimes too short), similar to Astra 6 on coding benchmarks but prone to stopping too early on real end-to-end builds, and good at default design but with a noticeable &quot;house style&quot;.
-• Full Every vibe check: Every&#x27;s full ratings for Astra and Sol 6.2 are in its vibe check. (Source: https://x.com/danshipper/status/2122754729012777052)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Usage &amp; monitoring: Investigate usage in the Analytics dashboard</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122824859491205152"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2122824859491205152"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122824859491205152</id>
-    <published>2026-11-17T22:51:01Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Investigate usage in the Analytics dashboard: The API usage dashboard&#x27;s Analytics view now tracks usage and spend, shows rate limits and rate-limited requests, and lets you explore errors by model, project or API key. (Source: https://x.com/OpenAIDevs/status/2122824859491205152)</summary>
   </entry>
 </feed>
