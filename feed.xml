@@ -5,8 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-06T05:05:59-07:00</updated>
+  <updated>2026-12-07T05:11:21-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Dots: Ask your dot to find ways to save you money</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129660931747594751"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2129660931747594751"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129660931747594751</id>
+    <published>2026-12-06T19:35:07Z</published>
+    <updated>2026-12-07T05:11:21-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Ask your dot to find ways to save you money: Sam Altman&#x27;s suggestion for Plus subscribers: ask your dot to look for ways to save you money, such as cancelling unused subscriptions, finding refunds you&#x27;re eligible for, or negotiating lower rates. reach_vb&#x27;s dot (max) filed a delayed-train reimbursement claim for him that is getting him a £27.85 refund. (Source: https://x.com/reach_vb/status/2129660931747594751)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Dots: Let your dot read iMessage and WhatsApp without computer use</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129329840520339954"/>
@@ -768,16 +779,5 @@
     <author><name>@gabrielchua</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Richer SVGs with GPT Image 2.6: When Astra 6.2 uses GPT Image 2.6, it can produce detailed SVGs (example: an otter riding a bicycle in Japan at 291 KB). (Source: https://x.com/gabrielchua/status/2122858372588536241)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Prompting &amp; reasoning effort: Read the Codex prompting guide, not the API guide</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122858340308996430"/>
-    <link rel="related" href="https://x.com/pvncher/status/2122858340308996430"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122858340308996430</id>
-    <published>2026-11-18T01:04:03Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Read the Codex prompting guide, not the API guide: The API prompt guide&#x27;s advice is already built into Codex&#x27;s system prompt. For best practices on working with GPT-6.2 Astra and Sol inside Codex, read the Codex-specific guide instead. (Source: https://x.com/pvncher/status/2122858340308996430)</summary>
   </entry>
 </feed>
