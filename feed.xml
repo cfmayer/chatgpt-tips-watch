@@ -5,8 +5,30 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-07T05:11:21-07:00</updated>
+  <updated>2026-12-08T05:13:41-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Codex › Plugins &amp; design workflows: Attach a video walkthrough to your PR with the Capture plugin</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130036423755780118"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2130036423755780118"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130036423755780118</id>
+    <published>2026-12-07T20:27:12Z</published>
+    <updated>2026-12-08T05:13:41-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-08"/>
+    <summary>• 0:07 Attach a video walkthrough to your PR with the Capture plugin: After Codex opens a PR, tag the Capture plugin in the next prompt, e.g. &quot;@Capture the new behavior in the PR, send it to Jamie&quot;. Capture records your app or project in action, edits the footage, and produces a demo you can share with reviewers or teammates; in the demo the recording lands embedded in the PR comment. (Source: https://x.com/OpenAIDevs/status/2130036423755780118)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Add a dot to small group DMs, not big ones</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129912754836550028"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2129912754836550028"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129912754836550028</id>
+    <published>2026-12-07T12:15:47Z</published>
+    <updated>2026-12-08T05:13:41-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-08"/>
+    <summary>• Add a dot to small group DMs, not big ones: reach_vb finds a dot in a group DM a big accelerant (the always-on agent is at your service for whatever you want), but says this only works for small one- or two-person DMs. (Source: https://x.com/reach_vb/status/2129912754836550028)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Dots: Ask your dot to find ways to save you money</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129660931747594751"/>
@@ -757,27 +779,5 @@
     <author><name>@gabrielchua</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Pair Astra with gpt-image-2.6 for slides: Astra&#x27;s slide typography and layouts feel more intentional, especially when you pair it with `gpt-image-2.6`. (Source: https://x.com/gabrielchua/status/2122932989336363397)</summary>
-  </entry>
-  <entry>
-    <title>Models › Choosing Astra vs Sol: Give a new model a few varied tasks</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122918889390784765"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2122918889390784765"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122918889390784765</id>
-    <published>2026-11-18T05:04:39Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Give a new model a few varied tasks: Spend time with 6.2 Astra and Sol on a variety of tasks; like any new model it takes some getting used to. He has delegated many of his existing workflows to it. (Source: https://x.com/reach_vb/status/2122918889390784765)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Plugins &amp; design workflows: Richer SVGs with GPT Image 2.6</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122858372588536241"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2122858372588536241"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122858372588536241</id>
-    <published>2026-11-18T01:04:11Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Richer SVGs with GPT Image 2.6: When Astra 6.2 uses GPT Image 2.6, it can produce detailed SVGs (example: an otter riding a bicycle in Japan at 291 KB). (Source: https://x.com/gabrielchua/status/2122858372588536241)</summary>
   </entry>
 </feed>
