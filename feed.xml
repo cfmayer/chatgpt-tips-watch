@@ -5,8 +5,41 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-08T05:13:41-07:00</updated>
+  <updated>2026-12-09T05:06:54-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Agents &amp; security › MCP &amp; tool access: Mount MCP servers as a filesystem with openai/mcpfs</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130509296798409170"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2130509296798409170"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130509296798409170</id>
+    <published>2026-12-09T03:46:13Z</published>
+    <updated>2026-12-09T05:06:54-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Mount MCP servers as a filesystem with openai/mcpfs: openai/mcpfs exposes one or more MCP servers as a read-only filesystem (Linux FUSE locally, or virtio-fs into a VM guest), so agents can use them with ordinary Unix tools: resources and skills are files, and each tool is a shell command with --help, named options or JSON input. The README&#x27;s example mounts the OpenAI Docs MCP (https://developers.openai.com/mcp) and runs tools/search_openai_docs --query &#x27;...&#x27;. It&#x27;s a developer demo, not production ready, so only mount servers you trust. (Source: https://x.com/TheRealAdamG/status/2130509296798409170)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Give your dot its own email address (dotmail)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2130424188087533570"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570</id>
+    <published>2026-12-08T22:08:02Z</published>
+    <updated>2026-12-09T05:06:54-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Give your dot its own email address (dotmail): Your dot can now have its own email address: email it a task, forward it a message, or cc it on a thread, and it does the work and replies from its own address. To set it up, ask your dot to do it, or click your dot&#x27;s profile on web or desktop. Rolling out to Pro and Business users, in preview for Enterprise; Plus is listed as coming soon. (Source: https://x.com/ChatGPT/status/2130424188087533570)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: Use the financial data bundled with ChatGPT for Financial Services</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130319549237014534"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2130319549237014534"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130319549237014534</id>
+    <published>2026-12-08T15:12:14Z</published>
+    <updated>2026-12-09T05:06:54-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Use the financial data bundled with ChatGPT for Financial Services: ChatGPT for Financial Services (a separate plan built on Enterprise) includes hosted data you can query without separate provider subscriptions: SEC EDGAR filings, Quartr earnings calls and decks, Daloopa historical financials (24-hour delay, 3,000 data points per user per month), Fiscal.ai, PitchBook, Crunchbase, LSEG/Reuters News (U.S. professionals at eligible firms only), Financial Modeling Prep prices, and Nasdaq quotes (delayed at least 15 minutes). Ask it to research companies, compare peers or build editable models, research notes and pitchbooks with citations. (Source: https://x.com/TheRealAdamG/status/2130319549237014534)</summary>
+  </entry>
   <entry>
     <title>Codex › Plugins &amp; design workflows: Attach a video walkthrough to your PR with the Capture plugin</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130036423755780118"/>
@@ -745,39 +778,5 @@
     <author><name>@ChatGPT</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Live Dictation: With Live Dictation, ChatGPT turns your speech into text as you talk, so you spend less time waiting for a message to finish transcribing. (Source: https://x.com/ChatGPT/status/2123114715257946334)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Prompting &amp; reasoning effort: Model stopping early? Raise reasoning effort first</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123041809605775381"/>
-    <link rel="related" href="https://x.com/pvncher/status/2123041809605775381"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123041809605775381</id>
-    <published>2026-11-18T13:13:06Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Model stopping early? Raise reasoning effort first: For long-horizon work with GPT-6.2 Sol and Astra: if the model stops early, try increasing the reasoning effort before reaching for goal mode. Max effort isn&#x27;t normally recommended, but it&#x27;s worth trying when you want the model to work for hours. (Source: https://x.com/pvncher/status/2123041809605775381)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Plugins &amp; work solutions: ChatGPT for Sales plugins</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122818162995634504"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2122818162995634504"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122818162995634504</id>
-    <published>2026-11-17T22:24:24Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• ChatGPT for Sales plugins: ChatGPT for Sales combines a new Sales plugin with 30+ new and enhanced partner plugins, so ChatGPT can use your sales tools and customer context.
-• What the Sales plugin is for: The Sales plugin includes dedicated skills for sellers, and partner plugins pull in information from the tools your team already uses to prepare for calls, tailor proposals and follow up faster. (Source: https://x.com/ChatGPT/status/2122818162995634504)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Plugins &amp; design workflows: Pair Astra with gpt-image-2.6 for slides</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122932989336363397"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2122932989336363397"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2122932989336363397</id>
-    <published>2026-11-18T06:00:41Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Pair Astra with gpt-image-2.6 for slides: Astra&#x27;s slide typography and layouts feel more intentional, especially when you pair it with `gpt-image-2.6`. (Source: https://x.com/gabrielchua/status/2122932989336363397)</summary>
   </entry>
 </feed>

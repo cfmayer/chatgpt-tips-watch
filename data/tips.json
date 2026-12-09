@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-08T05:13:41-07:00",
+ "last_run": "2026-12-09T05:06:54-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -190,6 +190,14 @@
    "window": "2026-12-07/2026-12-08",
    "tips_added": 2,
    "sources_added": 2,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-09T05:06:54-07:00",
+   "edition": "2026-12-09",
+   "window": "2026-12-08/2026-12-09",
+   "tips_added": 3,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -3897,6 +3905,79 @@
    "added_at": "2026-12-08T05:13:41-07:00",
    "edition": "2026-12-08",
    "source_id": "x-2129912754836550028"
+  },
+  {
+   "id": "x-2130424188087533570",
+   "posted_at": "2026-12-08T22:08:02Z",
+   "author": "ChatGPT",
+   "date": "2026-12-08",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Give your dot its own email address (dotmail)",
+   "tip": "Your dot can now have its own email address: email it a task, forward it a message, or cc it on a thread, and it does the work and replies from its own address. To set it up, ask your dot to do it, or click your dot's profile on web or desktop. Rolling out to Pro and Business users, in preview for Enterprise; Plus is listed as coming soon.",
+   "source_type": "post",
+   "tags": [
+    "dots",
+    "email",
+    "dotmail",
+    "delegation"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2130424188087533570",
+   "added_at": "2026-12-09T05:06:54-07:00",
+   "edition": "2026-12-09",
+   "source_id": "x-2130424188087533570"
+  },
+  {
+   "id": "x-2130509296798409170",
+   "posted_at": "2026-12-09T03:46:13Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-08",
+   "topic": "Agents & security",
+   "subcategory": "MCP & tool access",
+   "title": "Mount MCP servers as a filesystem with openai/mcpfs",
+   "tip": "openai/mcpfs exposes one or more MCP servers as a read-only filesystem (Linux FUSE locally, or virtio-fs into a VM guest), so agents can use them with ordinary Unix tools: resources and skills are files, and each tool is a shell command with --help, named options or JSON input. The README's example mounts the OpenAI Docs MCP (https://developers.openai.com/mcp) and runs tools/search_openai_docs --query '...'. It's a developer demo, not production ready, so only mount servers you trust.",
+   "source_type": "post",
+   "tags": [
+    "mcp",
+    "filesystem",
+    "fuse",
+    "cli",
+    "agents",
+    "skills"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2130509296798409170",
+   "related_urls": [
+    "https://github.com/openai/mcpfs"
+   ],
+   "added_at": "2026-12-09T05:06:54-07:00",
+   "edition": "2026-12-09",
+   "source_id": "x-2130509296798409170"
+  },
+  {
+   "id": "x-2130319549237014534",
+   "posted_at": "2026-12-08T15:12:14Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-08",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Use the financial data bundled with ChatGPT for Financial Services",
+   "tip": "ChatGPT for Financial Services (a separate plan built on Enterprise) includes hosted data you can query without separate provider subscriptions: SEC EDGAR filings, Quartr earnings calls and decks, Daloopa historical financials (24-hour delay, 3,000 data points per user per month), Fiscal.ai, PitchBook, Crunchbase, LSEG/Reuters News (U.S. professionals at eligible firms only), Financial Modeling Prep prices, and Nasdaq quotes (delayed at least 15 minutes). Ask it to research companies, compare peers or build editable models, research notes and pitchbooks with citations.",
+   "source_type": "post",
+   "tags": [
+    "financial services",
+    "enterprise",
+    "data sources",
+    "sec edgar",
+    "pitchbook",
+    "research"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2130319549237014534",
+   "related_urls": [
+    "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services"
+   ],
+   "added_at": "2026-12-09T05:06:54-07:00",
+   "edition": "2026-12-09",
+   "source_id": "x-2130319549237014534"
   }
  ],
  "sources": [
@@ -4815,6 +4896,36 @@
    "date": "2026-12-07",
    "added_at": "2026-12-08T05:13:41-07:00",
    "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130424188087533570",
+   "type": "post",
+   "title": null,
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2130424188087533570",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T05:06:54-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130509296798409170",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2130509296798409170",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T05:06:54-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130319549237014534",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2130319549237014534",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T05:06:54-07:00",
+   "edition": "2026-12-09"
   }
  ],
  "schema_version": 2
