@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-09T05:06:54-07:00",
+ "last_run": "2026-12-10T05:05:22-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -198,6 +198,14 @@
    "window": "2026-12-08/2026-12-09",
    "tips_added": 3,
    "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-10T05:05:22-07:00",
+   "edition": "2026-12-10",
+   "window": "2026-12-09/2026-12-10",
+   "tips_added": 1,
+   "sources_added": 1,
    "source_summaries_updated": 0
   }
  ],
@@ -3978,6 +3986,29 @@
    "added_at": "2026-12-09T05:06:54-07:00",
    "edition": "2026-12-09",
    "source_id": "x-2130319549237014534"
+  },
+  {
+   "id": "x-2130773889240440918",
+   "posted_at": "2026-12-09T21:17:37Z",
+   "author": "ChatGPT",
+   "date": "2026-12-09",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Connect Labcorp and Quest lab results to Health in ChatGPT",
+   "tip": "You can now connect lab results from Labcorp and Quest Diagnostics (alongside Function) to Health in ChatGPT, then ask how your results have changed over time or have it help you prepare questions for your next doctor's visit. Open Health in ChatGPT to connect your lab results. ChatGPT can also help you find available doctor appointments through Zocdoc and lab appointments through Labcorp and Quest Diagnostics.",
+   "source_type": "post",
+   "tags": [
+    "health",
+    "lab results",
+    "labcorp",
+    "quest",
+    "zocdoc",
+    "appointments"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2130773889240440918",
+   "added_at": "2026-12-10T05:05:22-07:00",
+   "edition": "2026-12-10",
+   "source_id": "x-2130773889240440918"
   }
  ],
  "sources": [
@@ -4926,6 +4957,16 @@
    "date": "2026-12-08",
    "added_at": "2026-12-09T05:06:54-07:00",
    "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130773889240440918",
+   "type": "post",
+   "title": null,
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2130773889240440918",
+   "date": "2026-12-09",
+   "added_at": "2026-12-10T05:05:22-07:00",
+   "edition": "2026-12-10"
   }
  ],
  "schema_version": 2

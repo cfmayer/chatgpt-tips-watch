@@ -5,8 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-09T05:06:54-07:00</updated>
+  <updated>2026-12-10T05:05:22-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: Connect Labcorp and Quest lab results to Health in ChatGPT</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130773889240440918"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2130773889240440918"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130773889240440918</id>
+    <published>2026-12-09T21:17:37Z</published>
+    <updated>2026-12-10T05:05:22-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-10"/>
+    <summary>• Connect Labcorp and Quest lab results to Health in ChatGPT: You can now connect lab results from Labcorp and Quest Diagnostics (alongside Function) to Health in ChatGPT, then ask how your results have changed over time or have it help you prepare questions for your next doctor&#x27;s visit. Open Health in ChatGPT to connect your lab results. ChatGPT can also help you find available doctor appointments through Zocdoc and lab appointments through Labcorp and Quest Diagnostics. (Source: https://x.com/ChatGPT/status/2130773889240440918)</summary>
+  </entry>
   <entry>
     <title>Agents &amp; security › MCP &amp; tool access: Mount MCP servers as a filesystem with openai/mcpfs</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130509296798409170"/>
@@ -767,16 +778,5 @@
     <author><name>@ChatGPT</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• ChatGPT for Accounting plugins: The Accounting plugin and partner plugins help with month-end reports, bank reconciliation, data entry and audit prep, working with tools like QuickBooks, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet and Campfire. (Source: https://x.com/ChatGPT/status/2123159134963196357)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Mobile &amp; voice: Live Dictation</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123114715257946334"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2123114715257946334"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123114715257946334</id>
-    <published>2026-11-18T18:02:48Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Live Dictation: With Live Dictation, ChatGPT turns your speech into text as you talk, so you spend less time waiting for a message to finish transcribing. (Source: https://x.com/ChatGPT/status/2123114715257946334)</summary>
   </entry>
 </feed>
