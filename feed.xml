@@ -5,8 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-10T05:05:22-07:00</updated>
+  <updated>2026-12-11T05:11:14-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › App layout &amp; navigation: Customize the left sidebar and find pages and slides in Recents</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131197125086281741"/>
+    <link rel="related" href="https://x.com/romainhuet/status/2131197125086281741"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131197125086281741</id>
+    <published>2026-12-11T01:19:25Z</published>
+    <updated>2026-12-11T05:11:14-07:00</updated>
+    <author><name>@romainhuet</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>• Customize the left sidebar and find pages and slides in Recents: The December 10 release for ChatGPT and Codex on web and desktop makes the left sidebar fully customizable, so you can arrange it around what you use. Recents now also lists artifacts such as pages and slides, not just conversations, so you can jump back to a document you made from the same list. (Source: https://x.com/romainhuet/status/2131197125086281741)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Plugins &amp; work solutions: Connect Labcorp and Quest lab results to Health in ChatGPT</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130773889240440918"/>
@@ -767,16 +778,5 @@
     <author><name>@pvncher</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Report code-quality problems with /feedback: If you spot code-quality issues in GPT-written code (for example defensive &quot;just in case&quot; fallbacks that hide bugs), run `/feedback` and add a comment explaining what is wrong with it. (Source: https://x.com/pvncher/status/2123161169976348923)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Plugins &amp; work solutions: ChatGPT for Accounting plugins</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123159134963196357"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2123159134963196357"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123159134963196357</id>
-    <published>2026-11-18T20:59:18Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• ChatGPT for Accounting plugins: The Accounting plugin and partner plugins help with month-end reports, bank reconciliation, data entry and audit prep, working with tools like QuickBooks, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet and Campfire. (Source: https://x.com/ChatGPT/status/2123159134963196357)</summary>
   </entry>
 </feed>

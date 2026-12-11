@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-10T05:05:22-07:00",
+ "last_run": "2026-12-11T05:11:14-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -204,6 +204,14 @@
    "at": "2026-12-10T05:05:22-07:00",
    "edition": "2026-12-10",
    "window": "2026-12-09/2026-12-10",
+   "tips_added": 1,
+   "sources_added": 1,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-11T05:11:14-07:00",
+   "edition": "2026-12-11",
+   "window": "2026-12-10T12:05:22Z/2026-12-11T12:09:00Z",
    "tips_added": 1,
    "sources_added": 1,
    "source_summaries_updated": 0
@@ -4009,6 +4017,34 @@
    "added_at": "2026-12-10T05:05:22-07:00",
    "edition": "2026-12-10",
    "source_id": "x-2130773889240440918"
+  },
+  {
+   "id": "x-2131197125086281741",
+   "posted_at": "2026-12-11T01:19:25Z",
+   "author": "romainhuet",
+   "date": "2026-12-10",
+   "topic": "ChatGPT features",
+   "subcategory": "App layout & navigation",
+   "title": "Customize the left sidebar and find pages and slides in Recents",
+   "tip": "The December 10 release for ChatGPT and Codex on web and desktop makes the left sidebar fully customizable, so you can arrange it around what you use. Recents now also lists artifacts such as pages and slides, not just conversations, so you can jump back to a document you made from the same list.",
+   "source_type": "post",
+   "tags": [
+    "sidebar",
+    "recents",
+    "pages",
+    "slides",
+    "desktop",
+    "web",
+    "codex"
+   ],
+   "source_url": "https://x.com/romainhuet/status/2131197125086281741",
+   "related_urls": [
+    "https://x.com/edbayes/status/2131080065643667891"
+   ],
+   "credit": "@edbayes, quoted by @romainhuet",
+   "added_at": "2026-12-11T05:11:14-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131197125086281741"
   }
  ],
  "sources": [
@@ -4967,6 +5003,16 @@
    "date": "2026-12-09",
    "added_at": "2026-12-10T05:05:22-07:00",
    "edition": "2026-12-10"
+  },
+  {
+   "id": "x-2131197125086281741",
+   "type": "post",
+   "title": null,
+   "author": "romainhuet",
+   "url": "https://x.com/romainhuet/status/2131197125086281741",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T05:11:14-07:00",
+   "edition": "2026-12-11"
   }
  ],
  "schema_version": 2
