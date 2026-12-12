@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-11T05:11:14-07:00",
+ "last_run": "2026-12-12T05:15:12-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -214,6 +214,14 @@
    "window": "2026-12-10T12:05:22Z/2026-12-11T12:09:00Z",
    "tips_added": 1,
    "sources_added": 1,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "window": "2026-12-11/2026-12-12",
+   "tips_added": 24,
+   "sources_added": 14,
    "source_summaries_updated": 0
   }
  ],
@@ -4045,6 +4053,594 @@
    "added_at": "2026-12-11T05:11:14-07:00",
    "edition": "2026-12-11",
    "source_id": "x-2131197125086281741"
+  },
+  {
+   "id": "x-2131512542782447697",
+   "posted_at": "2026-12-11T22:12:46Z",
+   "author": "pvncher",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Turn on Persistent mode in Settings before looking for it",
+   "tip": "Persistent mode is off by default. In the ChatGPT desktop app go to Settings > General and turn on Persistent mode; that adds an infinity button (∞) to the model picker. Then pick GPT-6.3 Astra, select ∞ next to the reasoning slider (the picker shows Persistent, and reasoning effort is fixed while it is on) and send your prompt. It can use substantially more tokens, so you may hit usage limits sooner.",
+   "source_type": "post",
+   "tags": [
+    "persistent mode",
+    "settings",
+    "model picker",
+    "gpt-6.3 astra",
+    "desktop"
+   ],
+   "source_url": "https://x.com/pvncher/status/2131512542782447697",
+   "source_id": "x-2131470647322911217",
+   "related_urls": [
+    "https://learn.chatgpt.com/docs/long-running-work?surface=app#app-use-persistent-mode"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131470647322911217",
+   "posted_at": "2026-12-11T19:26:17Z",
+   "author": "pvncher",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Persistent mode replaces /goal; save it for open-ended, ambitious work",
+   "tip": "Persistent mode replaces goal mode: with an open-ended task Codex can keep working indefinitely, acting on your feedback about one part and continuing with the rest in the same turn instead of waiting for reminders. On supported models both /persistent and /goal turn it on, so you can keep typing /goal followed by your request. pvncher suggests using it for your most ambitious or creative tasks; your usual permissions and approvals still apply.",
+   "source_type": "post",
+   "tags": [
+    "persistent mode",
+    "/goal",
+    "/persistent",
+    "long-running"
+   ],
+   "source_url": "https://x.com/pvncher/status/2131470647322911217",
+   "related_urls": [
+    "https://learn.chatgpt.com/docs/long-running-work?surface=app#app-use-persistent-mode"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131470647322911217"
+  },
+  {
+   "id": "x-2131470647322911217-2",
+   "posted_at": "2026-12-11T19:26:17Z",
+   "author": "pvncher",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Let a persistent task wait for new input",
+   "tip": "Persistent mode can keep a task open while Codex waits for something to change. Tell it what to check, what to do when something changes and when to stop. While the app shows Resting, Codex is waiting between checks and uses no model tokens; it resumes on its own to check and act. For example, while you review a page in ChatGPT Space, Codex checks for new comments, makes the requested edits and replies in each thread.",
+   "source_type": "post",
+   "tags": [
+    "persistent mode",
+    "resting",
+    "monitoring",
+    "space"
+   ],
+   "source_url": "https://x.com/pvncher/status/2131470647322911217",
+   "related_urls": [
+    "https://learn.chatgpt.com/docs/long-running-work?surface=app#app-use-persistent-mode"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131470647322911217"
+  },
+  {
+   "id": "x-2131634402371518654",
+   "posted_at": "2026-12-12T06:17:00Z",
+   "author": "thsottiaux",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Prompting & reasoning effort",
+   "title": "Give GPT-6.3 Astra a time budget in plain words",
+   "tip": "GPT-6.3 Astra responds well to time-based constraints. Try \"Quick, I need this in 2 mins\" when speed matters, or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\" when quality matters.",
+   "source_type": "post",
+   "tags": [
+    "prompting",
+    "time budget",
+    "gpt-6.3 astra"
+   ],
+   "source_url": "https://x.com/thsottiaux/status/2131634402371518654",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131634402371518654"
+  },
+  {
+   "id": "x-2131636773654856163",
+   "posted_at": "2026-12-12T06:26:25Z",
+   "author": "gabrielchua",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Pair Persistent mode with an overnight deadline",
+   "tip": "Combine a deadline with Persistent mode for long jobs, e.g. \"Keep working on this through the night and show me the latest draft by 8am tomorrow\".",
+   "source_type": "post",
+   "tags": [
+    "persistent mode",
+    "deadline",
+    "overnight",
+    "prompting"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2131636773654856163",
+   "source_id": "x-2131634402371518654",
+   "credit": "@gabrielchua, quoting @thsottiaux",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131537806073684464",
+   "posted_at": "2026-12-11T23:53:09Z",
+   "author": "dkundel",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "State the work time in the prompt itself",
+   "tip": "dkundel's 40-second photorealistic forest-drive clip came from a single prompt on Persistent with a 6-hour budget. The prompt described the shot (POV from inside a car, low sun from the left, anamorphic lens flares), asked Astra to \"Create your own custom renderer in C++ or Rust to render on GPUs\", and ended with \"Work on this for 6h to get the best possible result you can achieve.\"",
+   "source_type": "post",
+   "tags": [
+    "persistent mode",
+    "time budget",
+    "rendering",
+    "prompt example"
+   ],
+   "source_url": "https://x.com/dkundel/status/2131537806073684464",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131537806073684464"
+  },
+  {
+   "id": "x-2131522632688291959",
+   "posted_at": "2026-12-11T22:52:52Z",
+   "author": "dkundel",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Batch feedback before you log off and give one shared deadline",
+   "tip": "Persistent mode is time aware, so you can queue several pieces of feedback at the end of the day and give a total budget. dkundel sent five messages in eight minutes to a thread already working on two cuts and wrapped up with \"You can use subagents to divide and conquer. In total for all things you have 6.5h\". Both cuts were ready about five and a half hours later.",
+   "source_type": "post",
+   "tags": [
+    "deadline",
+    "subagents",
+    "steering",
+    "codex",
+    "persistent mode"
+   ],
+   "source_url": "https://x.com/dkundel/status/2131522632688291959",
+   "source_id": "x-2131522632688291959",
+   "credit": "Article by @dkundel",
+   "related_urls": [
+    "https://x.com/i/article/2131467358212325377"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131522632688291959-2",
+   "posted_at": "2026-12-11T22:52:52Z",
+   "author": "dkundel",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Ask for status in the same thread; use side chats for experiments",
+   "tip": "With Persistent mode you no longer need /side just to check in: ask \"how much longer?\" in the working thread and Codex answers and keeps going. Use side chats instead to try other ideas, such as rendering alternative openings, without confusing the agent working on the main task.",
+   "source_type": "post",
+   "tags": [
+    "/side",
+    "side chat",
+    "status",
+    "steering",
+    "codex",
+    "persistent mode"
+   ],
+   "source_url": "https://x.com/dkundel/status/2131522632688291959",
+   "source_id": "x-2131522632688291959",
+   "credit": "Article by @dkundel",
+   "related_urls": [
+    "https://x.com/i/article/2131467358212325377"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131522632688291959-3",
+   "posted_at": "2026-12-11T22:52:52Z",
+   "author": "dkundel",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Plugins & design workflows",
+   "title": "Show Codex past work instead of describing motion",
+   "tip": "dkundel keeps a small \"motion library\" of HyperFrames components, made by giving the model existing motion videos and asking it to break them into individual scene components. Pointing Codex at those references (plus the app's source code and design-team references) worked better than describing how a cursor should move.",
+   "source_type": "post",
+   "tags": [
+    "references",
+    "animation",
+    "motion library",
+    "video",
+    "codex",
+    "persistent mode"
+   ],
+   "source_url": "https://x.com/dkundel/status/2131522632688291959",
+   "source_id": "x-2131522632688291959",
+   "credit": "Article by @dkundel",
+   "related_urls": [
+    "https://x.com/i/article/2131467358212325377"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131522632688291959-4",
+   "posted_at": "2026-12-11T22:52:52Z",
+   "author": "dkundel",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "title": "Comment on specific ideas with Annotations, steer from your phone",
+   "tip": "Select parts of Codex's response and leave Annotations to give feedback on individual ideas before asking it to proceed. When away from your desk, open Codex remote on your phone and steer the running session with a quick voice dictation; there is no need to queue the message separately.",
+   "source_type": "post",
+   "tags": [
+    "annotations",
+    "codex remote",
+    "mobile",
+    "dictation",
+    "codex",
+    "persistent mode"
+   ],
+   "source_url": "https://x.com/dkundel/status/2131522632688291959",
+   "source_id": "x-2131522632688291959",
+   "credit": "Article by @dkundel",
+   "related_urls": [
+    "https://x.com/i/article/2131467358212325377"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131522632688291959-5",
+   "posted_at": "2026-12-11T22:52:52Z",
+   "author": "dkundel",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Large builds & agent fleets",
+   "title": "Run parallel work in a new thread that @mentions the main one",
+   "tip": "To explore something in parallel (dkundel's case: picking the soundtrack while the video was being finished), start a new thread and @mention the other thread so the two can communicate when there are new edits. Codex can also spin up threads on other machines, for example to render alternative concepts or final 4K clips in parallel.",
+   "source_type": "post",
+   "tags": [
+    "threads",
+    "@mention",
+    "parallel",
+    "other machines",
+    "codex",
+    "persistent mode"
+   ],
+   "source_url": "https://x.com/dkundel/status/2131522632688291959",
+   "source_id": "x-2131522632688291959",
+   "credit": "Article by @dkundel",
+   "related_urls": [
+    "https://x.com/i/article/2131467358212325377"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131522632688291959-6",
+   "posted_at": "2026-12-11T22:52:52Z",
+   "author": "dkundel",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "title": "Let Astra watch its own renders",
+   "tip": "Every frame of an animation can look fine while the whole feels off. With video perception, Astra caught problems before they reached dkundel: watching the piano demo, it found and fixed a stutter where the hands moved at 24 frames per second in a 60 fps video.",
+   "source_type": "post",
+   "tags": [
+    "video understanding",
+    "review",
+    "animation",
+    "codex",
+    "persistent mode"
+   ],
+   "source_url": "https://x.com/dkundel/status/2131522632688291959",
+   "source_id": "x-2131522632688291959",
+   "credit": "Article by @dkundel",
+   "related_urls": [
+    "https://x.com/i/article/2131467358212325377"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131572449842242002",
+   "posted_at": "2026-12-12T02:10:49Z",
+   "author": "pvncher",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "title": "Send raw voice notes instead of transcribing them first",
+   "tip": "Skip external speech-to-text with GPT-6.3 Astra: it can process the audio file directly, so it hears things like laughing and pauses, and @RhysSullivan found its transcription more accurate too.",
+   "source_type": "post",
+   "tags": [
+    "audio",
+    "voice notes",
+    "speech-to-text",
+    "transcription"
+   ],
+   "source_url": "https://x.com/pvncher/status/2131572449842242002",
+   "credit": "@RhysSullivan, quoted by @pvncher",
+   "related_urls": [
+    "https://x.com/RhysSullivan/status/2131569080004145461"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131572449842242002"
+  },
+  {
+   "id": "x-2131566102622994683",
+   "posted_at": "2026-12-12T01:45:36Z",
+   "author": "romainhuet",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "title": "Get pitch feedback by singing or playing to it",
+   "tip": "romainhuet sang in French while playing guitar: GPT-6.3 Astra recognized the song, told him how to improve his pitch and made him a short vocal exercise.",
+   "source_type": "post",
+   "tags": [
+    "audio",
+    "music",
+    "coaching",
+    "voice"
+   ],
+   "source_url": "https://x.com/romainhuet/status/2131566102622994683",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131566102622994683"
+  },
+  {
+   "id": "x-2131497013447729453",
+   "posted_at": "2026-12-11T21:11:03Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "title": "Ask for an audio analysis first, then build on it",
+   "tip": "In OpenAI's music-room demo, all recordings (a multi-angle performance with two audio tracks) went to Codex with the prompt \"Analyze the audio tracks and mix the sound\". Astra identified the piece and how the instruments trade the melody. The follow-up used that analysis: \"Now use that mix and the three camera angles to make a music video. Follow the melody. Cut between the musicians as they trade the lead. Go wide when they share it. Add an elegant note visualizer along the bottom for both instruments.\"",
+   "source_type": "video",
+   "tags": [
+    "audio",
+    "video editing",
+    "codex",
+    "prompting",
+    "video"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2131497013447729453",
+   "video_timestamp": "1:45",
+   "credit": "Video by @OpenAIDevs with @romainhuet",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131497013447729453"
+  },
+  {
+   "id": "x-2131569893422018824",
+   "posted_at": "2026-12-12T02:00:39Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-11",
+   "topic": "OpenAI API",
+   "subcategory": "Audio & video input",
+   "title": "Analyze video in the Responses API with video_read",
+   "tip": "Video understanding in the Responses API (GPT-6.3 Astra only for now) uses a native video_read tool. The model works agentically, requesting a time range and frame rate to inspect parts of the file. Either upload the video with the Files API (purpose user_data) and pass it as an input_video_reference with execution \"server\", or host it yourself and answer the video_read tool calls statelessly.",
+   "source_type": "post",
+   "tags": [
+    "video understanding",
+    "responses api",
+    "video_read",
+    "files api"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2131569893422018824",
+   "related_urls": [
+    "https://developers.openai.com/api/docs/guides/tools-video-understanding"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131569893422018824"
+  },
+  {
+   "id": "x-2131569803852943782",
+   "posted_at": "2026-12-12T02:00:18Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-11",
+   "topic": "OpenAI API",
+   "subcategory": "Audio & video input",
+   "title": "Pass audio as input_audio in the Responses API",
+   "tip": "The Responses API accepts audio files and embedded audio data as input. Upload a file with the Files API (purpose user_data) and include it as {\"type\": \"input_audio\", \"file_id\": ...} next to your input_text. The model analyzes speech, music and background sounds, so you can ask things like what interrupted a speaker and when.",
+   "source_type": "post",
+   "tags": [
+    "audio understanding",
+    "responses api",
+    "input_audio"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2131569803852943782",
+   "related_urls": [
+    "https://developers.openai.com/api/docs/guides/audio-understanding"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131569803852943782"
+  },
+  {
+   "id": "x-2131510053069087090",
+   "posted_at": "2026-12-11T22:02:52Z",
+   "author": "steipete",
+   "date": "2026-12-11",
+   "topic": "OpenAI API",
+   "subcategory": "Responses API & reasoning",
+   "title": "Turn on persistent reasoning in the API",
+   "tip": "Persistent reasoning (beta in the Responses API) gives GPT-6.3 Astra up to 24 hours on one task. Set reasoning.experimental.persistent.deadline to \"24h\" (the only supported value), include the hosted clock tool ({\"type\": \"clock\"}) and leave reasoning effort unset; the docs' examples also run it with background: true. steipete finds it far better than /goal.",
+   "source_type": "post",
+   "tags": [
+    "persistent reasoning",
+    "responses api",
+    "background mode",
+    "clock tool"
+   ],
+   "source_url": "https://x.com/steipete/status/2131510053069087090",
+   "credit": "@badlogicgames, quoted by @steipete",
+   "related_urls": [
+    "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+    "https://x.com/badlogicgames/status/2131480908494741941"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131510053069087090"
+  },
+  {
+   "id": "x-2131473806346813510",
+   "posted_at": "2026-12-11T19:38:50Z",
+   "author": "thsottiaux",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "Deprecations & availability",
+   "title": "Update the desktop app or CLI to get GPT-6.3 Astra",
+   "tip": "GPT-6.3 Astra is rolling out with 3x the usage of GPT-6.2 Astra on paid plans (Plus, Pro and Business). If you don't see it in Codex, update the desktop app or the CLI; Persistent mode comes with it.",
+   "source_type": "post",
+   "tags": [
+    "gpt-6.3 astra",
+    "availability",
+    "usage limits",
+    "cli",
+    "desktop"
+   ],
+   "source_url": "https://x.com/thsottiaux/status/2131473806346813510",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131473806346813510"
+  },
+  {
+   "id": "x-2131582314325082147",
+   "posted_at": "2026-12-12T02:50:01Z",
+   "author": "pvncher",
+   "date": "2026-12-11",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "title": "Report GPT-6.3 Astra problems with /feedback and share the id",
+   "tip": "If something goes wrong with GPT-6.3 Astra in Codex, run /feedback and pass the resulting id along with a description of the issue; pvncher asked people to reply to his post with the issue and id.",
+   "source_type": "post",
+   "tags": [
+    "/feedback",
+    "bug report",
+    "gpt-6.3 astra"
+   ],
+   "source_url": "https://x.com/pvncher/status/2131582314325082147",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131582314325082147"
+  },
+  {
+   "id": "x-2131467108550905874",
+   "posted_at": "2026-12-11T19:12:14Z",
+   "author": "danshipper",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "Reviews & evaluations",
+   "title": "Don't assume Persistent beats Extra High on scoped coding fixes",
+   "tip": "On Every's senior-engineer benchmark (fix a breaking, vibe-coded codebase), GPT-6.3 Astra scored 90% at Extra High but 69% with persistence: it spent too long and overbuilt the solution. Dan Shipper's take is that persistence needs tuning to be reliably useful, so try Extra High first for well-defined fixes.",
+   "source_type": "video",
+   "tags": [
+    "persistent mode",
+    "extra high",
+    "coding",
+    "review",
+    "gpt-6.3 astra",
+    "video"
+   ],
+   "source_url": "https://x.com/danshipper/status/2131467108550905874",
+   "video_timestamp": "4:29",
+   "source_id": "x-2131467108550905874",
+   "credit": "Video by @danshipper (Every)",
+   "related_urls": [
+    "https://every.to/vibe-check/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131467108550905874-2",
+   "posted_at": "2026-12-11T19:12:14Z",
+   "author": "danshipper",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "Reviews & evaluations",
+   "title": "Tell Astra which tickets to leave alone",
+   "tip": "Clearing a backlog, GPT-6.3 Astra opened 26 PRs in about 20 minutes and 21 were approvable, but it also worked tickets that were waiting on a decision or already done. If you hand it a queue, say which items are off limits, and reach for a more careful model when you need minimal changes.",
+   "source_type": "video",
+   "tags": [
+    "backlog",
+    "pull requests",
+    "coding",
+    "review",
+    "gpt-6.3 astra",
+    "video"
+   ],
+   "source_url": "https://x.com/danshipper/status/2131467108550905874",
+   "video_timestamp": "4:29",
+   "source_id": "x-2131467108550905874",
+   "credit": "Video by @danshipper (Every)",
+   "related_urls": [
+    "https://every.to/vibe-check/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131467108550905874-3",
+   "posted_at": "2026-12-11T19:12:14Z",
+   "author": "danshipper",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "Reviews & evaluations",
+   "title": "Use it as a concise editor and second pair of eyes",
+   "tip": "Every found GPT-6.3 Astra writes clean, minimal, friendly prose (lots of \"I\" and \"you\"). Dan Shipper reaches for it to clean up a draft or as a second opinion when other models haven't got it right, but not when he wants long, critic-style thinking-partner output.",
+   "source_type": "video",
+   "tags": [
+    "writing",
+    "editing",
+    "review",
+    "gpt-6.3 astra",
+    "video"
+   ],
+   "source_url": "https://x.com/danshipper/status/2131467108550905874",
+   "video_timestamp": "2:21",
+   "source_id": "x-2131467108550905874",
+   "credit": "Video by @danshipper (Every)",
+   "related_urls": [
+    "https://every.to/vibe-check/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131551718697496833",
+   "posted_at": "2026-12-12T00:48:26Z",
+   "author": "kagigz",
+   "date": "2026-12-11",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Browse the OpenAI Developers Showcase for builds you can learn from",
+   "tip": "The OpenAI Developers Showcase collects games, apps, websites, animated shorts and API demos built with Codex and the OpenAI API, so you can see how they were made. kagigz says GPT-6.3 Astra built her showcase reel too, using video understanding to make the transitions.",
+   "source_type": "post",
+   "tags": [
+    "showcase",
+    "examples",
+    "games",
+    "video"
+   ],
+   "source_url": "https://x.com/kagigz/status/2131551718697496833",
+   "related_urls": [
+    "https://developers.openai.com/showcase"
+   ],
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131551718697496833"
   }
  ],
  "sources": [
@@ -5013,6 +5609,156 @@
    "date": "2026-12-10",
    "added_at": "2026-12-11T05:11:14-07:00",
    "edition": "2026-12-11"
+  },
+  {
+   "type": "video",
+   "title": "What will you build now that your projects can see and hear? (GPT-6.3 Astra audio and video understanding)",
+   "duration_s": 151,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Video by @OpenAIDevs with @romainhuet",
+   "summary": "Launch reel (racing game from a photo, piano coaching in 3D, a gripper simulated and printed, Persistent mode toggled from the model picker), then Romain Huet in OpenAI's music room: Codex with GPT-6.3 Astra identifies a Rachmaninoff cello sonata from the raw audio, mixes the tracks, and edits three camera angles into a music video that follows the melody.",
+   "id": "x-2131497013447729453",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2131497013447729453",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "type": "video",
+   "title": "Every Vibe Check: GPT-6.3 Astra",
+   "duration_s": 758,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Video by @danshipper (Every)",
+   "summary": "Every's day-0 review across writing, coding, design, knowledge work and audio. Strong concise writing and a big coding gain (90% on their senior-engineer benchmark at Extra High), but persistence overbuilt on that task, the junior-engineer backlog run was too aggressive, design defaults are samey, slides are weak, and native audio understanding is the standout.",
+   "id": "x-2131467108550905874",
+   "author": "danshipper",
+   "url": "https://x.com/danshipper/status/2131467108550905874",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131470647322911217",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2131512542782447697",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131634402371518654",
+   "type": "post",
+   "title": null,
+   "author": "thsottiaux",
+   "url": "https://x.com/thsottiaux/status/2131634402371518654",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131537806073684464",
+   "type": "post",
+   "title": null,
+   "author": "dkundel",
+   "url": "https://x.com/dkundel/status/2131537806073684464",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131522632688291959",
+   "type": "post",
+   "title": null,
+   "author": "dkundel",
+   "url": "https://x.com/dkundel/status/2131522632688291959",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131572449842242002",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2131572449842242002",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131566102622994683",
+   "type": "post",
+   "title": null,
+   "author": "romainhuet",
+   "url": "https://x.com/romainhuet/status/2131566102622994683",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131569893422018824",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2131569893422018824",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131569803852943782",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2131569803852943782",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131510053069087090",
+   "type": "post",
+   "title": null,
+   "author": "steipete",
+   "url": "https://x.com/steipete/status/2131510053069087090",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131473806346813510",
+   "type": "post",
+   "title": null,
+   "author": "thsottiaux",
+   "url": "https://x.com/thsottiaux/status/2131473806346813510",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131582314325082147",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2131582314325082147",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131551718697496833",
+   "type": "post",
+   "title": null,
+   "author": "kagigz",
+   "url": "https://x.com/kagigz/status/2131551718697496833",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:15:12-07:00",
+   "edition": "2026-12-12"
   }
  ],
  "schema_version": 2

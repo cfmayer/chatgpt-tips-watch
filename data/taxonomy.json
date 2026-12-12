@@ -57,6 +57,10 @@
   {
    "name": "Cloud environments",
    "keywords": []
+  },
+  {
+   "name": "Persistent mode",
+   "keywords": []
   }
  ],
  "ChatGPT features": [
@@ -161,6 +165,10 @@
     "blender",
     "pcg"
    ]
+  },
+  {
+   "name": "Audio & video understanding",
+   "keywords": []
   }
  ],
  "OpenAI API": [
@@ -204,6 +212,10 @@
     "predicate",
     "score"
    ]
+  },
+  {
+   "name": "Audio & video input",
+   "keywords": []
   }
  ],
  "Agents & security": [

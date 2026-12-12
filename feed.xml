@@ -5,8 +5,174 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-11T05:11:14-07:00</updated>
+  <updated>2026-12-12T05:15:12-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Codex › Prompting &amp; reasoning effort: Give GPT-6.3 Astra a time budget in plain words</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131634402371518654"/>
+    <link rel="related" href="https://x.com/thsottiaux/status/2131634402371518654"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131634402371518654</id>
+    <published>2026-12-12T06:17:00Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@thsottiaux</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Give GPT-6.3 Astra a time budget in plain words: GPT-6.3 Astra responds well to time-based constraints. Try &quot;Quick, I need this in 2 mins&quot; when speed matters, or &quot;You can take 20 mins on this, no problem it&#x27;s not urgent and I prefer it to be very polished&quot; when quality matters.
+• Pair Persistent mode with an overnight deadline: Combine a deadline with Persistent mode for long jobs, e.g. &quot;Keep working on this through the night and show me the latest draft by 8am tomorrow&quot;. (Source: https://x.com/thsottiaux/status/2131634402371518654)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Feedback &amp; app: Report GPT-6.3 Astra problems with /feedback and share the id</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131582314325082147"/>
+    <link rel="related" href="https://x.com/pvncher/status/2131582314325082147"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131582314325082147</id>
+    <published>2026-12-12T02:50:01Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Report GPT-6.3 Astra problems with /feedback and share the id: If something goes wrong with GPT-6.3 Astra in Codex, run /feedback and pass the resulting id along with a description of the issue; pvncher asked people to reply to his post with the issue and id. (Source: https://x.com/pvncher/status/2131582314325082147)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: Send raw voice notes instead of transcribing them first</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131572449842242002"/>
+    <link rel="related" href="https://x.com/pvncher/status/2131572449842242002"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131572449842242002</id>
+    <published>2026-12-12T02:10:49Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Send raw voice notes instead of transcribing them first: Skip external speech-to-text with GPT-6.3 Astra: it can process the audio file directly, so it hears things like laughing and pauses, and @RhysSullivan found its transcription more accurate too. (Source: https://x.com/pvncher/status/2131572449842242002)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Audio &amp; video input: Analyze video in the Responses API with video_read</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131569893422018824"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2131569893422018824"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131569893422018824</id>
+    <published>2026-12-12T02:00:39Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Analyze video in the Responses API with video_read: Video understanding in the Responses API (GPT-6.3 Astra only for now) uses a native video_read tool. The model works agentically, requesting a time range and frame rate to inspect parts of the file. Either upload the video with the Files API (purpose user_data) and pass it as an input_video_reference with execution &quot;server&quot;, or host it yourself and answer the video_read tool calls statelessly. (Source: https://x.com/TheRealAdamG/status/2131569893422018824)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Audio &amp; video input: Pass audio as input_audio in the Responses API</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131569803852943782"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2131569803852943782"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131569803852943782</id>
+    <published>2026-12-12T02:00:18Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Pass audio as input_audio in the Responses API: The Responses API accepts audio files and embedded audio data as input. Upload a file with the Files API (purpose user_data) and include it as {&quot;type&quot;: &quot;input_audio&quot;, &quot;file_id&quot;: ...} next to your input_text. The model analyzes speech, music and background sounds, so you can ask things like what interrupted a speaker and when. (Source: https://x.com/TheRealAdamG/status/2131569803852943782)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: Get pitch feedback by singing or playing to it</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131566102622994683"/>
+    <link rel="related" href="https://x.com/romainhuet/status/2131566102622994683"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131566102622994683</id>
+    <published>2026-12-12T01:45:36Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@romainhuet</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Get pitch feedback by singing or playing to it: romainhuet sang in French while playing guitar: GPT-6.3 Astra recognized the song, told him how to improve his pitch and made him a short vocal exercise. (Source: https://x.com/romainhuet/status/2131566102622994683)</summary>
+  </entry>
+  <entry>
+    <title>Models › 3D &amp; game workflows: Browse the OpenAI Developers Showcase for builds you can learn from</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131551718697496833"/>
+    <link rel="related" href="https://x.com/kagigz/status/2131551718697496833"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131551718697496833</id>
+    <published>2026-12-12T00:48:26Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@kagigz</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Browse the OpenAI Developers Showcase for builds you can learn from: The OpenAI Developers Showcase collects games, apps, websites, animated shorts and API demos built with Codex and the OpenAI API, so you can see how they were made. kagigz says GPT-6.3 Astra built her showcase reel too, using video understanding to make the transitions. (Source: https://x.com/kagigz/status/2131551718697496833)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: State the work time in the prompt itself</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131537806073684464"/>
+    <link rel="related" href="https://x.com/dkundel/status/2131537806073684464"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131537806073684464</id>
+    <published>2026-12-11T23:53:09Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@dkundel</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• State the work time in the prompt itself: dkundel&#x27;s 40-second photorealistic forest-drive clip came from a single prompt on Persistent with a 6-hour budget. The prompt described the shot (POV from inside a car, low sun from the left, anamorphic lens flares), asked Astra to &quot;Create your own custom renderer in C++ or Rust to render on GPUs&quot;, and ended with &quot;Work on this for 6h to get the best possible result you can achieve.&quot; (Source: https://x.com/dkundel/status/2131537806073684464)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: Batch feedback before you log off and give one shared deadline</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131522632688291959"/>
+    <link rel="related" href="https://x.com/dkundel/status/2131522632688291959"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131522632688291959</id>
+    <published>2026-12-11T22:52:52Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@dkundel</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Batch feedback before you log off and give one shared deadline: Persistent mode is time aware, so you can queue several pieces of feedback at the end of the day and give a total budget. dkundel sent five messages in eight minutes to a thread already working on two cuts and wrapped up with &quot;You can use subagents to divide and conquer. In total for all things you have 6.5h&quot;. Both cuts were ready about five and a half hours later.
+• Ask for status in the same thread; use side chats for experiments: With Persistent mode you no longer need /side just to check in: ask &quot;how much longer?&quot; in the working thread and Codex answers and keeps going. Use side chats instead to try other ideas, such as rendering alternative openings, without confusing the agent working on the main task.
+• Show Codex past work instead of describing motion: dkundel keeps a small &quot;motion library&quot; of HyperFrames components, made by giving the model existing motion videos and asking it to break them into individual scene components. Pointing Codex at those references (plus the app&#x27;s source code and design-team references) worked better than describing how a cursor should move.
+• Comment on specific ideas with Annotations, steer from your phone: Select parts of Codex&#x27;s response and leave Annotations to give feedback on individual ideas before asking it to proceed. When away from your desk, open Codex remote on your phone and steer the running session with a quick voice dictation; there is no need to queue the message separately.
+• Run parallel work in a new thread that @mentions the main one: To explore something in parallel (dkundel&#x27;s case: picking the soundtrack while the video was being finished), start a new thread and @mention the other thread so the two can communicate when there are new edits. Codex can also spin up threads on other machines, for example to render alternative concepts or final 4K clips in parallel.
+• Let Astra watch its own renders: Every frame of an animation can look fine while the whole feels off. With video perception, Astra caught problems before they reached dkundel: watching the piano demo, it found and fixed a stutter where the hands moved at 24 frames per second in a 60 fps video. (Source: https://x.com/dkundel/status/2131522632688291959)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: Persistent mode replaces /goal; save it for open-ended, ambitious work</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131470647322911217"/>
+    <link rel="related" href="https://x.com/pvncher/status/2131512542782447697"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131470647322911217</id>
+    <published>2026-12-11T19:26:17Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Persistent mode replaces /goal; save it for open-ended, ambitious work: Persistent mode replaces goal mode: with an open-ended task Codex can keep working indefinitely, acting on your feedback about one part and continuing with the rest in the same turn instead of waiting for reminders. On supported models both /persistent and /goal turn it on, so you can keep typing /goal followed by your request. pvncher suggests using it for your most ambitious or creative tasks; your usual permissions and approvals still apply.
+• Let a persistent task wait for new input: Persistent mode can keep a task open while Codex waits for something to change. Tell it what to check, what to do when something changes and when to stop. While the app shows Resting, Codex is waiting between checks and uses no model tokens; it resumes on its own to check and act. For example, while you review a page in ChatGPT Space, Codex checks for new comments, makes the requested edits and replies in each thread.
+• Turn on Persistent mode in Settings before looking for it: Persistent mode is off by default. In the ChatGPT desktop app go to Settings &gt; General and turn on Persistent mode; that adds an infinity button (∞) to the model picker. Then pick GPT-6.3 Astra, select ∞ next to the reasoning slider (the picker shows Persistent, and reasoning effort is fixed while it is on) and send your prompt. It can use substantially more tokens, so you may hit usage limits sooner. (Source: https://x.com/pvncher/status/2131512542782447697)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Responses API &amp; reasoning: Turn on persistent reasoning in the API</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131510053069087090"/>
+    <link rel="related" href="https://x.com/steipete/status/2131510053069087090"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131510053069087090</id>
+    <published>2026-12-11T22:02:52Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@steipete</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Turn on persistent reasoning in the API: Persistent reasoning (beta in the Responses API) gives GPT-6.3 Astra up to 24 hours on one task. Set reasoning.experimental.persistent.deadline to &quot;24h&quot; (the only supported value), include the hosted clock tool ({&quot;type&quot;: &quot;clock&quot;}) and leave reasoning effort unset; the docs&#x27; examples also run it with background: true. steipete finds it far better than /goal. (Source: https://x.com/steipete/status/2131510053069087090)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: What will you build now that your projects can see and hear? (GPT-6.3 Astra audio and video understanding)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131497013447729453"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2131497013447729453"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131497013447729453</id>
+    <published>2026-12-11T21:11:03Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>Launch reel (racing game from a photo, piano coaching in 3D, a gripper simulated and printed, Persistent mode toggled from the model picker), then Romain Huet in OpenAI&#x27;s music room: Codex with GPT-6.3 Astra identifies a Rachmaninoff cello sonata from the raw audio, mixes the tracks, and edits three camera angles into a music video that follows the melody.
+• 1:45 Ask for an audio analysis first, then build on it: In OpenAI&#x27;s music-room demo, all recordings (a multi-angle performance with two audio tracks) went to Codex with the prompt &quot;Analyze the audio tracks and mix the sound&quot;. Astra identified the piece and how the instruments trade the melody. The follow-up used that analysis: &quot;Now use that mix and the three camera angles to make a music video. Follow the melody. Cut between the musicians as they trade the lead. Go wide when they share it. Add an elegant note visualizer along the bottom for both instruments.&quot; (Source: https://x.com/OpenAIDevs/status/2131497013447729453)</summary>
+  </entry>
+  <entry>
+    <title>Models › Deprecations &amp; availability: Update the desktop app or CLI to get GPT-6.3 Astra</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131473806346813510"/>
+    <link rel="related" href="https://x.com/thsottiaux/status/2131473806346813510"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131473806346813510</id>
+    <published>2026-12-11T19:38:50Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@thsottiaux</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Update the desktop app or CLI to get GPT-6.3 Astra: GPT-6.3 Astra is rolling out with 3x the usage of GPT-6.2 Astra on paid plans (Plus, Pro and Business). If you don&#x27;t see it in Codex, update the desktop app or the CLI; Persistent mode comes with it. (Source: https://x.com/thsottiaux/status/2131473806346813510)</summary>
+  </entry>
+  <entry>
+    <title>Models › Reviews &amp; evaluations: Every Vibe Check: GPT-6.3 Astra</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131467108550905874"/>
+    <link rel="related" href="https://x.com/danshipper/status/2131467108550905874"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131467108550905874</id>
+    <published>2026-12-11T19:12:14Z</published>
+    <updated>2026-12-12T05:15:12-07:00</updated>
+    <author><name>@danshipper</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>Every&#x27;s day-0 review across writing, coding, design, knowledge work and audio. Strong concise writing and a big coding gain (90% on their senior-engineer benchmark at Extra High), but persistence overbuilt on that task, the junior-engineer backlog run was too aggressive, design defaults are samey, slides are weak, and native audio understanding is the standout.
+• 2:21 Use it as a concise editor and second pair of eyes: Every found GPT-6.3 Astra writes clean, minimal, friendly prose (lots of &quot;I&quot; and &quot;you&quot;). Dan Shipper reaches for it to clean up a draft or as a second opinion when other models haven&#x27;t got it right, but not when he wants long, critic-style thinking-partner output.
+• 4:29 Don&#x27;t assume Persistent beats Extra High on scoped coding fixes: On Every&#x27;s senior-engineer benchmark (fix a breaking, vibe-coded codebase), GPT-6.3 Astra scored 90% at Extra High but 69% with persistence: it spent too long and overbuilt the solution. Dan Shipper&#x27;s take is that persistence needs tuning to be reliably useful, so try Extra High first for well-defined fixes.
+• 4:29 Tell Astra which tickets to leave alone: Clearing a backlog, GPT-6.3 Astra opened 26 PRs in about 20 minutes and 21 were approvable, but it also worked tickets that were waiting on a decision or already done. If you hand it a queue, say which items are off limits, and reach for a more careful model when you need minimal changes. (Source: https://x.com/danshipper/status/2131467108550905874)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › App layout &amp; navigation: Customize the left sidebar and find pages and slides in Recents</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131197125086281741"/>
@@ -588,195 +754,5 @@
     <author><name>@TheRealAdamG</name></author>
     <category term="edition-2026-11-21"/>
     <summary>• Agents API now supports Daybreak access: The Agents API supports Daybreak access, making it easier to build long-running security agents. Early use cases listed: investigating suspicious activity, implementing new security updates, verifying security fixes, and triaging investigations for human review. (Source: https://x.com/TheRealAdamG/status/2123954392751612126)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Mobile &amp; voice: Calling a dot from Apple CarPlay (demo)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123924316110966824"/>
-    <link rel="related" href="https://x.com/romainhuet/status/2123924316110966824"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123924316110966824</id>
-    <published>2026-11-20T23:39:52Z</published>
-    <updated>2026-11-21T05:08:29-07:00</updated>
-    <author><name>@romainhuet</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>Romain Huet calls his dot from CarPlay while driving, asks about an upcoming talk, and has it prepare a docs/demo update as a draft PR.
-• 0:09 Call your dot from Apple CarPlay: You can call your dot from Apple CarPlay and work with it by voice while driving. In the demo Romain asks it about tomorrow&#x27;s talk (it pulls up the calendar invite) and has it update a demo and docs, test them, and open one draft PR tagging two colleagues for review. (Source: https://x.com/romainhuet/status/2123924316110966824)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Ultrafast &amp; fast iteration: How I stay in the flow with Ultrafast (Dominik Kundel)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123868868963889153"/>
-    <link rel="related" href="https://x.com/dkundel/status/2123868868963889153"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123868868963889153</id>
-    <published>2026-11-20T19:59:32Z</published>
-    <updated>2026-11-21T05:08:29-07:00</updated>
-    <author><name>@dkundel</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• Iterate on UI with Ultrafast instead of one long task: When you don&#x27;t yet know exactly what a UI should look like, start with a rough direction, get something on screen fast, and react to what Codex builds with small rounds of feedback. With Ultrafast each change often takes only a couple of seconds, so you stay in the zone instead of waiting on a long high-reasoning task.
-• Set up the fast loop: hot reload + in-app browser: Run a dev server with hot module reloading so changes show up as soon as Codex makes them, and keep the site open in the in-app browser next to the chat so you see results while you prompt.
-• Short tasks, annotations and dictation: Send one small piece of feedback at a time. Use annotations to point at the exact element you want changed instead of describing where it is, and use dictation or voice mode to queue several small tasks while you keep looking at the result. A keyboard shortcut for dictation (or a Codex Micro) makes queuing feedback while scrolling a page quick.
-• Start at Light/Low reasoning for quick edits: Most quick UI instructions are easy, so start with Light or Low reasoning. For something more nuanced, like designing an animation, switch to High, then go back to Low.
-• Keep verification out of the quick loop: For small visual edits, tell Codex to focus on the code changes while you check the result in the browser yourself. Once you&#x27;re happy, ask it to write the relevant tests and run the additional checks.
-• Use the same loop for slides, documents and spreadsheets: Instead of asking for a full deck, go one slide at a time and give feedback; for documents, give feedback passage by passage as you read. Ultrafast suits tasks that rely mostly on the model&#x27;s intelligence and need little validation between changes: slides, documents, spreadsheets, and computer-use tasks made of quick actions.
-• When Ultrafast helps less: Faster token generation doesn&#x27;t make the whole task 4.5× faster: if most of a turn is spent waiting on a build, test suite, compiler, other tool calls or image generation, the speedup is smaller. For well-defined tasks that need lots of experimentation and validation, or that you&#x27;re happy to leave running overnight, the extra speed matters less.
-• Try service_tier ultrafast where model time dominates: In the API, compare time spent waiting on the model versus waiting on tools. Good candidates: summaries and Q&amp;A over a document already in context, fast tool calls and computer use (e.g. form filling, ideally with a code mode that writes a script to fill several fields at once), and voice experiences as a backend model alongside GPT-Live-1. Set service_tier to ultrafast and measure time to result. For GPT-6.2 Astra and Sol the promotional rate is 3× Standard through February 28, 2027 (6× from March 1). (Source: https://x.com/dkundel/status/2123868868963889153)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Space: Space for Plus: quick guide (4 clips)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123850912867471807"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2123850912867471807"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123850912867471807</id>
-    <published>2026-11-20T18:48:11Z</published>
-    <updated>2026-11-21T05:08:29-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>Four short clips: scheduled tasks that keep a page updated, an interactive study guide reshaped via the chat sidebar, a one-prompt brand restyle, and sharing a page with a collaborator.
-• Space is on Plus, with mobile editing: Plus users can now use Space to collaborate with others alongside ChatGPT on interactive pages, slides and sites, and ChatGPT can keep them updated for you. Pages can now be edited on mobile.
-• 0:02 Restyle a whole page with one prompt: Open the floating prompt box over a page and ask for a page-wide restyle. The demo: &quot;@ChatGPT Make the guidelines feel like an extension of our new website. Use the same typography, colors, and imagery.&quot; turned a brand-guidelines page into the new theme in one step.
-• 0:07 See what keeps a page updated: the clock icon: In a Space page, click the clock icon in the top bar to open Scheduled tasks (&quot;ChatGPT can keep this page updated for you&quot;). The demo shows hourly tasks such as auto-updating a to-do list and refreshing a checklist from Slack.
-• 0:19 Mention a dot in the page chat to restructure a page: Use the page&#x27;s chat sidebar to ask for layout changes. The demo prompt: &quot;@Sara&#x27;s dot Remove all the long text (put it under in text) and make this more visual&quot;, which put an interactive chart up front with sliders below and moved the explanation under the visual.
-• 0:26 Share a page with specific people and roles: Click Share in the top right, add people by name, pick their access level (for example Viewer), then click Share. (Source: https://x.com/ChatGPT/status/2123850912867471807)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Sites: Sites and the future of web experiences (OpenAI DevDay talk)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-QRm7VNMnurA"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=QRm7VNMnurA"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-QRm7VNMnurA</id>
-    <published>2026-11-13T09:17:33.000Z</published>
-    <updated>2026-11-20T05:10:06-07:00</updated>
-    <author><name>@kagigz</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>DevDay talk by Katia Gil Guzman (@kagigz) and Jon Abrams introducing ChatGPT Sites: building and publishing a full-stack site from one Codex prompt, scheduled data refreshes, access and sharing controls, a read/write Linear connector, Annotation mode for visual edits, and exposing site tools to agents with WebMCP.
-• 3:15 Publish a Site from one detailed Codex prompt: Point Codex at existing data (a Google Sheet in the demo) and describe the whole app in one prompt: the design system to use, what must be visible on the first screen, filters, views (list, board, calendar) and links to open. The demo prompt: &quot;Can you turn this sheet into a launch radar app in a new folder and then publish it as a site?&quot; followed by those requirements. The result includes a built-in SQLite database.
-• 4:02 Keep a Site&#x27;s data fresh with a scheduled task: Ask Codex to set up a recurring refresh, for example &quot;Can you keep this site up-to-date every morning using the launch briefs linked from the sheet.&quot; It creates a scheduled task (shown later as Repeat: Daily, 8:00 AM).
-• 6:06 Sites are private by default: Sites come with Sign in with ChatGPT and start restricted. Use the &quot;Who can access&quot; menu to choose Only you, Specific people, Your organization or Public.
-• 7:28 Add a read/write connector so each user sees their own data: Ask Codex to add a connector to the site with read and write access (Linear in the demo) so each signed-in person sees their own assigned tickets and can change a status or description and save it back.
-• 9:28 Give a teammate Editor access: Click Share, add the person, and set their permission to Editor so they can make structural changes to the site.
-• 13:14 Edit visually with Annotation mode: Click the Annotate button and allow annotation mode when the site asks. Then click a UI component, adjust it with the on-screen controls, and confirm the change in the Codex chat to apply it.
-• 16:03 Expose site tools to agents with WebMCP: WebMCP is a browser standard that lets an agent call a site&#x27;s tools directly instead of clicking through the UI. In the demo the agent opens the site&#x27;s &quot;Available site tools&quot; and uses a &quot;Suggest items&quot; tool to answer a gift request built from Slack DMs. (Source: https://www.youtube.com/watch?v=QRm7VNMnurA)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Mobile &amp; voice: New ChatGPT mobile design with dots</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123557171321561133"/>
-    <link rel="related" href="https://x.com/thsottiaux/status/2123557171321561133"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123557171321561133</id>
-    <published>2026-11-19T23:17:19Z</published>
-    <updated>2026-11-19T21:59:58-07:00</updated>
-    <author><name>@thsottiaux</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>iOS onboarding for the new ChatGPT mobile design: the dot offers integrations in chat, a grid of modules (Projects, Images, Scheduled, Codex, Plugins, Health, Sites and more), and pinning modules to the tab bar.
-• Dots are expanding to Plus and Business: Dots are being tested with a small number of ChatGPT Plus users, and rolling out to all ChatGPT Business Standard users.
-• Try the new ChatGPT mobile design: A new ChatGPT mobile experience is rolling out to Pro users who have (or can create) a dot: the dot gets its own tab, and you can pin Codex, Projects, Images and more to the tab bar. Turn it on or off in Settings &gt; New ChatGPT Design.
-• Pin Codex in the new mobile app: In the new ChatGPT mobile experience, pin Codex to the tab bar for quick access.
-• 0:14 Connect apps from the dot chat: Your dot can offer integrations right in the chat, such as a Connect button for Gmail.
-• 0:15 Find modules behind the grid icon: The grid icon at the bottom right of the tab bar opens modules such as Projects, Images, Scheduled, Codex, Plugins, Health and Sites.
-• 0:17 Pin a module to the tab bar: Tap and hold a module (for example Codex) and choose Pin to tab bar, or Reorder. (Source: https://x.com/thsottiaux/status/2123557171321561133)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Large builds &amp; agent fleets: Performance Factory regression workflow (diagram)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123471880292299171"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2123471880292299171"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123471880292299171</id>
-    <published>2026-11-19T17:42:03Z</published>
-    <updated>2026-11-19T21:59:58-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Diagram of the Performance Factory loop: a regression is detected, an agent finds the root cause and proposes a fix, an engineer reviews and deploys it, and the agent verifies recovery or loops back to investigation.
-• OpenAI&#x27;s Performance Factory pattern: OpenAI built a Codex-powered Performance Factory that coordinates agents to investigate performance regressions, propose fixes for engineers to review, and check whether those fixes work in production.
-• 0:09 Keep a human deciding what ships: In the Performance Factory loop, agents find the root cause and propose a fix, but an engineer reviews and deploys it.
-• 0:13 Have the agent verify recovery: After deployment, the agent checks whether performance recovered; if it is still regressed, the loop goes back to investigation instead of closing. (Source: https://x.com/OpenAIDevs/status/2123471880292299171)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Responses API &amp; reasoning: Responses API Background Mode (demo)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123188195202617408"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2123188195202617408"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123188195202617408</id>
-    <published>2026-11-18T22:54:47Z</published>
-    <updated>2026-11-19T21:59:58-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Background Mode for asynchronous jobs, with overnight morning briefs as the example: picking a completion window and setting it on the request.
-• Background mode discounts for work that can wait: For single- or multi-turn workflows that can wait, Responses API background mode lets you pick a 2h or 8h target for the first response and save up to 40% per token versus Standard on GPT-6.2 Astra or Sol (public beta).
-• 0:04 Pick a completion window: Background Mode offers completion windows from Ultrafast, Fast and Standard to 2h and 8h; the longer windows are the discounted ones.
-• 0:09 Request shape for an 8h window: Set `&quot;background&quot;: true` and `&quot;background_options&quot;: {&quot;completion_window&quot;: &quot;8h&quot;}` on the request (shown with `gpt-6.2-sol`). Good for jobs like overnight morning briefs. (Source: https://x.com/OpenAIDevs/status/2123188195202617408)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Custom instructions for your dot (demo)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2120970988796170275"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2120970988796170275"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2120970988796170275</id>
-    <published>2026-11-12T20:04:24Z</published>
-    <updated>2026-11-19T21:59:58-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Desktop dot sidebar: opening the dot&#x27;s menu and adding custom instructions in plain language.
-• Give your dot custom instructions: Dots now follow custom instructions. Tell your dot in the thread how to behave or which actions need your go-ahead (for example &quot;always talk in lowercase&quot; or &quot;Show me a draft before sending any emails&quot;), or set instructions and rules in Customize &gt; Behavior on mobile or from your dot&#x27;s menu on web and desktop.
-• 0:02 Where dot custom instructions live on desktop: On desktop, open the three-dot menu on the dot sidebar and choose Custom instructions (the same menu has Rename, Pause, Reboot and Delete).
-• 0:05 Write instructions as plain-language rules: Type rules in plain language, such as when and where to notify you (the demo asks to be told in Slack about urgent updates), then Save. (Source: https://x.com/ChatGPT/status/2120970988796170275)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Responses API &amp; reasoning: Reasoning items are tied to history</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123566018866151579"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2123566018866151579"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123566018866151579</id>
-    <published>2026-11-19T23:56:07Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Reasoning items are tied to history: With GPT-6.2 in the Responses API, each reasoning item is tied to the conversation history before it, so agents can build on earlier reasoning with fewer tokens and more cache hits. Editing an earlier message makes the API drop the reasoning that follows the change. (Source: https://x.com/OpenAIDevs/status/2123566018866151579)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Plugins &amp; work solutions: Use Health across desktop, dots and Sites</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123545961381216325"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2123545961381216325"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123545961381216325</id>
-    <published>2026-11-19T22:36:25Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Use Health across desktop, dots and Sites: With connected health data, ChatGPT can analyze sleep and workout patterns on desktop, your dot can suggest another workout time when a meeting gets in the way, you can build a Site to track marathon training, and Android Health Connect brings in sleep, activity and workouts. Health is available in the U.S. on desktop and Android for Free, Go, Plus and Pro; Sites need Plus or Pro, and dots need Pro. (Source: https://x.com/ChatGPT/status/2123545961381216325)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Realtime &amp; voice: GPT-Live-1.1 standby option</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123506733524136446"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2123506733524136446"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123506733524136446</id>
-    <published>2026-11-19T20:00:32Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• GPT-Live-1.1 standby option: GPT-Live-1.1 in the API speaks with more natural, consistent accents across languages, completes tasks more reliably, and has a new standby option for lower idle costs. (Source: https://x.com/OpenAIDevs/status/2123506733524136446)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Caching &amp; cost: Instructions-field caching bug on 6.2</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123487048250327497"/>
-    <link rel="related" href="https://x.com/steipete/status/2123487048250327497"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123487048250327497</id>
-    <published>2026-11-19T18:42:19Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@steipete</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Instructions-field caching bug on 6.2: A reported bug (Codex issue #62312): on GPT-6.2 Astra and Sol, content in the top-level `instructions` field of a Responses API request isn&#x27;t cached, even though diagnostics report a cache hit; one report saw cache hit rates fall from 97.4% to 46.4%. Workaround: put the system prompt in a leading developer message in `input`. He landed a fix in OpenClaw&#x27;s embedded harness. (Source: https://x.com/steipete/status/2123487048250327497)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Sandbox &amp; permissions: Keep network access separate from repo edits</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123129469447880885"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2123129469447880885"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123129469447880885</id>
-    <published>2026-11-18T19:01:26Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Keep network access separate from repo edits: A command that edits your repo shouldn&#x27;t automatically get network access. The Codex sandbox runs commands in your existing environment within the filesystem and network limits you control.
-• Inside the Codex sandbox: OpenAI&#x27;s write-up covers the tradeoffs behind Codex&#x27;s sandbox defaults, how the harness uses the sandbox to run commands, how users and enterprises can tailor its permissions, how developers can reuse the sandbox in their own tools, and how it is enforced on macOS, Linux and Windows. (Source: https://x.com/OpenAIDevs/status/2123129469447880885)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Feedback &amp; app: Report code-quality problems with /feedback</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123161169976348923"/>
-    <link rel="related" href="https://x.com/pvncher/status/2123161169976348923"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2123161169976348923</id>
-    <published>2026-11-18T21:07:24Z</published>
-    <updated>2026-11-19T21:52:34-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Report code-quality problems with /feedback: If you spot code-quality issues in GPT-written code (for example defensive &quot;just in case&quot; fallbacks that hide bugs), run `/feedback` and add a comment explaining what is wrong with it. (Source: https://x.com/pvncher/status/2123161169976348923)</summary>
   </entry>
 </feed>
