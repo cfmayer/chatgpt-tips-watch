@@ -5,8 +5,68 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-13T05:13:14-07:00</updated>
+  <updated>2026-12-14T05:15:29-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Codex › Large builds &amp; agent fleets: Ask Codex to raise its subagent limit and turn on Persistent mode</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327938427425201"/>
+    <link rel="related" href="https://x.com/thsottiaux/status/2132327938427425201"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327938427425201</id>
+    <published>2026-12-14T04:12:51Z</published>
+    <updated>2026-12-14T05:15:29-07:00</updated>
+    <author><name>@thsottiaux</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>• Ask Codex to raise its subagent limit and turn on Persistent mode: thsottiaux&#x27;s suggestion: run this in Codex: &quot;change my system settings to allow 128 subagents and to use persistent mode&quot;. To go further, have Codex locate the active global Codex instructions file (respecting custom paths and overrides, creating AGENTS.md if necessary) and append, without removing existing content: &quot;Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.&quot; (Source: https://x.com/thsottiaux/status/2132327938427425201)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: xQc&#x27;s dodge roll, turned into a game animation by Codex</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327486491156502"/>
+    <link rel="related" href="https://x.com/alexmichael/status/2132327486491156502"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327486491156502</id>
+    <published>2026-12-14T04:11:04Z</published>
+    <updated>2026-12-14T05:15:29-07:00</updated>
+    <author><name>@alexmichael</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>xQc performs a dodge roll on camera, attaches the clip in his agent workspace with a prompt asking for a new roll animation that matches his move when he hits shift, and then plays the game as his knight performs the same clumsy somersault.
+• 0:31 Film a motion and have Codex turn it into a game animation: With GPT-6.3 Astra&#x27;s native video understanding, a video can be the prompt: streamer xQc filmed himself doing a dodge roll, attached the clip, and asked Codex for a new roll animation that matches his move exactly, triggered by the shift key. Minutes later his game knight rolled the same way. (Source: https://x.com/alexmichael/status/2132327486491156502)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: Give Astra a 24-hour ambitious goal, with quality over the deadline</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132278530331533376"/>
+    <link rel="related" href="https://x.com/pvncher/status/2132278530331533376"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132278530331533376</id>
+    <published>2026-12-14T00:56:32Z</published>
+    <updated>2026-12-14T05:15:29-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>• Give Astra a 24-hour ambitious goal, with quality over the deadline: pvncher reports good results giving Astra the goal of being the most ambitious it can be in the next 24 hours, putting quality over hitting the deadline. The trick: be really clear about what quality looks like by going back and forth with it before sending it off. (Source: https://x.com/pvncher/status/2132278530331533376)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Prompting &amp; reasoning effort: Say what success looks like, how to verify it, and what the model may decide</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131871770730795488"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2131871770730795488"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131871770730795488</id>
+    <published>2026-12-12T22:00:13Z</published>
+    <updated>2026-12-14T05:15:29-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>• Say what success looks like, how to verify it, and what the model may decide: After having Codex distill best practices from about 3,000 of his GPT-6.3 Astra sessions, reach_vb&#x27;s first rule: define what success looks like, how to verify it and what the model can decide independently. His example: &quot;fix the pagination bug. you can change the underlying query but preserve the API contract. add a regression test that fails before the fix and passes after.&quot;
+• Invite the model to challenge your assumptions: Encourage independent judgment: ask the model to challenge your assumptions and stand by its reasoning when the evidence supports it.
+• For long-running tasks, let it try other approaches when blocked: For long-running tasks, let it explore alternative approaches when blocked and finish everything it can independently.
+• Migrate old automations to a new model with evals: When moving older Astra/Sol automations to GPT-6.3 Astra: start with your existing system prompt and reasoning effort, convert past runs or sessions into an eval, then remove unnecessary instructions one at a time and measure the impact with the eval. reach_vb suggests appshotting the steps and asking Codex to do it for you. (Source: https://x.com/reach_vb/status/2131871770730795488)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: Testing GPT-6.3 Astra&#x27;s video understanding, then asking it how</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132117315500249128"/>
+    <link rel="related" href="https://x.com/rileybrown/status/2132117315500249128"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132117315500249128</id>
+    <published>2026-12-13T14:15:55Z</published>
+    <updated>2026-12-14T05:15:29-07:00</updated>
+    <author><name>@rileybrown</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>Six on-camera tests with effects added by Codex (marker trajectory trail, harmonized humming, water-bottle lightsaber, chip and calorie counter, facial-expression readout, air-written text), followed from 2:22 by a narrated letter from Codex explaining the tracking, masking and pitch-shifting methods behind each one.
+• 2:22 Ask the model to explain how it built each video effect: Riley Brown ran six video-understanding tests (object toss, hum harmony, water-bottle lightsaber, chip counter, emotion analysis, air writing) and then asked Codex to explain how it did everything. The explanations walk through its methods, such as narrowing a color search to a small radius around the fingertips after a background lamp was mistaken for a chip, and dividing the eyelid gap by eye width so the measure holds at any distance from the camera. (Source: https://x.com/rileybrown/status/2132117315500249128)</summary>
+  </entry>
   <entry>
     <title>Codex › Persistent mode: Use Persistent mode to monitor and alert</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132064865611108362"/>
@@ -17,19 +77,6 @@
     <author><name>@pvncher</name></author>
     <category term="edition-2026-12-13"/>
     <summary>• Use Persistent mode to monitor and alert: Persistent mode has two halves: the model keeps going as long as it has more to do and has time to do it, and it does not end its turn but can park in a sleep until some condition is met. For example, ask Astra in Persistent mode to monitor logs and ping a Slack channel when something noteworthy happens. (Source: https://x.com/pvncher/status/2132064865611108362)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Prompting &amp; reasoning effort: Say what success looks like, how to verify it, and what the model may decide</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131871770730795488"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2131871770730795488"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131871770730795488</id>
-    <published>2026-12-12T22:00:13Z</published>
-    <updated>2026-12-13T05:13:14-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>• Say what success looks like, how to verify it, and what the model may decide: After having Codex distill best practices from about 3,000 of his GPT-6.3 Astra sessions, reach_vb&#x27;s first rule: define what success looks like, how to verify it and what the model can decide independently. His example: &quot;fix the pagination bug. you can change the underlying query but preserve the API contract. add a regression test that fails before the fix and passes after.&quot;
-• Invite the model to challenge your assumptions: Encourage independent judgment: ask the model to challenge your assumptions and stand by its reasoning when the evidence supports it.
-• For long-running tasks, let it try other approaches when blocked: For long-running tasks, let it explore alternative approaches when blocked and finish everything it can independently. (Source: https://x.com/reach_vb/status/2131871770730795488)</summary>
   </entry>
   <entry>
     <title>Codex › Large builds &amp; agent fleets: The invisible cut: making the GPT-6.3 Astra film with Codex</title>
@@ -706,56 +753,5 @@
     <summary>OpenAI video with Craig Dennis showing what the SVG &amp; 3D Design plugin for Codex makes: editable SVG illustrations and interactive graphics, and 3D models built in Blender from reference images, refined with plain-language prompts. Mostly a showcase; the plugin page lists example prompts.
 • 0:45 Turn a reference image into an editable SVG or 3D model: Enable the SVG &amp; 3D Design plugin in Codex. Codex generates a reference image from your description, then uses it to build an editable SVG or Blender scene. Example prompts on the plugin page: &quot;Create an editable SVG app icon for a birdwatching journal, with a matching PNG preview&quot; and &quot;Rebuild this illustration as an editable SVG and compare the result with the reference.&quot; The video also turns a photo of a tarsier into a 3D .glb model.
 • 1:51 Ask for design changes in plain language: You don&#x27;t need to know SVG or Blender to edit the result: tell Codex what to change, as in &quot;Actually let&#x27;s move the moon to the right side of the marsupial pirate ship and make it crescent shaped.&quot; A small change to the SVG code can also add interaction, like a character&#x27;s eyes following your cursor. Codex can use Blender to check a 3D model from another angle. (Source: https://www.youtube.com/watch?v=1u0hTd86_HU)</summary>
-  </entry>
-  <entry>
-    <title>Models › Deprecations &amp; availability: GPT-5.6 retires Dec 23, except in Daybreak Blue</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125077725333369038"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2125077725333369038"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125077725333369038</id>
-    <published>2026-11-24T04:03:06Z</published>
-    <updated>2026-11-24T05:05:31-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>• GPT-5.6 retires Dec 23, except in Daybreak Blue: On December 23, GPT-5.6 Sol is deprecated in Chat, and GPT-5.6 Sol and Terra in Work and Codex. GPT-5.6 Sol stays available after that date through Daybreak Blue, where OpenAI is also adding more models, such as GPT-6 Astra in alpha. (Source: https://x.com/TheRealAdamG/status/2125077725333369038)</summary>
-  </entry>
-  <entry>
-    <title>Models › 3D &amp; game workflows: Building Mont-Saint-Michel with Astra inside Unreal Engine</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125039913699615087"/>
-    <link rel="related" href="https://x.com/pvncher/status/2125039913699615087"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125039913699615087</id>
-    <published>2026-11-24T01:32:51Z</published>
-    <updated>2026-11-24T05:05:31-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>• Have Astra build editable tools, not finished scenes: Instead of having Astra generate whole scenes (USDA files or full Blender models), use it to build procedural tools inside the engine: here, PCG graphs and supporting Blueprints for roads, platforms, stairs, buildings and walls in Unreal Engine. You can then reshape a walkway or raise a terrace by hand and play the change right away, without another prompt or import pass.
-• Iterate on a vector map, then let the tools build it: Have Astra turn a reference into spatial rules (roads winding uphill, buildings on terraces, stairs linking heights) and draw a vector map of the layout. Iterating on that map is much faster than editing the complex procedural setup directly; the same tool collection then rebuilds the layout with terrain and connections still editable.
-• Ask Astra for more than you think it can do: The author&#x27;s parting advice: he was at first not demanding enough of Astra and now relies on it more and more for technical work and problem-solving, including complex procedural materials. TL;DR: give it more to do than you think it can. (Source: https://x.com/pvncher/status/2125039913699615087)</summary>
-  </entry>
-  <entry>
-    <title>Models › Choosing Astra vs Sol: GPT-6.2 Sol in the Chat tab</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2124942186425069836"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2124942186425069836"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2124942186425069836</id>
-    <published>2026-11-23T19:04:31Z</published>
-    <updated>2026-11-24T05:05:31-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>Promo clip: ChatGPT reads a photo of a parking sign, sets a reminder to move the car, sends it as a notification, and shows a map of parking options. No how-to steps.
-• Give the new Chat-tab Sol detailed instructions: The version of GPT-6.2 Sol rolling out in the Chat tab is tuned for everyday conversation and handles complex requests much better, especially when you give it detailed instructions or ask it to find information online. (Source: https://x.com/ChatGPT/status/2124942186425069836)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Dots improvements recap</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2124862749247189124"/>
-    <link rel="related" href="https://x.com/_samirism/status/2124862749247189124"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2124862749247189124</id>
-    <published>2026-11-23T13:48:52Z</published>
-    <updated>2026-11-24T05:05:31-07:00</updated>
-    <author><name>@_samirism</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>Screen recording of the ChatGPT iOS app: tapping the center dot icon in the bottom bar opens the dot onboarding, then the dot chat, which offers to connect Gmail.
-• Connect your dot to Apple Health or medical records: Through Health, your dot can connect to your Apple Health data or medical records, so it can do things like adjust your race training or remind you to book a physical.
-• Turn on travel mode when abroad: Dots now have a travel mode, so you can keep using your dot when you&#x27;re abroad.
-• Share photos to your dot from Google Photos (Android): On Android you can share photos straight from Google Photos to your dot. The same update improved cloud computer stability and made messages load faster when you open your dot.
-• 0:01 Open your dot from the new app home: In the latest ChatGPT app your dot has its own home: tap the center icon in the bottom bar to open it, then connect apps such as Gmail from the cards in the dot chat. Asked where to find it, @_samirism pointed to Settings &gt; New ChatGPT design. (Source: https://x.com/_samirism/status/2124862749247189124)</summary>
   </entry>
 </feed>
