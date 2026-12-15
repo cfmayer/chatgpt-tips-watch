@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-14T05:15:29-07:00",
+ "last_run": "2026-12-15T05:10:47-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -238,6 +238,14 @@
    "window": "2026-12-13T12:13:14Z/2026-12-14T12:12:00Z",
    "tips_added": 5,
    "sources_added": 4,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "window": "2026-12-14T12:15:29Z/2026-12-15T12:05:00Z",
+   "tips_added": 19,
+   "sources_added": 13,
    "source_summaries_updated": 0
   }
  ],
@@ -4872,6 +4880,426 @@
    "added_at": "2026-12-14T05:15:29-07:00",
    "edition": "2026-12-14",
    "source_id": "x-2132117315500249128"
+  },
+  {
+   "id": "x-2132566045269340205",
+   "posted_at": "2026-12-14T19:59:01Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Start a Skydive session",
+   "tip": "Update the ChatGPT desktop app for Mac to the latest version. The first time, click the new Skydive icon in the bottom-left corner of the app, to the right of your profile. After that, start a session from the Skydive icon in ChatGPT, the same icon in your dock, or a keyboard shortcut. You can type or talk, and switch between text and voice in the same session.",
+   "source_type": "article",
+   "tags": [
+    "skydive",
+    "setup",
+    "macos",
+    "voice"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2132566045269340205",
+   "source_id": "x-2132566045269340205",
+   "credit": "OpenAI blog, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://openai.com/index/meet-skydive/"
+   ],
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132566045269340205-2",
+   "posted_at": "2026-12-14T19:59:01Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Stop Skydive or take back control instantly",
+   "tip": "Stop and exit at any time with the on-screen stop button, by pressing Escape twice, or with the same shortcut that starts a session. Moving your own mouse takes control, since Skydive always puts user input ahead of its own. It also asks for your review and pauses a few seconds before actions like sending a message or permanently deleting files.",
+   "source_type": "article",
+   "tags": [
+    "skydive",
+    "stop",
+    "escape",
+    "safety"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2132566045269340205",
+   "source_id": "x-2132566045269340205",
+   "credit": "OpenAI blog, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://openai.com/index/meet-skydive/"
+   ],
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132566045269340205-3",
+   "posted_at": "2026-12-14T19:59:01Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Have Skydive teach you on screen, and restyle its overlay",
+   "tip": "Skydive can draw text, sketches and annotations on an overlay above your apps. Ask it to teach you something, such as how to use layer masks in a photo editor, and it can circle where to click. It can also answer in on-screen text, which iterates faster than turn-by-turn voice. Ask it to change the overlay's background or text color to suit you.",
+   "source_type": "article",
+   "tags": [
+    "skydive",
+    "overlay",
+    "annotations",
+    "learning"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2132566045269340205",
+   "source_id": "x-2132566045269340205",
+   "credit": "OpenAI blog, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://openai.com/index/meet-skydive/"
+   ],
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132566045269340205-4",
+   "posted_at": "2026-12-14T19:59:01Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Budget Skydive hours: it uses your ChatGPT and Codex limits, even while listening",
+   "tip": "Skydive draws on your existing ChatGPT and Codex usage while taking actions or listening. If you spent your whole allowance on it, OpenAI's estimates are: Pro 100 about 5 hours/week, Pro 200 10 hours, Pro 500 25 hours on Default or 2.7 hours on Fastest, Business Premium 5 hours. Fastest model speed is Pro 500 only. You can also set its mouse speed slower, to follow its clicks, or faster.",
+   "source_type": "article",
+   "tags": [
+    "skydive",
+    "usage limits",
+    "fastest",
+    "pricing"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2132566045269340205",
+   "source_id": "x-2132566045269340205",
+   "credit": "OpenAI blog, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://openai.com/index/meet-skydive/"
+   ],
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132636472658596060",
+   "posted_at": "2026-12-15T00:38:52Z",
+   "author": "ChatGPT",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Pick Skydive's model and mouse speed in Settings",
+   "tip": "The Skydive page in ChatGPT settings has a Speed section. Model speed offers Default (\"For everyday tasks\") or Fastest (\"For latency-sensitive tasks. Drains usage up to 10x faster.\"), and a change applies the next time you stop Skydive. Mouse speed offers Deliberate, Balanced or Fast. The same page notes you can press Esc twice within one second to stop.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "settings",
+    "model speed",
+    "mouse speed"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2132636472658596060",
+   "video_timestamp": "0:01",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132636472658596060"
+  },
+  {
+   "id": "x-2132537083780825269",
+   "posted_at": "2026-12-14T18:03:56Z",
+   "author": "ChatGPT",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Chat + Work & usage",
+   "title": "Use the reasoning slider, then drop back to Instant",
+   "tip": "With Chat and Work merged into one ChatGPT experience, Instant can automatically use higher reasoning for complex tasks. Use the slider to choose how deeply ChatGPT thinks about a task, then switch back to Instant for a follow-up. With higher reasoning, any model can use ChatGPT's built-in browser and create or edit files in the cloud.",
+   "source_type": "post",
+   "tags": [
+    "reasoning slider",
+    "instant",
+    "browser",
+    "cloud files"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2132537083780825269",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132537083780825269"
+  },
+  {
+   "id": "x-2132542522899755260",
+   "posted_at": "2026-12-14T18:25:32Z",
+   "author": "reach_vb",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Chat + Work & usage",
+   "title": "Instant text chats are free of your usage allowance",
+   "tip": "In the unified Chat & Work experience, ChatGPT and Codex share one usage allowance, while Instant text chats are unlimited and don't count against it. You keep every model on your plan and can still choose which one to use.",
+   "source_type": "post",
+   "tags": [
+    "usage allowance",
+    "instant",
+    "codex",
+    "plans"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2132542522899755260",
+   "source_id": "x-2132537083780825269",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132587881042731348",
+   "posted_at": "2026-12-14T21:25:47Z",
+   "author": "dkundel",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Ask Skydive to open Photo Booth so it can see you",
+   "tip": "dkundel's tip: if you want Skydive to see what you are doing, ask it to pull up Photo Booth. Putting the camera feed on screen unlocks a whole range of use cases.",
+   "source_type": "post",
+   "tags": [
+    "skydive",
+    "camera",
+    "photo booth"
+   ],
+   "source_url": "https://x.com/dkundel/status/2132587881042731348",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132587881042731348"
+  },
+  {
+   "id": "x-2132559140262416852",
+   "posted_at": "2026-12-14T19:31:34Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Steer Skydive mid-task, and point it at dev chores",
+   "tip": "Skydive works in ChatGPT and Codex. Watch it work and jump in at any point by voice or text to change what it does next. OpenAI Developers suggests using it to dig through a cloud console, test a local build, and navigate unfamiliar tools.",
+   "source_type": "post",
+   "tags": [
+    "skydive",
+    "codex",
+    "cloud console",
+    "testing"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2132559140262416852",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132559140262416852"
+  },
+  {
+   "id": "x-2132586576387649994",
+   "posted_at": "2026-12-14T21:20:36Z",
+   "author": "sqs",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Audit your own app so Skydive can drive it",
+   "tip": "Amp optimized its app for vision-based computer-use agents (text labels on buttons, an agent-friendly command palette, more recognizable outcomes) and tested the changes by running Skydive against a local build. Three prompts to try on your app: (1) \"Audit our UI for vision-based computer-use agents like OpenAI Skydive: surface text labels next to ambiguous icon-only buttons, replace hover-only actions with persistent menus or visible controls, make action outcomes immediately obvious on screen, and fix layout shifts or fleeting confirmations that cause misclicks.\" (2) \"Make our keyboard command palette the easiest way for an agent like OpenAI Skydive to operate the app: make every major action searchable in plain English, include enough context on each row to distinguish similarly named items, make the active selection unmistakable, and avoid shortcut collisions like double-Escape.\" (3) \"Inspect our app's actual macOS Accessibility tree (not just Chromium or the DOM) and fix gaps for computer-use agents: ensure buttons and links expose working AXPress actions, eliminate unnamed AXUnknown elements and unlabeled text inputs, give repeated controls contextual names (such as \"Archive <item>\"), and expose accurate selected, expanded, and busy states.\"",
+   "source_type": "post",
+   "tags": [
+    "skydive",
+    "accessibility",
+    "command palette",
+    "agent-friendly UI"
+   ],
+   "source_url": "https://x.com/sqs/status/2132586576387649994",
+   "credit": "Post by @sqs, shared by @gabrielchua",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132586576387649994"
+  },
+  {
+   "id": "x-2132636143149887702",
+   "posted_at": "2026-12-15T00:37:33Z",
+   "author": "danshipper",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Tell Skydive to slow down where speed looks like a bot",
+   "tip": "Skydive clicks far faster than a person. Dan Shipper's vibe check notes that in places that watch for superhuman input, such as a video game, you should tell it to go slower.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "speed",
+    "games"
+   ],
+   "source_url": "https://x.com/danshipper/status/2132636143149887702",
+   "video_timestamp": "1:10",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132636143149887702"
+  },
+  {
+   "id": "x-2132636143149887702-2",
+   "posted_at": "2026-12-15T00:37:33Z",
+   "author": "danshipper",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Hands off while Skydive drives",
+   "tip": "It is hard to use your own mouse and keyboard while Skydive is working. Treat it like a self-driving car: give the instruction, let go of the controls, and step in only to give it a push when it gets stuck.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "workflow"
+   ],
+   "source_url": "https://x.com/danshipper/status/2132636143149887702",
+   "video_timestamp": "2:17",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132636143149887702"
+  },
+  {
+   "id": "x-2132552072709206345",
+   "posted_at": "2026-12-14T19:03:29Z",
+   "author": "danshipper",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Talk to Skydive about what's on screen",
+   "tip": "Skydive understands context from your screen, so you can say things like \"help me set this up\" or \"circle that\" instead of naming each element. In @baynkr's demo, a casual request for an interesting article shared in the last two days became a filtered Slack search.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "context",
+    "slack",
+    "voice"
+   ],
+   "source_url": "https://x.com/danshipper/status/2132552072709206345",
+   "video_timestamp": "0:45",
+   "credit": "Post by @danshipper, demo video by @baynkr",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132552072709206345"
+  },
+  {
+   "id": "x-2132633890502447170",
+   "posted_at": "2026-12-15T00:28:36Z",
+   "author": "gabrielchua",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Set ground rules up front and ask side questions as it works",
+   "tip": "gabrielchua starts a wikirace by having Skydive open a stopwatch and Chrome side by side, then sets the constraint \"You cannot search, cannot use Command F\" so it only clicks links. While it navigates, he keeps asking unrelated questions, and Skydive answers in an on-screen text overlay without stopping the main task.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "constraints",
+    "overlay",
+    "multitasking"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2132633890502447170",
+   "video_timestamp": "0:11",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132633890502447170"
+  },
+  {
+   "id": "x-2132653994476720439",
+   "posted_at": "2026-12-15T01:48:29Z",
+   "author": "gabrielchua",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Control scroll speed and go back by voice",
+   "tip": "Hands-free browsing: ask Skydive to \"slowly scroll\", then speed it up with relative requests like \"scroll a bit faster\" or \"like, 3X faster\". When you spot something it passed, say \"go back\" and name it, then act on it with a pronoun.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "scrolling",
+    "voice",
+    "browsing"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2132653994476720439",
+   "video_timestamp": "0:45",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132653994476720439"
+  },
+  {
+   "id": "x-2132561200055787682",
+   "posted_at": "2026-12-14T19:39:45Z",
+   "author": "reach_vb",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Ask Skydive to explain its plan while it keeps working",
+   "tip": "reach_vb asks Skydive to organize a cluttered desktop into folders, tells it mid-task to be as fast as possible, and asks how it is grouping the files while it keeps going.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "files",
+    "explain",
+    "speed"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2132561200055787682",
+   "video_timestamp": "0:41",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132561200055787682"
+  },
+  {
+   "id": "x-2132580140375040288",
+   "posted_at": "2026-12-14T20:55:01Z",
+   "author": "OpenAI",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Edit video entirely by voice with relative commands",
+   "tip": "Steve Way and Danny Kurtzman edit in Premiere Pro only by talking: \"Put the playhead at 15 minutes and 50 seconds\", \"Cut there\", \"Take what we just cut and move it to a new sequence\", then relative follow-ups like \"Go 10 more\" and \"No, I don't like that. Go back.\" Skydive tracks the context between requests.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "accessibility",
+    "premiere pro",
+    "voice"
+   ],
+   "source_url": "https://x.com/OpenAI/status/2132580140375040288",
+   "video_timestamp": "0:25",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132580140375040288"
+  },
+  {
+   "id": "x-2132557293476823050",
+   "posted_at": "2026-12-14T19:24:14Z",
+   "author": "OpenAI",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Hold paper up to the camera and ask Skydive to act on it",
+   "tip": "In OpenAI's launch video, a handwritten recipe is held up to the webcam with the request to read it, make a list of the ingredients and order them online, and a list of the ingredients appears.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "camera",
+    "handwriting"
+   ],
+   "source_url": "https://x.com/OpenAI/status/2132557293476823050",
+   "video_timestamp": "0:22",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132557293476823050"
+  },
+  {
+   "id": "x-2132638269951340691",
+   "posted_at": "2026-12-15T00:46:00Z",
+   "author": "_samirism",
+   "date": "2026-12-14",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Have your dot email other people for you",
+   "tip": "You can now ask your dot to email others on your behalf, for example to contact vendors or coordinate a group event. By default your dot introduces itself and keeps you cc'd unless you ask otherwise.",
+   "source_type": "post",
+   "tags": [
+    "dotmail",
+    "email",
+    "delegation"
+   ],
+   "source_url": "https://x.com/_samirism/status/2132638269951340691",
+   "source_id": "x-2130424188087533570",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
   }
  ],
  "sources": [
@@ -6075,6 +6503,177 @@
    "date": "2026-12-13",
    "added_at": "2026-12-14T05:15:29-07:00",
    "edition": "2026-12-14"
+  },
+  {
+   "type": "article",
+   "title": "Meet Skydive (OpenAI)",
+   "credit": "OpenAI blog, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://openai.com/index/meet-skydive/"
+   ],
+   "id": "x-2132566045269340205",
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2132566045269340205",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Chat and Work are now one ChatGPT experience",
+   "duration_s": 17,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Announcement clip: a pelican bikes past a Chat/Work fork onto one ChatGPT road, with a brief glimpse of Skydive settings and a livestream title card.",
+   "id": "x-2132537083780825269",
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2132537083780825269",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Skydive is in the ChatGPT desktop app for macOS",
+   "duration_s": 7,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Screen recording of the Skydive page in ChatGPT settings, opening the Model speed and Mouse speed menus.",
+   "id": "x-2132636472658596060",
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2132636472658596060",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Dan Shipper's Skydive vibe check",
+   "duration_s": 266,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Dan Shipper drives YouTube analytics, Google Sheets and a game with Skydive by voice, and talks through its speed, the need to slow it down in games, and why you should keep your hands off while it works.",
+   "id": "x-2132636143149887702",
+   "author": "danshipper",
+   "url": "https://x.com/danshipper/status/2132636143149887702",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Skydive demo by @baynkr",
+   "duration_s": 173,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "credit": "Post by @danshipper, demo video by @baynkr",
+   "summary": "Voice-driven demo: annotating a chart in TradingView, finding a recent article in Slack, having Skydive ask ChatGPT a question, and building a grocery list from vague instructions.",
+   "id": "x-2132552072709206345",
+   "author": "danshipper",
+   "url": "https://x.com/danshipper/status/2132552072709206345",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Wikiracing with Skydive",
+   "duration_s": 181,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "gabrielchua runs a Wikipedia race by voice with a no-search rule, asking side questions answered in an on-screen overlay and ending up estimating the Great Wall of China in chicken nuggets.",
+   "id": "x-2132633890502447170",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2132633890502447170",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Doomscrolling with Skydive",
+   "duration_s": 77,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Hands-free browsing: opening YouTube and X by voice, going full screen, zooming, changing scroll speed and going back to like a post.",
+   "id": "x-2132653994476720439",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2132653994476720439",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Hello from Skydive",
+   "duration_s": 90,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "reach_vb has Skydive write a big hello, sort desktop files into folders while explaining its grouping, open Chrome and draft a post.",
+   "id": "x-2132561200055787682",
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2132561200055787682",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Steve Way and Danny Kurtzman try Skydive",
+   "duration_s": 246,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Accessibility story: Steve Way, who has limited mobility, edits a video in Premiere Pro entirely by voice with Skydive, from cuts and color to audio levels and export.",
+   "id": "x-2132580140375040288",
+   "author": "OpenAI",
+   "url": "https://x.com/OpenAI/status/2132580140375040288",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Introducing Skydive in ChatGPT",
+   "duration_s": 140,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Launch film: Skydive manages a calendar, reads a handwritten recipe from the webcam, triages email, explores a trail map, edits a shader by voice and attaches screenshots and recordings to replies.",
+   "id": "x-2132557293476823050",
+   "author": "OpenAI",
+   "url": "https://x.com/OpenAI/status/2132557293476823050",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132587881042731348",
+   "type": "post",
+   "title": null,
+   "author": "dkundel",
+   "url": "https://x.com/dkundel/status/2132587881042731348",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132559140262416852",
+   "type": "post",
+   "title": null,
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2132559140262416852",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132586576387649994",
+   "type": "post",
+   "title": null,
+   "author": "sqs",
+   "url": "https://x.com/sqs/status/2132586576387649994",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T05:10:47-07:00",
+   "edition": "2026-12-15"
   }
  ],
  "schema_version": 2

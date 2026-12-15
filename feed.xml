@@ -5,8 +5,177 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-14T05:15:29-07:00</updated>
+  <updated>2026-12-15T05:10:47-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Skydive: Doomscrolling with Skydive</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132653994476720439"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2132653994476720439"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132653994476720439</id>
+    <published>2026-12-15T01:48:29Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>Hands-free browsing: opening YouTube and X by voice, going full screen, zooming, changing scroll speed and going back to like a post.
+• 0:45 Control scroll speed and go back by voice: Hands-free browsing: ask Skydive to &quot;slowly scroll&quot;, then speed it up with relative requests like &quot;scroll a bit faster&quot; or &quot;like, 3X faster&quot;. When you spot something it passed, say &quot;go back&quot; and name it, then act on it with a pronoun. (Source: https://x.com/gabrielchua/status/2132653994476720439)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Give your dot its own email address (dotmail)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2130424188087533570"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570</id>
+    <published>2026-12-08T22:08:02Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Give your dot its own email address (dotmail): Your dot can now have its own email address: email it a task, forward it a message, or cc it on a thread, and it does the work and replies from its own address. To set it up, ask your dot to do it, or click your dot&#x27;s profile on web or desktop. Rolling out to Pro and Business users, in preview for Enterprise; Plus is listed as coming soon.
+• Have your dot email other people for you: You can now ask your dot to email others on your behalf, for example to contact vendors or coordinate a group event. By default your dot introduces itself and keeps you cc&#x27;d unless you ask otherwise. (Source: https://x.com/ChatGPT/status/2130424188087533570)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Skydive is in the ChatGPT desktop app for macOS</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132636472658596060"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2132636472658596060"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132636472658596060</id>
+    <published>2026-12-15T00:38:52Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>Screen recording of the Skydive page in ChatGPT settings, opening the Model speed and Mouse speed menus.
+• 0:01 Pick Skydive&#x27;s model and mouse speed in Settings: The Skydive page in ChatGPT settings has a Speed section. Model speed offers Default (&quot;For everyday tasks&quot;) or Fastest (&quot;For latency-sensitive tasks. Drains usage up to 10x faster.&quot;), and a change applies the next time you stop Skydive. Mouse speed offers Deliberate, Balanced or Fast. The same page notes you can press Esc twice within one second to stop. (Source: https://x.com/ChatGPT/status/2132636472658596060)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Dan Shipper&#x27;s Skydive vibe check</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132636143149887702"/>
+    <link rel="related" href="https://x.com/danshipper/status/2132636143149887702"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132636143149887702</id>
+    <published>2026-12-15T00:37:33Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@danshipper</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>Dan Shipper drives YouTube analytics, Google Sheets and a game with Skydive by voice, and talks through its speed, the need to slow it down in games, and why you should keep your hands off while it works.
+• 1:10 Tell Skydive to slow down where speed looks like a bot: Skydive clicks far faster than a person. Dan Shipper&#x27;s vibe check notes that in places that watch for superhuman input, such as a video game, you should tell it to go slower.
+• 2:17 Hands off while Skydive drives: It is hard to use your own mouse and keyboard while Skydive is working. Treat it like a self-driving car: give the instruction, let go of the controls, and step in only to give it a push when it gets stuck. (Source: https://x.com/danshipper/status/2132636143149887702)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Wikiracing with Skydive</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132633890502447170"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2132633890502447170"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132633890502447170</id>
+    <published>2026-12-15T00:28:36Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>gabrielchua runs a Wikipedia race by voice with a no-search rule, asking side questions answered in an on-screen overlay and ending up estimating the Great Wall of China in chicken nuggets.
+• 0:11 Set ground rules up front and ask side questions as it works: gabrielchua starts a wikirace by having Skydive open a stopwatch and Chrome side by side, then sets the constraint &quot;You cannot search, cannot use Command F&quot; so it only clicks links. While it navigates, he keeps asking unrelated questions, and Skydive answers in an on-screen text overlay without stopping the main task. (Source: https://x.com/gabrielchua/status/2132633890502447170)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Ask Skydive to open Photo Booth so it can see you</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132587881042731348"/>
+    <link rel="related" href="https://x.com/dkundel/status/2132587881042731348"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132587881042731348</id>
+    <published>2026-12-14T21:25:47Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@dkundel</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>• Ask Skydive to open Photo Booth so it can see you: dkundel&#x27;s tip: if you want Skydive to see what you are doing, ask it to pull up Photo Booth. Putting the camera feed on screen unlocks a whole range of use cases. (Source: https://x.com/dkundel/status/2132587881042731348)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Audit your own app so Skydive can drive it</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132586576387649994"/>
+    <link rel="related" href="https://x.com/sqs/status/2132586576387649994"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132586576387649994</id>
+    <published>2026-12-14T21:20:36Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@sqs</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>• Audit your own app so Skydive can drive it: Amp optimized its app for vision-based computer-use agents (text labels on buttons, an agent-friendly command palette, more recognizable outcomes) and tested the changes by running Skydive against a local build. Three prompts to try on your app: (1) &quot;Audit our UI for vision-based computer-use agents like OpenAI Skydive: surface text labels next to ambiguous icon-only buttons, replace hover-only actions with persistent menus or visible controls, make action outcomes immediately obvious on screen, and fix layout shifts or fleeting confirmations that cause misclicks.&quot; (2) &quot;Make our keyboard command palette the easiest way for an agent like OpenAI Skydive to operate the app: make every major action searchable in plain English, include enough context on each row to distinguish similarly named items, make the active selection unmistakable, and avoid shortcut collisions like double-Escape.&quot; (3) &quot;Inspect our app&#x27;s actual macOS Accessibility tree (not just Chromium or the DOM) and fix gaps for computer-use agents: ensure buttons and links expose working AXPress actions, eliminate unnamed AXUnknown elements and unlabeled text inputs, give repeated controls contextual names (such as &quot;Archive &lt;item&gt;&quot;), and expose accurate selected, expanded, and busy states.&quot; (Source: https://x.com/sqs/status/2132586576387649994)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Steve Way and Danny Kurtzman try Skydive</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132580140375040288"/>
+    <link rel="related" href="https://x.com/OpenAI/status/2132580140375040288"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132580140375040288</id>
+    <published>2026-12-14T20:55:01Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@OpenAI</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>Accessibility story: Steve Way, who has limited mobility, edits a video in Premiere Pro entirely by voice with Skydive, from cuts and color to audio levels and export.
+• 0:25 Edit video entirely by voice with relative commands: Steve Way and Danny Kurtzman edit in Premiere Pro only by talking: &quot;Put the playhead at 15 minutes and 50 seconds&quot;, &quot;Cut there&quot;, &quot;Take what we just cut and move it to a new sequence&quot;, then relative follow-ups like &quot;Go 10 more&quot; and &quot;No, I don&#x27;t like that. Go back.&quot; Skydive tracks the context between requests. (Source: https://x.com/OpenAI/status/2132580140375040288)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Meet Skydive (OpenAI)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132566045269340205"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2132566045269340205"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132566045269340205</id>
+    <published>2026-12-14T19:59:01Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>• Start a Skydive session: Update the ChatGPT desktop app for Mac to the latest version. The first time, click the new Skydive icon in the bottom-left corner of the app, to the right of your profile. After that, start a session from the Skydive icon in ChatGPT, the same icon in your dock, or a keyboard shortcut. You can type or talk, and switch between text and voice in the same session.
+• Stop Skydive or take back control instantly: Stop and exit at any time with the on-screen stop button, by pressing Escape twice, or with the same shortcut that starts a session. Moving your own mouse takes control, since Skydive always puts user input ahead of its own. It also asks for your review and pauses a few seconds before actions like sending a message or permanently deleting files.
+• Have Skydive teach you on screen, and restyle its overlay: Skydive can draw text, sketches and annotations on an overlay above your apps. Ask it to teach you something, such as how to use layer masks in a photo editor, and it can circle where to click. It can also answer in on-screen text, which iterates faster than turn-by-turn voice. Ask it to change the overlay&#x27;s background or text color to suit you.
+• Budget Skydive hours: it uses your ChatGPT and Codex limits, even while listening: Skydive draws on your existing ChatGPT and Codex usage while taking actions or listening. If you spent your whole allowance on it, OpenAI&#x27;s estimates are: Pro 100 about 5 hours/week, Pro 200 10 hours, Pro 500 25 hours on Default or 2.7 hours on Fastest, Business Premium 5 hours. Fastest model speed is Pro 500 only. You can also set its mouse speed slower, to follow its clicks, or faster. (Source: https://x.com/TheRealAdamG/status/2132566045269340205)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Hello from Skydive</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132561200055787682"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2132561200055787682"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132561200055787682</id>
+    <published>2026-12-14T19:39:45Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>reach_vb has Skydive write a big hello, sort desktop files into folders while explaining its grouping, open Chrome and draft a post.
+• 0:41 Ask Skydive to explain its plan while it keeps working: reach_vb asks Skydive to organize a cluttered desktop into folders, tells it mid-task to be as fast as possible, and asks how it is grouping the files while it keeps going. (Source: https://x.com/reach_vb/status/2132561200055787682)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Steer Skydive mid-task, and point it at dev chores</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132559140262416852"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2132559140262416852"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132559140262416852</id>
+    <published>2026-12-14T19:31:34Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>• Steer Skydive mid-task, and point it at dev chores: Skydive works in ChatGPT and Codex. Watch it work and jump in at any point by voice or text to change what it does next. OpenAI Developers suggests using it to dig through a cloud console, test a local build, and navigate unfamiliar tools. (Source: https://x.com/OpenAIDevs/status/2132559140262416852)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Introducing Skydive in ChatGPT</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132557293476823050"/>
+    <link rel="related" href="https://x.com/OpenAI/status/2132557293476823050"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132557293476823050</id>
+    <published>2026-12-14T19:24:14Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@OpenAI</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>Launch film: Skydive manages a calendar, reads a handwritten recipe from the webcam, triages email, explores a trail map, edits a shader by voice and attaches screenshots and recordings to replies.
+• 0:22 Hold paper up to the camera and ask Skydive to act on it: In OpenAI&#x27;s launch video, a handwritten recipe is held up to the webcam with the request to read it, make a list of the ingredients and order them online, and a list of the ingredients appears. (Source: https://x.com/OpenAI/status/2132557293476823050)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Skydive demo by @baynkr</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132552072709206345"/>
+    <link rel="related" href="https://x.com/danshipper/status/2132552072709206345"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132552072709206345</id>
+    <published>2026-12-14T19:03:29Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@danshipper</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>Voice-driven demo: annotating a chart in TradingView, finding a recent article in Slack, having Skydive ask ChatGPT a question, and building a grocery list from vague instructions.
+• 0:45 Talk to Skydive about what&#x27;s on screen: Skydive understands context from your screen, so you can say things like &quot;help me set this up&quot; or &quot;circle that&quot; instead of naming each element. In @baynkr&#x27;s demo, a casual request for an interesting article shared in the last two days became a filtered Slack search. (Source: https://x.com/danshipper/status/2132552072709206345)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Chat + Work &amp; usage: Chat and Work are now one ChatGPT experience</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132537083780825269"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2132537083780825269"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132537083780825269</id>
+    <published>2026-12-14T18:03:56Z</published>
+    <updated>2026-12-15T05:10:47-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-15"/>
+    <summary>Announcement clip: a pelican bikes past a Chat/Work fork onto one ChatGPT road, with a brief glimpse of Skydive settings and a livestream title card.
+• Use the reasoning slider, then drop back to Instant: With Chat and Work merged into one ChatGPT experience, Instant can automatically use higher reasoning for complex tasks. Use the slider to choose how deeply ChatGPT thinks about a task, then switch back to Instant for a follow-up. With higher reasoning, any model can use ChatGPT&#x27;s built-in browser and create or edit files in the cloud.
+• Instant text chats are free of your usage allowance: In the unified Chat &amp; Work experience, ChatGPT and Codex share one usage allowance, while Instant text chats are unlimited and don&#x27;t count against it. You keep every model on your plan and can still choose which one to use. (Source: https://x.com/ChatGPT/status/2132537083780825269)</summary>
+  </entry>
   <entry>
     <title>Codex › Large builds &amp; agent fleets: Ask Codex to raise its subagent limit and turn on Persistent mode</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327938427425201"/>
@@ -290,17 +459,6 @@
     <summary>• Mount MCP servers as a filesystem with openai/mcpfs: openai/mcpfs exposes one or more MCP servers as a read-only filesystem (Linux FUSE locally, or virtio-fs into a VM guest), so agents can use them with ordinary Unix tools: resources and skills are files, and each tool is a shell command with --help, named options or JSON input. The README&#x27;s example mounts the OpenAI Docs MCP (https://developers.openai.com/mcp) and runs tools/search_openai_docs --query &#x27;...&#x27;. It&#x27;s a developer demo, not production ready, so only mount servers you trust. (Source: https://x.com/TheRealAdamG/status/2130509296798409170)</summary>
   </entry>
   <entry>
-    <title>ChatGPT features › Dots: Give your dot its own email address (dotmail)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2130424188087533570"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570</id>
-    <published>2026-12-08T22:08:02Z</published>
-    <updated>2026-12-09T05:06:54-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>• Give your dot its own email address (dotmail): Your dot can now have its own email address: email it a task, forward it a message, or cc it on a thread, and it does the work and replies from its own address. To set it up, ask your dot to do it, or click your dot&#x27;s profile on web or desktop. Rolling out to Pro and Business users, in preview for Enterprise; Plus is listed as coming soon. (Source: https://x.com/ChatGPT/status/2130424188087533570)</summary>
-  </entry>
-  <entry>
     <title>ChatGPT features › Plugins &amp; work solutions: Use the financial data bundled with ChatGPT for Financial Services</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130319549237014534"/>
     <link rel="related" href="https://x.com/TheRealAdamG/status/2130319549237014534"/>
@@ -577,181 +735,5 @@
     <category term="edition-2026-12-02"/>
     <summary>Same OpenAI video as the YouTube &#x27;Experiment with SVG &amp; 3D Design with the Codex Plugin&#x27; (Nov 24 edition), reposted natively by OpenAIDevs: editable SVGs, interactive graphics and Blender 3D models from descriptions and reference images, refined with plain-language prompts. This card adds the open-ended design-advice prompt not covered earlier.
 • 2:42 Ask the SVG &amp; 3D Design plugin open-ended design questions: When you don&#x27;t know how to improve a design, ask Codex for advice instead of a specific edit. In the demo @craigsdennis asks &quot;What can we do to make that kangaroo look more ... kangaroo-y?&quot; and Codex suggests changes to the illustration. (Source: https://x.com/OpenAIDevs/status/2127908766104621540)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Giving dots a head start with Custom Instructions</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127663526978400517"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2127663526978400517"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127663526978400517</id>
-    <published>2026-12-01T07:18:09Z</published>
-    <updated>2026-12-01T05:12:55-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>• Have Codex draft your dot&#x27;s Custom Instructions from your Computer History: Custom Instructions give a new dot a head start before it learns your habits (think AGENTS.md for how you work). @gabrielchua asks Codex to refer to his Computer History and draft paste-ready Custom Instructions covering recurring work (trigger, action, what done looks like), responsibilities and follow-ups to track, working preferences, and autonomy (what Dot handles alone, when to bring a draft, when to ask first), prioritizing repeated patterns, flagging tentative inferences and leaving sensitive details out.
-• Let your dot interview you and set its own Custom Instructions: Alternatively, ask your dot to interview you about what you&#x27;d actually like to hand off, then have it set its own Custom Instructions from your answers. (Source: https://x.com/gabrielchua/status/2127663526978400517)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Cloud environments: Codex Cloud: browser and desktop use, Default environment, GitLab</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127535412822659537"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2127535412822659537"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127535412822659537</id>
-    <published>2026-11-30T22:49:04Z</published>
-    <updated>2026-12-01T05:12:55-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>OpenAIDevs demo: starting a Codex Cloud task in the Default environment with no repo, letting it work while the laptop is closed, having it playtest a game in a phone-size browser with computer use (Take over control), reproducing a support ticket from a build and repro steps, and connecting GitLab and saving a new environment.
-• 0:06 Start a Codex Cloud task in the Default environment, no repo needed: To build an idea without setting up a project, open the Work in menu in Codex and choose Cloud &gt; Default environment, then give your prompt (the demo asks for a 2D two-player fighting game). Codex Cloud has its own computer, so it keeps working after you close your laptop.
-• 0:28 Have Codex Cloud playtest what it built in a browser: Codex Cloud can use a browser and desktop to test features. In the demo the prompt &quot;Start the game and open it in the browser at phone size and landscape and playtest a round&quot; makes Codex open an 844 x 390 viewport and play a round; a &quot;Codex has control&quot; bar with a Take over button lets you step in, and results can be watched live or as a recorded artifact. You can also try the app yourself through a private preview link or connect over SSH.
-• 0:51 Reproduce a support ticket with Codex Cloud computer use: For a bug report such as &quot;rematch gets stuck on my phone&quot;, give Codex the customer&#x27;s reported build and repro steps and let it diagnose the problem with computer and browser use.
-• 1:04 Connect GitLab or GitHub and save the setup as a new environment: Codex Cloud now supports GitLab as well as GitHub. In Cloud environment configuration, click Manage under Repositories, add the repo, Save, then use Save as a new environment and name it so you can keep working on the project later. (Source: https://x.com/OpenAIDevs/status/2127535412822659537)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Dots show an emoji while working</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127501855140061519"/>
-    <link rel="related" href="https://x.com/_samirism/status/2127501855140061519"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127501855140061519</id>
-    <published>2026-11-30T20:35:43Z</published>
-    <updated>2026-12-01T05:12:55-07:00</updated>
-    <author><name>@_samirism</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>Short animation of the dot working indicator, where one dot turns into emojis hinting at the current activity.
-• 0:01 Watch the dot&#x27;s emoji to see what it&#x27;s working on: While your dot is working, it now shows an emoji in its working indicator that hints at what it&#x27;s up to. (Source: https://x.com/_samirism/status/2127501855140061519)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Use cases &amp; starter prompts: ChatGPT at four: use cases and starter prompts</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127461001696248298"/>
-    <link rel="related" href="https://x.com/kagigz/status/2127461001696248298"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127461001696248298</id>
-    <published>2026-11-30T17:53:23Z</published>
-    <updated>2026-12-01T05:12:55-07:00</updated>
-    <author><name>@kagigz</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>Birthday video from @kagigz walking through three use cases with starter prompts shown in learn.chatgpt.com mockups (subscriptions with @Finances, tasks from messages with @Computer, meeting prep) and pointing to learn.chatgpt.com/use-cases.
-• 0:00 Find forgotten subscriptions with an @Finances prompt: The starter prompt shown is: &quot;@Finances Find recurring charges across my accounts and flag any subscriptions that increased in price or that I may no longer use.&quot;
-• 0:15 Turn a message thread into finished work with @Computer: In the ChatGPT desktop app, point @Computer at a conversation: &quot;Look at my messages from [person]&quot;, then have it understand the request, complete the task across the apps involved and draft a reply in the same thread, and tell it to pause before anything irreversible, such as placing an order or confirming a booking.
-• 0:27 Prep for a meeting from named sources only: Ask &quot;Help me prepare for [meeting] on [date]&quot; and list the only sources to use: the calendar event, the docs or notes, and optionally Slack channels or threads and a Gmail thread or sender.
-• 0:37 Browse learn.chatgpt.com/use-cases for ready-made prompts: OpenAI&#x27;s use-case library at learn.chatgpt.com/use-cases is searchable (&quot;What do you want to do with ChatGPT or Codex?&quot;) and each use case comes with example prompts to try, such as filling out an expense report, making a custom flyer or revising a slide deck. (Source: https://x.com/kagigz/status/2127461001696248298)</summary>
-  </entry>
-  <entry>
-    <title>Models › 3D &amp; game workflows: GPT-6.2 Astra for 3D &amp; game development (MengTo&#x27;s three.js driving game and skills)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126949833424707721"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2126949833424707721"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126949833424707721</id>
-    <published>2026-11-29T08:02:11Z</published>
-    <updated>2026-11-29T05:08:17-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-11-29"/>
-    <summary>• Build a code-first three.js game with Astra plus reusable skills: @MengTo ran GPT-6.2 Astra for 3 days on a three.js cyberpunk driving game where every car and the whole city are code; the characters are the only 3D models he generated (in Tripo 3D). He published the three agent skills he used: image-to-3d-character (characters), model-procedural-3d-cars (cars) and build-retrofuturistic-3d-worlds (worlds).
-• Lock a character&#x27;s multiview sheet before generating the 3D model: The characters skill makes a full-body neutral A-pose reference with the same camera, scale, clothes and lighting for front, left, back and right, then traces one asymmetric detail all the way around; if a zip switches sides or the hood disappears at the back, fix the sheet before spending on a mesh. Only then generate a textured Tripo master, inspect it through 360 degrees, and rig it with Tripo&#x27;s humanoid rig and Idle preset as a skinned GLB.
-• Model game cars in Three.js from measured hard points: The cars skill builds the fleet directly in Three.js from front, side and rear references instead of generated meshes. Work in metres with +Y up and +Z toward the nose, and record overall length, track, both axle centers, tire radius and width, rocker height, windshield base and roof peak before forming panels; give each car its own wheelbase, overhangs and roofline so paint is the last thing that tells them apart. (Source: https://x.com/reach_vb/status/2126949833424707721)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Sites: Giving Websites a Voice with Codex (merch store you can talk to)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126372238853112227"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2126372238853112227"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126372238853112227</id>
-    <published>2026-11-27T17:47:02Z</published>
-    <updated>2026-11-28T05:09:43-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-11-28"/>
-    <summary>OpenAIDevs demo of the swag co. merch store: site actions registered as WebMCP tools for agents, GPT-Live connected to a backend model that calls those tools (API key via the OpenAI Developers plugin), a spoken rush-order request, and Decisions API predicate/choice/score checks on a damaged-mug return.
-• 0:24 Register your store&#x27;s actions as WebMCP site tools: Rather than making an agent work out actions from the page UI, register them with the browser through WebMCP. The demo merch store exposes tools such as merch_cart_add, merch_quote_cart, merch_read_product and merch_remove_item, so an agent can take a prompt like &quot;build 40 welcome kits under $100 per person with at least 3 items each&quot; and fill the cart directly.
-• 0:46 Pair GPT-Live with a backend model that calls your site tools: For a store you can talk to, connect GPT-Live to a backend model that handles the site tool calls; the team generated the API key with the OpenAI Developers plugin. In the demo, a spoken request to speed up 40 welcome kits gets the rush fee and delivery estimate read back while the UI switches to rush shipping.
-• 1:27 Use Decisions API predicate, choice and score checks for structured judgments: The Decisions API returns structured answers instead of free text. In a returns dashboard: a predicate (&quot;Is the mug damaged?&quot; on the photo) returns yes with a probability, a choice maps the customer note to a fixed category such as Damaged item / Wrong item / Changed my mind, and a score (&quot;How severe is the damage?&quot;) returns a number on a scale (2.8 / 3 in the demo). (Source: https://x.com/OpenAIDevs/status/2126372238853112227)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Realtime &amp; voice: Building voice agents with GPT-Live</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126148397455523917"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2126148397455523917"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126148397455523917</id>
-    <published>2026-11-27T02:57:34Z</published>
-    <updated>2026-11-27T05:06:05-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-11-27"/>
-    <summary>Animated explainer by @gabrielchua (OpenAI) on GPT-Live-1.1: noisy-transcription and accent demos, cascade vs turn-based vs full-duplex voice agents, three session.delegation modes (Responses API, client, Decisions API), WebRTC standby pricing, and starting the integration with the OpenAI Developers plugin in Codex.
-• 0:23 Pick the right voice-agent architecture: cascade, turn-based or full duplex: Three ways to build a voice agent: a cascade (transcribe, reason, speak) gives you control but can add delay; turn-based speech-to-speech (GPT-Realtime) takes turns, so an interruption can cut a reply short and reasoning takes time; full duplex (GPT-Live) has no fixed turns and listens while it speaks, so it can hand reasoning to a backend without stalling the conversation.
-• 0:39 Delegate GPT-Live reasoning with session.delegation: GPT-Live can hand reasoning off to a backend in three ways, set with session.delegation: type &quot;responses&quot; runs a frontier model (GPT-6.2 Astra is named) through the Responses API with built-in tools such as web and file search; type &quot;client&quot; connects your own model or agent; type &quot;decisions&quot; (Decisions API) has OpenAI pick a tool while your app runs it.
-• 0:50 Use standby mode for always-on WebRTC voice agents: For an always-on agent on WebRTC voice, standby mode drops the rate from $0.05/min active to $0.02/min (60% less), and the agent resumes when you speak.
-• 0:54 Add GPT-Live to your app with the OpenAI Developers plugin in Codex: To start an integration, open Codex, select the OpenAI Developers plugin and prompt it with something like &quot;Add GPT-Live-1.1 to my booking agent&quot;. (Source: https://x.com/gabrielchua/status/2126148397455523917)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: 5 ways I use Codex and dots</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126138625020830021"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2126138625020830021"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2126138625020830021</id>
-    <published>2026-11-27T02:18:44Z</published>
-    <updated>2026-11-27T05:06:05-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-11-27"/>
-    <summary>Talking-head clip by @gabrielchua (OpenAI), no screen demo: Codex Cloud environments for phone-launched tasks, dots in Slack group DMs, dots driving Codex and ChatGPT, custom instructions for automatic follow-up emails, and computer use for repetitive clicking.
-• 0:03 Set up Codex Cloud environments so tasks run without your laptop: Create a Codex Cloud environment for each repo (or use the default environment when no repo is needed). Then you can fire off Codex tasks straight from your phone, or have your dot fire them off, without keeping your laptop open.
-• 0:19 Add your dot to Slack group DMs and forward it requests: Add your dot to Slack and group DMs so it can handle tasks there; for example, when someone asks whether you&#x27;re free for a meeting, forward the message to your dot and let it handle it.
-• 0:36 Let your dot use Codex and ChatGPT as tools: Give your dot ChatGPT and Codex as tools: it can start a ChatGPT chat or a Codex task and then manage or babysit it for you.
-• 0:46 Use custom instructions to have your dot chase missing details: Write custom instructions for routine operations; for example, when an email arrives missing information, the dot automatically drafts a reply asking the sender to furnish the missing details.
-• 0:59 Hand repetitive clicking to computer use: If you find yourself clicking many buttons here and there to do the same task, automate it with computer use. (Source: https://x.com/gabrielchua/status/2126138625020830021)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Caching &amp; cost: How I think about cost</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125831156142883232"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2125831156142883232"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125831156142883232</id>
-    <published>2026-11-26T05:56:58Z</published>
-    <updated>2026-11-26T05:07:44-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-11-26"/>
-    <summary>Short talk by @gabrielchua (OpenAI): AI cost is price per token times tokens per attempt times number of attempts, plus the time and attention cost of delegating; mentions Codex app Appshots and dictation for staying in the flow.
-• 0:06 Estimate agent cost as price x tokens per attempt x attempts: The sticker price per million tokens is only one part of what a model costs you. Multiply it by the tokens the model uses per attempt and the number of attempts it needs (Cost = P x Q x N). Also count the time cost: when you delegate and multitask, your attention is scarce, so features in the Codex app like Appshots and dictation help you stay in the flow while the agent works. (Source: https://x.com/gabrielchua/status/2125831156142883232)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Use your dot as a real-time communication coach</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125687688066199721"/>
-    <link rel="related" href="https://x.com/danshipper/status/2125687688066199721"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125687688066199721</id>
-    <published>2026-11-25T20:26:52Z</published>
-    <updated>2026-11-26T05:07:44-07:00</updated>
-    <author><name>@danshipper</name></author>
-    <category term="edition-2026-11-26"/>
-    <summary>• Use your dot as a real-time communication coach: @bran_don_gell had his OpenAI dot, which already read his Slack messages, also review his recorded meetings (via a connected meeting recorder), with simple instructions: communicate more executively, lead with curiosity, and give feedback as close to real time as possible. When he slipped up, the dot pointed it out and he could edit the message or clarify what he&#x27;d said. He shared the skill he used, to connect to Slack/Teams plus meeting notes. (Source: https://x.com/danshipper/status/2125687688066199721)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Managing Codex through dots</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125476177062355115"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2125476177062355115"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125476177062355115</id>
-    <published>2026-11-25T06:26:24Z</published>
-    <updated>2026-11-25T05:14:59-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>Screen demo by @gabrielchua: his dot watches a Slack feedback channel and sends a morning summary, then, by voice from his phone, he has it run a read-only investigation, make UI mockups, start a local Codex thread that uses computer use to reproduce a mobile bug, and spawn Codex Cloud threads that open five PRs while it reports status.
-• 0:21 Have your dot triage a feedback channel and brief you each morning: In the demo, the dot watches a Slack feedback channel, tags each piece of feedback and flags duplicates of existing tickets. Custom instructions tell it to send a formatted morning summary that groups items under headings like Bugs and Feature requests, so the day&#x27;s work is easy to scan.
-• 0:51 Delegate Codex work to your dot by voice from your phone: Talk to your dot from your phone and hand it the work: ask for a read-only investigation of some tickets, mockups for feature requests, or a local Codex thread that uses computer use in the signed-in browser on your connected Mac to reproduce a bug. The dot writes the Codex prompt itself, and the new thread is marked &quot;Sent from dot&quot;.
-• 2:11 Fan out Codex Cloud threads and PRs, then let the dot report back: Ask the dot to spawn one Codex Cloud thread per issue, each opening its own PR (five threads and five PRs in the demo). Because the threads run in the cloud you can close your laptop; ask the dot to remind you about the PRs when they&#x27;re done and send an overall status, or progress updates as they run. (Source: https://x.com/gabrielchua/status/2125476177062355115)</summary>
-  </entry>
-  <entry>
-    <title>Agents &amp; security › Codex Security: Building security review into your SDLC with Codex Security</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125452649164423375"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2125452649164423375"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2125452649164423375</id>
-    <published>2026-11-25T04:52:55Z</published>
-    <updated>2026-11-25T05:14:59-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• Commit a threat model and link it in Codex Cloud settings: Generate a threat model with the $codex-security:threat-model skill (or just type $threat-model in Codex), covering entry points and untrusted inputs, sensitive data paths and privileged actions. Commit it as docs/security/threat-model.md and link it in the Codex Cloud settings for the repo; without one, Codex regenerates a threat model for every security review. Revisit it when entry points, trust boundaries or privileged operations change.
-• Seed SECURITY.md with the define-security-policy skill: AGENTS.md holds shared engineering instructions, the threat model describes the system&#x27;s security reality, and SECURITY.md tells Codex how to evaluate and report against it. Run $codex-security:define-security-policy with your key policies to generate SECURITY.md, with sections such as security invariants, reportable findings, severity context (e.g. cross-tenant access is Critical) and out of scope.
-• Pass architecture docs to CLI scans as a knowledge base: The Codex Security CLI takes supporting documents for a scan: npx @openai/codex-security scan . --knowledge-base docs/security/payment-service-context.md. Diff scans of local changes or a branch review only the proposed changes and write report.md, scan-manifest.json, findings.json (severity, confidence, locations, remediation) and coverage.json (what was reviewed, excluded or deferred).
-• Tune PR Security Review thresholds and path overrides: Turn on Security Review for GitHub PRs at chatgpt.com/codex/cloud/settings/code-review. Automatic reviews post only High and Critical findings by default, while manually requested reviews also post Medium. Add path overrides in the repo&#x27;s Codex Cloud settings to lower the threshold for sensitive paths such as auth, payments, CI workflows or infrastructure. Start with one workflow (local, PR or CLI) and expand once its findings prove useful. (Source: https://x.com/TheRealAdamG/status/2125452649164423375)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Plugins &amp; design workflows: Experiment with SVG &amp; 3D Design with the Codex Plugin</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-1u0hTd86_HU"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=1u0hTd86_HU"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-1u0hTd86_HU</id>
-    <published>2026-11-25T02:10:17Z</published>
-    <updated>2026-11-25T05:14:59-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>OpenAI video with Craig Dennis showing what the SVG &amp; 3D Design plugin for Codex makes: editable SVG illustrations and interactive graphics, and 3D models built in Blender from reference images, refined with plain-language prompts. Mostly a showcase; the plugin page lists example prompts.
-• 0:45 Turn a reference image into an editable SVG or 3D model: Enable the SVG &amp; 3D Design plugin in Codex. Codex generates a reference image from your description, then uses it to build an editable SVG or Blender scene. Example prompts on the plugin page: &quot;Create an editable SVG app icon for a birdwatching journal, with a matching PNG preview&quot; and &quot;Rebuild this illustration as an editable SVG and compare the result with the reference.&quot; The video also turns a photo of a tarsier into a 3D .glb model.
-• 1:51 Ask for design changes in plain language: You don&#x27;t need to know SVG or Blender to edit the result: tell Codex what to change, as in &quot;Actually let&#x27;s move the moon to the right side of the marsupial pirate ship and make it crescent shaped.&quot; A small change to the SVG code can also add interaction, like a character&#x27;s eyes following your cursor. Codex can use Blender to check a 3D model from another angle. (Source: https://www.youtube.com/watch?v=1u0hTd86_HU)</summary>
   </entry>
 </feed>

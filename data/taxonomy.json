@@ -127,6 +127,22 @@
     "recents",
     "navigation"
    ]
+  },
+  {
+   "name": "Skydive",
+   "keywords": [
+    "skydive",
+    "computer use",
+    "overlay"
+   ]
+  },
+  {
+   "name": "Chat + Work & usage",
+   "keywords": [
+    "reasoning slider",
+    "instant",
+    "usage allowance"
+   ]
   }
  ],
  "Models": [
