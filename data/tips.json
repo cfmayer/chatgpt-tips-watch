@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-15T05:10:47-07:00",
+ "last_run": "2026-12-16T05:17:19-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -246,6 +246,14 @@
    "window": "2026-12-14T12:15:29Z/2026-12-15T12:05:00Z",
    "tips_added": 19,
    "sources_added": 13,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "window": "2026-12-15T12:05:00Z/2026-12-16T12:10:00Z",
+   "tips_added": 14,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -5300,6 +5308,324 @@
    "source_id": "x-2130424188087533570",
    "added_at": "2026-12-15T05:10:47-07:00",
    "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132955232338424057",
+   "posted_at": "2026-12-15T21:45:30Z",
+   "author": "ChatGPT",
+   "date": "2026-12-15",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Plus users can now claim dotmail",
+   "tip": "dotmail is now open to Plus: ask your dot to help you set up its own email address. Plus, Pro and Business users can also ask their dot to email other people on their behalf, and the dot can receive emails from others.",
+   "source_type": "post",
+   "tags": [
+    "dotmail",
+    "plus",
+    "email"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2132955232338424057",
+   "source_id": "x-2130424188087533570",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132941147471253768",
+   "posted_at": "2026-12-15T20:49:32Z",
+   "author": "pvncher",
+   "date": "2026-12-15",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Hand Astra a list of known game-performance costs",
+   "tip": "To optimize a game, look online for lists of things that are expensive in games and tell Astra to optimize them. pvncher's examples: per-pixel shading, overdraw, GPU culling, GPU-resident drawing and memory allocations.",
+   "source_type": "post",
+   "tags": [
+    "astra",
+    "performance",
+    "games",
+    "gpu"
+   ],
+   "source_url": "https://x.com/pvncher/status/2132941147471253768",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132941147471253768"
+  },
+  {
+   "id": "x-2132894465883095056",
+   "posted_at": "2026-12-15T17:44:02Z",
+   "author": "Shopify",
+   "date": "2026-12-15",
+   "topic": "ChatGPT features",
+   "subcategory": "Wallet & payments",
+   "title": "Let your dot place recurring orders under a Shop spend permission",
+   "tip": "Ask your dot for a recurring purchase in plain language, such as ordering a different set of skateboard wheels every month. It replies with a link to approve a spend permission in Shop: a monthly limit (the demo uses $50), the store and the saved payment card. After you approve, it buys without checking with you each time and messages you about each order.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "shop",
+    "spend permission",
+    "recurring purchases"
+   ],
+   "source_url": "https://x.com/Shopify/status/2132894465883095056",
+   "video_timestamp": "0:05",
+   "credit": "Video by @Shopify, shared by @_samirism",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132894465883095056"
+  },
+  {
+   "id": "x-2132894465883095056-2",
+   "posted_at": "2026-12-15T17:44:02Z",
+   "author": "Shopify",
+   "date": "2026-12-15",
+   "topic": "ChatGPT features",
+   "subcategory": "Wallet & payments",
+   "title": "Orders over your spend limit still need your approval",
+   "tip": "The spend permission page says ChatGPT can buy without asking only up to the limits you approve. Anything over them still needs your approval, and you can change or cancel the permission at any time in Shop.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "shop",
+    "spend permission",
+    "limits"
+   ],
+   "source_url": "https://x.com/Shopify/status/2132894465883095056",
+   "video_timestamp": "0:11",
+   "credit": "Video by @Shopify, shared by @_samirism",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132894465883095056"
+  },
+  {
+   "id": "x-2132935810953728406",
+   "posted_at": "2026-12-15T20:28:20Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-15",
+   "topic": "OpenAI API",
+   "subcategory": "Plugin publishing & analytics",
+   "title": "Package a plugin as one .zip with plugin.json, skills and mcp.json",
+   "tip": "To submit a ChatGPT/Codex plugin, upload a single .zip holding the plugin metadata (plugin.json), your skills (for example skills/<name>/SKILL.md) and your MCP configuration (mcp.json). Every SKILL.md needs a description; an empty one blocks the submission with \"description is required and must not be empty\".",
+   "source_type": "video",
+   "tags": [
+    "plugins",
+    "submission",
+    "skill.md",
+    "mcp"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "video_timestamp": "1:41",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132935810953728406"
+  },
+  {
+   "id": "x-2132935810953728406-2",
+   "posted_at": "2026-12-15T20:28:20Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-15",
+   "topic": "OpenAI API",
+   "subcategory": "Plugin publishing & analytics",
+   "title": "Paste submission findings into Codex to fix them",
+   "tip": "The submission page's Findings panel checks your metadata and skills before you submit. Click Copy findings and paste them into Codex to work through the blocking issues.",
+   "source_type": "video",
+   "tags": [
+    "plugins",
+    "findings",
+    "codex"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "video_timestamp": "2:18",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132935810953728406"
+  },
+  {
+   "id": "x-2132935810953728406-3",
+   "posted_at": "2026-12-15T20:28:20Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-15",
+   "topic": "OpenAI API",
+   "subcategory": "Plugin publishing & analytics",
+   "title": "Hosted MCP server changes don't need a new upload",
+   "tip": "When you change the tools on your hosted MCP server, you don't upload a new .zip: the platform scans MCP servers daily, or you can trigger a scan by hand to pick up a change right away. Changes to metadata or skills still need a new .zip.",
+   "source_type": "video",
+   "tags": [
+    "plugins",
+    "mcp",
+    "scans",
+    "updates"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "video_timestamp": "3:00",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132935810953728406"
+  },
+  {
+   "id": "x-2132935810953728406-4",
+   "posted_at": "2026-12-15T20:28:20Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-15",
+   "topic": "OpenAI API",
+   "subcategory": "Plugin publishing & analytics",
+   "title": "Find onboarding drop-off with the activation funnel",
+   "tip": "In plugin analytics, the Adoption tab shows an activation funnel. If many users connect an account but few reach a first successful use, create a brand-new test account and walk through your own onboarding to find the confusing step or hidden auth error.",
+   "source_type": "video",
+   "tags": [
+    "plugins",
+    "analytics",
+    "activation funnel",
+    "onboarding"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "video_timestamp": "4:02",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132935810953728406"
+  },
+  {
+   "id": "x-2132935810953728406-5",
+   "posted_at": "2026-12-15T20:28:20Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-15",
+   "topic": "OpenAI API",
+   "subcategory": "Plugin publishing & analytics",
+   "title": "Judge tools by unique users, not just calls",
+   "tip": "In the Usage tab, compare unique users per MCP tool as well as total calls. A tool called repeatedly in the background, such as one that polls until a video is ready, can lead on calls without being the feature most people use.",
+   "source_type": "video",
+   "tags": [
+    "plugins",
+    "analytics",
+    "mcp tools",
+    "usage"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "video_timestamp": "4:43",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132935810953728406"
+  },
+  {
+   "id": "x-2132935810953728406-6",
+   "posted_at": "2026-12-15T20:28:20Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-15",
+   "topic": "OpenAI API",
+   "subcategory": "Plugin publishing & analytics",
+   "title": "Expose plugin tools from your front end with WebMCP",
+   "tip": "Plugin extensions now support WebMCP, so your plugin's UI inside ChatGPT can expose tools directly from the front end and tap native permissions. The demo opens an interactive 3D model viewer in ChatGPT and uses its microphone button to drive a live waveform.",
+   "source_type": "video",
+   "tags": [
+    "plugins",
+    "webmcp",
+    "extensions",
+    "ui"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "video_timestamp": "0:15",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132935810953728406"
+  },
+  {
+   "id": "x-2133046229269406079",
+   "posted_at": "2026-12-16T03:47:05Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-15",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Ask for a playable build early and steer in Persistent mode",
+   "tip": "Run long builds with GPT-6.3 Astra in Persistent mode in Codex, ask for a version you can try locally early, then walk around it and send feedback while it keeps working. Thomas Ricouard changed the whole building this way without starting over; the first playable room arrived 28 minutes after his first prompt.",
+   "source_type": "article",
+   "tags": [
+    "astra",
+    "persistent mode",
+    "codex",
+    "iteration"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2133046229269406079",
+   "credit": "OpenAI Developers blog by Thomas Ricouard, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://developers.openai.com/blog/building-afterlight-with-astra"
+   ],
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2133046229269406079"
+  },
+  {
+   "id": "x-2133046229269406079-2",
+   "posted_at": "2026-12-16T03:47:05Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-15",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Starter-prompt lines for a big build",
+   "tip": "His first prompt ended with: \"Start in an empty project and leave the neighboring projects alone. Use reference images, inspect what you render, and split up the work among agents where it helps.\" The prompt he'd start with today also asks Astra to \"Study real photos for scale, materials, and light\" and to \"Work out what you can bake ahead of time and what needs to react as I move.\"",
+   "source_type": "article",
+   "tags": [
+    "astra",
+    "prompt",
+    "reference images",
+    "subagents"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2133046229269406079",
+   "credit": "OpenAI Developers blog by Thomas Ricouard, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://developers.openai.com/blog/building-afterlight-with-astra"
+   ],
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2133046229269406079"
+  },
+  {
+   "id": "x-2133046229269406079-3",
+   "posted_at": "2026-12-16T03:47:05Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-15",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Give Codex a reference image of the place you want",
+   "tip": "Astra used ChatGPT Images to make a reference picture of the pool, then built the scene to match it. If you already have a picture of the place you want to build, give it to Codex as a reference, for example by taking an Appshot in the ChatGPT desktop app with the image in view.",
+   "source_type": "article",
+   "tags": [
+    "astra",
+    "reference image",
+    "chatgpt images",
+    "appshot"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2133046229269406079",
+   "credit": "OpenAI Developers blog by Thomas Ricouard, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://developers.openai.com/blog/building-afterlight-with-astra"
+   ],
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2133046229269406079"
+  },
+  {
+   "id": "x-2133046229269406079-4",
+   "posted_at": "2026-12-16T03:47:05Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-15",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Put dynamic needs in the first prompt",
+   "tip": "Afterlight's sunlight is baked ahead of time, so cutting a new doorway meant re-baking it. If you want a day-night cycle or walls you can knock down, say so in the first prompt: it changes how much lighting Astra can compute ahead of time. Later, point at specific problems (repetitive wall textures, tiles without gloss, a screenshot of odd squares on a wet floor) and check the same spot after the fix.",
+   "source_type": "article",
+   "tags": [
+    "astra",
+    "lighting",
+    "first prompt",
+    "feedback"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2133046229269406079",
+   "credit": "OpenAI Developers blog by Thomas Ricouard, shared by @TheRealAdamG",
+   "related_urls": [
+    "https://developers.openai.com/blog/building-afterlight-with-astra"
+   ],
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2133046229269406079"
   }
  ],
  "sources": [
@@ -6674,6 +7000,69 @@
    "date": "2026-12-14",
    "added_at": "2026-12-15T05:10:47-07:00",
    "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Plugin extensions, publishing, review and analytics",
+   "summary_status": "done",
+   "duration_s": 330,
+   "has_local_copy": true,
+   "summary": "OpenAI's Corey Ching demos plugin extensions with WebMCP, the .zip submission flow with automated findings and daily MCP scans, and the new plugin analytics dashboard (installs, retention, activation funnel, per-tool usage).",
+   "id": "x-2132935810953728406",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "Let your agent do the shopping (Shop spend permissions in dots)",
+   "summary_status": "done",
+   "duration_s": 30,
+   "has_local_copy": true,
+   "summary": "A dot sets up a monthly wheel order and asks the user to approve a $50/month Shop spend permission for one store; it then orders each month and reports back.",
+   "id": "x-2132894465883095056",
+   "author": "Shopify",
+   "url": "https://x.com/Shopify/status/2132894465883095056",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "yt-7H-_TUMqiQA",
+   "type": "video",
+   "title": "ChatGPT's Skydive Just Changed How I'll Use My Computer (Greg Isenberg podcast)",
+   "url": "https://www.youtube.com/watch?v=7H-_TUMqiQA",
+   "posted_in": "https://x.com/danshipper/status/2133008825062162606",
+   "author": "danshipper",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "date": "2026-12-15",
+   "duration_s": 1080,
+   "summary_status": "coming",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132941147471253768",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2132941147471253768",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2133046229269406079",
+   "type": "article",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2133046229269406079",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:17:19-07:00",
+   "edition": "2026-12-16"
   }
  ],
  "schema_version": 2

@@ -5,8 +5,87 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-15T05:10:47-07:00</updated>
+  <updated>2026-12-16T05:17:19-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Models › 3D &amp; game workflows: Ask for a playable build early and steer in Persistent mode</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133046229269406079"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2133046229269406079"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133046229269406079</id>
+    <published>2026-12-16T03:47:05Z</published>
+    <updated>2026-12-16T05:17:19-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-16"/>
+    <summary>• Ask for a playable build early and steer in Persistent mode: Run long builds with GPT-6.3 Astra in Persistent mode in Codex, ask for a version you can try locally early, then walk around it and send feedback while it keeps working. Thomas Ricouard changed the whole building this way without starting over; the first playable room arrived 28 minutes after his first prompt.
+• Starter-prompt lines for a big build: His first prompt ended with: &quot;Start in an empty project and leave the neighboring projects alone. Use reference images, inspect what you render, and split up the work among agents where it helps.&quot; The prompt he&#x27;d start with today also asks Astra to &quot;Study real photos for scale, materials, and light&quot; and to &quot;Work out what you can bake ahead of time and what needs to react as I move.&quot;
+• Give Codex a reference image of the place you want: Astra used ChatGPT Images to make a reference picture of the pool, then built the scene to match it. If you already have a picture of the place you want to build, give it to Codex as a reference, for example by taking an Appshot in the ChatGPT desktop app with the image in view.
+• Put dynamic needs in the first prompt: Afterlight&#x27;s sunlight is baked ahead of time, so cutting a new doorway meant re-baking it. If you want a day-night cycle or walls you can knock down, say so in the first prompt: it changes how much lighting Astra can compute ahead of time. Later, point at specific problems (repetitive wall textures, tiles without gloss, a screenshot of odd squares on a wet floor) and check the same spot after the fix. (Source: https://x.com/TheRealAdamG/status/2133046229269406079)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Give your dot its own email address (dotmail)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2130424188087533570"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570</id>
+    <published>2026-12-08T22:08:02Z</published>
+    <updated>2026-12-16T05:17:19-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Give your dot its own email address (dotmail): Your dot can now have its own email address: email it a task, forward it a message, or cc it on a thread, and it does the work and replies from its own address. To set it up, ask your dot to do it, or click your dot&#x27;s profile on web or desktop. Rolling out to Pro and Business users, in preview for Enterprise; Plus is listed as coming soon.
+• Have your dot email other people for you: You can now ask your dot to email others on your behalf, for example to contact vendors or coordinate a group event. By default your dot introduces itself and keeps you cc&#x27;d unless you ask otherwise.
+• Plus users can now claim dotmail: dotmail is now open to Plus: ask your dot to help you set up its own email address. Plus, Pro and Business users can also ask their dot to email other people on their behalf, and the dot can receive emails from others. (Source: https://x.com/ChatGPT/status/2130424188087533570)</summary>
+  </entry>
+  <entry>
+    <title>Models › 3D &amp; game workflows: Hand Astra a list of known game-performance costs</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132941147471253768"/>
+    <link rel="related" href="https://x.com/pvncher/status/2132941147471253768"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132941147471253768</id>
+    <published>2026-12-15T20:49:32Z</published>
+    <updated>2026-12-16T05:17:19-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-16"/>
+    <summary>• Hand Astra a list of known game-performance costs: To optimize a game, look online for lists of things that are expensive in games and tell Astra to optimize them. pvncher&#x27;s examples: per-pixel shading, overdraw, GPU culling, GPU-resident drawing and memory allocations. (Source: https://x.com/pvncher/status/2132941147471253768)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Plugin publishing &amp; analytics: Plugin extensions, publishing, review and analytics</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132935810953728406"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2132935810953728406"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132935810953728406</id>
+    <published>2026-12-15T20:28:20Z</published>
+    <updated>2026-12-16T05:17:19-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-16"/>
+    <summary>OpenAI&#x27;s Corey Ching demos plugin extensions with WebMCP, the .zip submission flow with automated findings and daily MCP scans, and the new plugin analytics dashboard (installs, retention, activation funnel, per-tool usage).
+• 0:15 Expose plugin tools from your front end with WebMCP: Plugin extensions now support WebMCP, so your plugin&#x27;s UI inside ChatGPT can expose tools directly from the front end and tap native permissions. The demo opens an interactive 3D model viewer in ChatGPT and uses its microphone button to drive a live waveform.
+• 1:41 Package a plugin as one .zip with plugin.json, skills and mcp.json: To submit a ChatGPT/Codex plugin, upload a single .zip holding the plugin metadata (plugin.json), your skills (for example skills/&lt;name&gt;/SKILL.md) and your MCP configuration (mcp.json). Every SKILL.md needs a description; an empty one blocks the submission with &quot;description is required and must not be empty&quot;.
+• 2:18 Paste submission findings into Codex to fix them: The submission page&#x27;s Findings panel checks your metadata and skills before you submit. Click Copy findings and paste them into Codex to work through the blocking issues.
+• 3:00 Hosted MCP server changes don&#x27;t need a new upload: When you change the tools on your hosted MCP server, you don&#x27;t upload a new .zip: the platform scans MCP servers daily, or you can trigger a scan by hand to pick up a change right away. Changes to metadata or skills still need a new .zip.
+• 4:02 Find onboarding drop-off with the activation funnel: In plugin analytics, the Adoption tab shows an activation funnel. If many users connect an account but few reach a first successful use, create a brand-new test account and walk through your own onboarding to find the confusing step or hidden auth error.
+• 4:43 Judge tools by unique users, not just calls: In the Usage tab, compare unique users per MCP tool as well as total calls. A tool called repeatedly in the background, such as one that polls until a video is ready, can lead on calls without being the feature most people use. (Source: https://x.com/OpenAIDevs/status/2132935810953728406)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Wallet &amp; payments: Let your agent do the shopping (Shop spend permissions in dots)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132894465883095056"/>
+    <link rel="related" href="https://x.com/Shopify/status/2132894465883095056"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132894465883095056</id>
+    <published>2026-12-15T17:44:02Z</published>
+    <updated>2026-12-16T05:17:19-07:00</updated>
+    <author><name>@Shopify</name></author>
+    <category term="edition-2026-12-16"/>
+    <summary>A dot sets up a monthly wheel order and asks the user to approve a $50/month Shop spend permission for one store; it then orders each month and reports back.
+• 0:05 Let your dot place recurring orders under a Shop spend permission: Ask your dot for a recurring purchase in plain language, such as ordering a different set of skateboard wheels every month. It replies with a link to approve a spend permission in Shop: a monthly limit (the demo uses $50), the store and the saved payment card. After you approve, it buys without checking with you each time and messages you about each order.
+• 0:11 Orders over your spend limit still need your approval: The spend permission page says ChatGPT can buy without asking only up to the limits you approve. Anything over them still needs your approval, and you can change or cancel the permission at any time in Shop. (Source: https://x.com/Shopify/status/2132894465883095056)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: ChatGPT&#x27;s Skydive Just Changed How I&#x27;ll Use My Computer (Greg Isenberg podcast)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-7H-_TUMqiQA"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=7H-_TUMqiQA"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-7H-_TUMqiQA</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-16T05:17:19-07:00</updated>
+    <author><name>@danshipper</name></author>
+    <category term="edition-2026-12-16"/>
+    <summary> (Source: https://www.youtube.com/watch?v=7H-_TUMqiQA)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Skydive: Doomscrolling with Skydive</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132653994476720439"/>
@@ -18,18 +97,6 @@
     <category term="edition-2026-12-15"/>
     <summary>Hands-free browsing: opening YouTube and X by voice, going full screen, zooming, changing scroll speed and going back to like a post.
 • 0:45 Control scroll speed and go back by voice: Hands-free browsing: ask Skydive to &quot;slowly scroll&quot;, then speed it up with relative requests like &quot;scroll a bit faster&quot; or &quot;like, 3X faster&quot;. When you spot something it passed, say &quot;go back&quot; and name it, then act on it with a pronoun. (Source: https://x.com/gabrielchua/status/2132653994476720439)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Give your dot its own email address (dotmail)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2130424188087533570"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570</id>
-    <published>2026-12-08T22:08:02Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>• Give your dot its own email address (dotmail): Your dot can now have its own email address: email it a task, forward it a message, or cc it on a thread, and it does the work and replies from its own address. To set it up, ask your dot to do it, or click your dot&#x27;s profile on web or desktop. Rolling out to Pro and Business users, in preview for Enterprise; Plus is listed as coming soon.
-• Have your dot email other people for you: You can now ask your dot to email others on your behalf, for example to contact vendors or coordinate a group event. By default your dot introduces itself and keeps you cc&#x27;d unless you ask otherwise. (Source: https://x.com/ChatGPT/status/2130424188087533570)</summary>
   </entry>
   <entry>
     <title>ChatGPT features › Skydive: Skydive is in the ChatGPT desktop app for macOS</title>
@@ -673,67 +740,5 @@
 • 1:14 Connect the GitHub plugin so your dot can fix bugs with Codex: The GitHub plugin (&quot;Access repositories, issues, and pull requests&quot;) is marked as required for some dot features such as Codex. With it connected, @reach_vb sends his dot a screenshot of a broken mobile layout and it plans &quot;Investigate the checkout feedback. Prepare a fix and a short test video for my review.&quot;
 • 1:25 Follow a dot&#x27;s coding work as separate tracked tasks: Multi-step coding work shows up as separate tasks below the chat (for example &quot;Fix mobile checkout&quot; and &quot;Investigate related reports&quot;), each tracking the draft PR, passing tests and a test video, and the dot messages a link when the fix is live.
 • 1:42 Workspace admins must set up dots for work first: For work plans, an admin has to enable dots for the workspace. The on-screen note points workspace admins to &quot;Set up dots for work&quot; at learn.chatgpt.com/docs/dots#access. (Source: https://x.com/reach_vb/status/2128225028382552094)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Responses API &amp; reasoning: OpenAI Developers plugin: Responses API migration skill</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128203645791641664"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2128203645791641664"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128203645791641664</id>
-    <published>2026-12-02T19:04:23Z</published>
-    <updated>2026-12-03T05:15:15-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-03"/>
-    <summary>• Migrate an existing LLM app to the Responses API with the OpenAI Developers plugin: The OpenAI Developers plugin for ChatGPT and Codex now has a built-in skill that migrates existing LLM apps to the OpenAI Responses API. Install the plugin and ask it to migrate your app instead of porting the calls by hand. (Source: https://x.com/OpenAIDevs/status/2128203645791641664)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Andrew Ambrosino on Codex and dots (Every podcast)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128176755274113260"/>
-    <link rel="related" href="https://x.com/danshipper/status/2128176755274113260"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128176755274113260</id>
-    <published>2026-12-02T17:17:32Z</published>
-    <updated>2026-12-03T05:15:15-07:00</updated>
-    <author><name>@danshipper</name></author>
-    <category term="edition-2026-12-03"/>
-    <summary>Stage interview at Every&#x27;s Thesis conference: why new models make product features (plan mode, goal mode) obsolete, why dots ship inside ChatGPT and act like coworkers, how the Codex team uses dots for desktop releases, Slack and meeting transcripts, cutting app clutter, and an audience Q&amp;A. Mostly product philosophy; the cards pull out the concrete dot workflows.
-• 10:11 Turn a recurring on-call chore into a dot, like the Codex team&#x27;s releases: The Codex desktop app ships several releases a week; instead of keeping someone on call, the team made release management a dot. Andrew Ambrosino: they ask it things like &quot;We need to get a release out today because this feature is going live. What&#x27;s the status?&quot; and &quot;it does the whole thing now.&quot;
-• 11:32 Watch permissions when you put team dots in Slack: The Codex team runs dots in Slack; Ambrosino warns that team dots raise permission questions: &quot;you don&#x27;t want to exfil somebody&#x27;s Slack private messages about this other person.&quot; Scope what a shared dot can read before adding it to team channels.
-• 12:00 Have your dot read meeting transcripts and flag decisions that need you: Ambrosino: &quot;I have my dot read meeting transcripts and then tell me ... where is there a decision that I should put my finger on, like a 50/50 decision in meetings that I&#x27;m not in.&quot;
-• 21:54 Let your dot triage replies when you ask for feedback on X: When Ambrosino posts asking for feedback or complaints, his dot triages the replies so they don&#x27;t get lost: &quot;those are not going to the trash can, like the dot is triaging that.&quot; (Source: https://x.com/danshipper/status/2128176755274113260)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Dots now in ChatGPT Plus</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128140721911988418"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2128140721911988418"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128140721911988418</id>
-    <published>2026-12-02T14:54:21Z</published>
-    <updated>2026-12-03T05:15:15-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-03"/>
-    <summary>Short clip: a lock-screen notification from @gabrielchua&#x27;s dot announcing dots in ChatGPT Plus, then a lineup of dot characters, with chatgpt.com/dots on screen.
-• 0:04 Create your dot at chatgpt.com/dots: Dots are now included in ChatGPT Plus worldwide (including the EU and UK). The clip points Plus users to chatgpt.com/dots to set one up. (Source: https://x.com/gabrielchua/status/2128140721911988418)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Two tips for dot Custom Instructions</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127968331781341282"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2127968331781341282"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127968331781341282</id>
-    <published>2026-12-02T03:29:20Z</published>
-    <updated>2026-12-02T05:10:55-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>• Write your dot&#x27;s Custom Instructions procedurally, by app and time of day: @gabrielchua starts his Custom Instructions with how he likes to communicate, then gets procedural with sections per app and per part of the day. Verbatim lines: &quot;Give copy-ready messages and prompts as one standalone message with no introduction or outro&quot; (Communication style); &quot;React with 👀 when looking into a request instead of replying &#x27;on it.&#x27;&quot; (Slack); &quot;Emails are drafts by default. Do not send an email unless Gabriel explicitly says &#x27;send.&#x27;&quot; (Drafting); &quot;Look beyond today&#x27;s meetings: check approaching deadlines, next week&#x27;s preparation, unanswered requests, dependencies, changed plans and people waiting on Gabriel&quot; (Morning brief); &quot;Highlight tomorrow&#x27;s first commitments and preparation still needed&quot; (End of each workday).
-• When your dot gets it wrong, clarify and have it add the rule to its Custom Instructions: You often only realise you have a preference when your dot gets it wrong, so use that moment: clarify, then tell it to save the rule. Example: &quot;By &#x27;reply&#x27;, I mean save a draft in Gmail unless I say &#x27;send&#x27;. Add this to your Custom Instructions.&quot; (Source: https://x.com/gabrielchua/status/2127968331781341282)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Plugins &amp; design workflows: SVG &amp; 3D Design plugin in Codex (Craig Dennis)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127908766104621540"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2127908766104621540"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2127908766104621540</id>
-    <published>2026-12-01T23:32:39Z</published>
-    <updated>2026-12-02T05:10:55-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>Same OpenAI video as the YouTube &#x27;Experiment with SVG &amp; 3D Design with the Codex Plugin&#x27; (Nov 24 edition), reposted natively by OpenAIDevs: editable SVGs, interactive graphics and Blender 3D models from descriptions and reference images, refined with plain-language prompts. This card adds the open-ended design-advice prompt not covered earlier.
-• 2:42 Ask the SVG &amp; 3D Design plugin open-ended design questions: When you don&#x27;t know how to improve a design, ask Codex for advice instead of a specific edit. In the demo @craigsdennis asks &quot;What can we do to make that kangaroo look more ... kangaroo-y?&quot; and Codex suggests changes to the illustration. (Source: https://x.com/OpenAIDevs/status/2127908766104621540)</summary>
   </entry>
 </feed>

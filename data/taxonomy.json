@@ -232,6 +232,10 @@
   {
    "name": "Audio & video input",
    "keywords": []
+  },
+  {
+   "name": "Plugin publishing & analytics",
+   "keywords": []
   }
  ],
  "Agents & security": [
