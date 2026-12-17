@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-16T05:17:19-07:00",
+ "last_run": "2026-12-17T05:12:54-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -255,6 +255,14 @@
    "tips_added": 14,
    "sources_added": 5,
    "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "window": "2026-12-16T12:10:00Z/2026-12-17T12:10:00Z",
+   "tips_added": 14,
+   "sources_added": 4,
+   "source_summaries_updated": 1
   }
  ],
  "tips": [
@@ -5626,6 +5634,335 @@
    "added_at": "2026-12-16T05:17:19-07:00",
    "edition": "2026-12-16",
    "source_id": "x-2133046229269406079"
+  },
+  {
+   "id": "x-2133268232807358505",
+   "posted_at": "2026-12-16T18:29:15Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-16",
+   "topic": "Codex",
+   "subcategory": "Sandbox & permissions",
+   "title": "\"Approve for me\" is now the Codex app's default",
+   "tip": "\"Approve for me\" is now the default approval setting in the Codex desktop app. If you or your ChatGPT Business or Enterprise admin already chose an approval setting, it stays as it was. Auto-review doesn't count against your usage limits when you sign in with ChatGPT.",
+   "source_type": "post",
+   "tags": [
+    "approvals",
+    "auto-review",
+    "desktop app",
+    "usage limits"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2133268232807358505",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133268232807358505"
+  },
+  {
+   "id": "x-2133283579195195751",
+   "posted_at": "2026-12-16T19:30:14Z",
+   "author": "ChatGPT",
+   "date": "2026-12-16",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Choose which apps your dot can use",
+   "tip": "Your dot can use the apps you've connected to ChatGPT, and you choose which new apps to connect. Manage or disconnect them at any time under Plugins (the video shows Gmail connected with read-only permission).",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "privacy",
+    "plugins",
+    "connected apps"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133283579195195751",
+   "video_timestamp": "0:17",
+   "related_urls": [
+    "https://openai.com/security-and-privacy/dots-privacy/"
+   ],
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133283579195195751"
+  },
+  {
+   "id": "x-2133283579195195751-2",
+   "posted_at": "2026-12-16T19:30:14Z",
+   "author": "ChatGPT",
+   "date": "2026-12-16",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Your dot works on its own cloud computer",
+   "tip": "Your dot has its own computer in the cloud and can only access your personal computer if you connect it. While it works in its browser, a \"Dot has control\" banner shows a Take over button.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "privacy",
+    "cloud computer",
+    "take over"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133283579195195751",
+   "video_timestamp": "0:31",
+   "related_urls": [
+    "https://openai.com/security-and-privacy/dots-privacy/"
+   ],
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133283579195195751"
+  },
+  {
+   "id": "x-2133283579195195751-3",
+   "posted_at": "2026-12-16T19:30:14Z",
+   "author": "ChatGPT",
+   "date": "2026-12-16",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Set boundaries with Behavior instructions",
+   "tip": "Write rules into your dot's Behavior settings to limit what it does and shares. The video's example asks the dot to always flag a meeting's invite list to you before scheduling it on your calendar.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "custom instructions",
+    "boundaries"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133283579195195751",
+   "video_timestamp": "0:41",
+   "related_urls": [
+    "https://openai.com/security-and-privacy/dots-privacy/"
+   ],
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133283579195195751"
+  },
+  {
+   "id": "x-2133283579195195751-4",
+   "posted_at": "2026-12-16T19:30:14Z",
+   "author": "ChatGPT",
+   "date": "2026-12-16",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Background work can't send email or make changes",
+   "tip": "Between chats your dot can look for helpful information, but it can't send emails or make changes while it works in the background. Sends happen in a conversation with you.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "background",
+    "privacy"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133283579195195751",
+   "video_timestamp": "0:48",
+   "related_urls": [
+    "https://openai.com/security-and-privacy/dots-privacy/"
+   ],
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133283579195195751"
+  },
+  {
+   "id": "x-2133283579195195751-5",
+   "posted_at": "2026-12-16T19:30:14Z",
+   "author": "ChatGPT",
+   "date": "2026-12-16",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Pause or redirect a running dot task in chat",
+   "tip": "Open a task from your dot's task list to see its progress checklist, then just tell it what to change: in the video, \"Let's pause the search until I've seen this place\" pauses an apartment search. On desktop, Activity View shows what the dot has done, is doing and has coming up.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "activity view",
+    "pause",
+    "steer"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133283579195195751",
+   "video_timestamp": "1:18",
+   "related_urls": [
+    "https://openai.com/security-and-privacy/dots-privacy/"
+   ],
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133283579195195751"
+  },
+  {
+   "id": "x-2133283579195195751-6",
+   "posted_at": "2026-12-16T19:30:14Z",
+   "author": "ChatGPT",
+   "date": "2026-12-16",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Opt out of model training in Data Controls",
+   "tip": "To keep your conversations and work with your dot out of model training, turn off \"Improve the model for everyone\" in Settings > Data Controls. You can also ask your dot what it remembers or tell it not to use certain information.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "data controls",
+    "privacy",
+    "memory"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133283579195195751",
+   "video_timestamp": "1:29",
+   "related_urls": [
+    "https://openai.com/security-and-privacy/dots-privacy/"
+   ],
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133283579195195751"
+  },
+  {
+   "id": "x-2133283579195195751-7",
+   "posted_at": "2026-12-16T19:30:14Z",
+   "author": "ChatGPT",
+   "date": "2026-12-16",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Your dot hands sign-ins back to you",
+   "tip": "For sensitive steps like signing in to a site, your dot hands control back to you, and it cannot see the password you enter.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "passwords",
+    "sign-in",
+    "privacy"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133283579195195751",
+   "video_timestamp": "1:34",
+   "related_urls": [
+    "https://openai.com/security-and-privacy/dots-privacy/"
+   ],
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133283579195195751"
+  },
+  {
+   "id": "x-2133475644382355720",
+   "posted_at": "2026-12-17T08:13:26Z",
+   "author": "dkundel",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Use Skydive as a live coach for hands-on work",
+   "tip": "Point your webcam at physical work and ask Skydive for step-by-step guidance as you go. In the demo a beginner painter asks which colors to start with, what to do next and whether to sketch with a pencil or brush, and Skydive answers each question on screen from what the camera sees.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "webcam",
+    "tutoring",
+    "education"
+   ],
+   "source_url": "https://x.com/dkundel/status/2133475644382355720",
+   "video_timestamp": "0:13",
+   "credit": "Video by @covacut, shared by @dkundel",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133475644382355720"
+  },
+  {
+   "id": "x-2133475644382355720-2",
+   "posted_at": "2026-12-17T08:13:26Z",
+   "author": "dkundel",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Ask Skydive to draw on the live camera view",
+   "tip": "Ask Skydive to mark up what it sees: \"Draw where I should put the light and the dark clusters\" makes it draw colored lines over the painting on the live feed, with a legend. It can also annotate the palette to show which colors to mix.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "overlay",
+    "annotation",
+    "webcam"
+   ],
+   "source_url": "https://x.com/dkundel/status/2133475644382355720",
+   "video_timestamp": "2:45",
+   "credit": "Video by @covacut, shared by @dkundel",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133475644382355720"
+  },
+  {
+   "id": "x-2133443158021460130",
+   "posted_at": "2026-12-17T06:04:20Z",
+   "author": "gabrielchua",
+   "date": "2026-12-16",
+   "topic": "Codex",
+   "subcategory": "Prompting & reasoning effort",
+   "title": "Tell Astra it can do better and ask for another try",
+   "tip": "If 6.3 Astra's first attempt is weak, say so and ask it to redo the work. In the robot-arm demo the prompt \"I think you can do a better job, draw again\" produced a noticeably more detailed drawing.",
+   "source_type": "video",
+   "tags": [
+    "astra",
+    "iteration",
+    "prompting"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2133443158021460130",
+   "video_timestamp": "0:18",
+   "credit": "@gabrielchua demo with @brandon1, @kstonekuan and @hbr_pbc",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17",
+   "source_id": "x-2133443158021460130"
+  },
+  {
+   "id": "yt-7H-_TUMqiQA-136",
+   "posted_at": "2026-12-16T01:18:27Z",
+   "author": "danshipper",
+   "date": "2026-12-15",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Chain voice requests in one Skydive session",
+   "tip": "Talk to Skydive and build on each request while it works: Dan asks it to open Greg Isenberg's X profile in a new tab, find a tweet worth discussing on the show, then open a new Google Doc and write a Skydive pitch tailored to what Greg usually covers.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "voice",
+    "research",
+    "google docs"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=7H-_TUMqiQA&t=136s",
+   "video_timestamp": "2:16",
+   "source_id": "yt-7H-_TUMqiQA",
+   "credit": "Dan Shipper on Greg Isenberg's podcast",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "id": "yt-7H-_TUMqiQA-317",
+   "posted_at": "2026-12-16T01:18:27Z",
+   "author": "danshipper",
+   "date": "2026-12-15",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Save Skydive for when your hands are busy",
+   "tip": "Dan's estimate is about 5 hours a week of Skydive on the Pro plan before limits kick in, so all-day use costs too much for now. He uses it when his hands are busy (making dinner, or with a notebook in his lap) and types or dictates the rest of the time.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "usage limits",
+    "pro"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=7H-_TUMqiQA&t=317s",
+   "video_timestamp": "5:17",
+   "source_id": "yt-7H-_TUMqiQA",
+   "credit": "Dan Shipper on Greg Isenberg's podcast",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "id": "yt-7H-_TUMqiQA-612",
+   "posted_at": "2026-12-16T01:18:27Z",
+   "author": "danshipper",
+   "date": "2026-12-15",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Hand Skydive jobs with many fast, detailed steps",
+   "tip": "Try Skydive on hyper-complex tasks: pick work with many fast, detailed steps that it can run on its own, such as driving Illustrator or a 3D app. Games work too, with the caveat that you may get banned.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "complex tasks",
+    "delegation"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=7H-_TUMqiQA&t=612s",
+   "video_timestamp": "10:12",
+   "source_id": "yt-7H-_TUMqiQA",
+   "credit": "Dan Shipper on Greg Isenberg's podcast",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17"
   }
  ],
  "sources": [
@@ -7040,9 +7377,10 @@
    "subcategory": "Skydive",
    "date": "2026-12-15",
    "duration_s": 1080,
-   "summary_status": "coming",
+   "summary_status": "done",
    "added_at": "2026-12-16T05:17:19-07:00",
-   "edition": "2026-12-16"
+   "edition": "2026-12-16",
+   "summary": "Dan Shipper demos Skydive on Greg Isenberg's podcast (research-and-pitch by voice, iPhone folders, Illustrator, 3D, Figma, games) and shares how he budgets it: use it when your hands are busy, hand it many-step jobs, and play before optimizing."
   },
   {
    "id": "x-2132941147471253768",
@@ -7063,6 +7401,61 @@
    "date": "2026-12-15",
    "added_at": "2026-12-16T05:17:19-07:00",
    "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "Your dot, on your terms: privacy in dots",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "duration_s": 113,
+   "summary_status": "done",
+   "summary": "@ChatGPT's walkthrough of the privacy and control features in dots: connected apps managed in Plugins, the dot's own cloud computer, Behavior instructions, background limits, Auto-review, pausing tasks, Data Controls and handing sign-ins back to you.",
+   "id": "x-2133283579195195751",
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2133283579195195751",
+   "date": "2026-12-16",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "type": "video",
+   "title": "Painting with Skydive as a live coach",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "duration_s": 255,
+   "summary_status": "done",
+   "summary": "@covacut points a webcam at a blank canvas and has Skydive guide her through copying a reference photo: color mixing, order of steps, and overlays drawn on the live view. Shared by @dkundel as an educational use case.",
+   "id": "x-2133475644382355720",
+   "author": "dkundel",
+   "url": "https://x.com/dkundel/status/2133475644382355720",
+   "date": "2026-12-17",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "type": "video",
+   "title": "Two 6.3 Astra robot arms draw a Christmas tree",
+   "topic": "Codex",
+   "subcategory": "Prompting & reasoning effort",
+   "duration_s": 60,
+   "summary_status": "done",
+   "summary": "Two GPT-6.3 Astra agents, each with a robot arm and camera and no direct channel, draw a tree together; asking for a better second attempt improves the result.",
+   "id": "x-2133443158021460130",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2133443158021460130",
+   "date": "2026-12-16",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "id": "x-2133268232807358505",
+   "type": "post",
+   "title": null,
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2133268232807358505",
+   "date": "2026-12-16",
+   "added_at": "2026-12-17T05:12:54-07:00",
+   "edition": "2026-12-17"
   }
  ],
  "schema_version": 2
