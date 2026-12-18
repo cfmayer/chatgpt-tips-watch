@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-17T05:12:54-07:00",
+ "last_run": "2026-12-18T05:10:45-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -263,6 +263,14 @@
    "tips_added": 14,
    "sources_added": 4,
    "source_summaries_updated": 1
+  },
+  {
+   "at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "window": "2026-12-17/2026-12-18",
+   "tips_added": 10,
+   "sources_added": 8,
+   "source_summaries_updated": 0
   }
  ],
  "tips": [
@@ -5963,6 +5971,236 @@
    "credit": "Dan Shipper on Greg Isenberg's podcast",
    "added_at": "2026-12-17T05:12:54-07:00",
    "edition": "2026-12-17"
+  },
+  {
+   "id": "x-2133750213110321174",
+   "posted_at": "2026-12-18T02:24:28Z",
+   "author": "ChatGPT",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Dictate multi-step tasks across connected apps from Apple Watch",
+   "tip": "Open your dot on Apple Watch to dictate requests that span connected apps — such as messaging a teammate and pulling a door code from Slack in one prompt. When the dot finishes in the background, it notifies your wrist with the answer.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "apple watch",
+    "dictation",
+    "slack"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133750213110321174",
+   "video_timestamp": "0:08",
+   "credit": "Demo by @romainhuet",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133750213110321174"
+  },
+  {
+   "id": "x-2133750213110321174-2",
+   "posted_at": "2026-12-18T02:24:28Z",
+   "author": "ChatGPT",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Add three quick-launch Dot complications to your Apple Watch face",
+   "tip": "Customize an Apple Watch face with three ChatGPT complications: Open Dot (opens chat), Call Dot (starts a voice call right away), and Start Dictation (starts transcribing immediately). For the easiest tap target, pair the X-Large watch face with a single central Open Dot complication.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "apple watch",
+    "complications",
+    "voice"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133750213110321174",
+   "video_timestamp": "0:48",
+   "credit": "Demo by @romainhuet",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133750213110321174"
+  },
+  {
+   "id": "x-2133750213110321174-3",
+   "posted_at": "2026-12-18T02:24:28Z",
+   "author": "ChatGPT",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Follow the same persistent Dot thread across Mac, iPhone, and Apple Watch",
+   "tip": "Your Apple Watch dot shares the same conversation history as your laptop and iPhone. Scroll down inside the watch app to review earlier messages or receive proactive updates from your dot right on your wrist.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "apple watch",
+    "sync",
+    "proactive"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133750213110321174",
+   "video_timestamp": "1:17",
+   "credit": "Demo by @romainhuet",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133750213110321174"
+  },
+  {
+   "id": "x-2133750214498587071",
+   "posted_at": "2026-12-18T02:24:28Z",
+   "author": "ChatGPT",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Connect your dot and ChatGPT to iPhone Reminders, Home, Contacts, and Alarms",
+   "tip": "Link your dot to native iPhone apps so it can add items to Reminders (with an interactive list card right in chat), control Apple Home devices like lights and room temperature, save new contacts parsed from email signatures, and set alarms.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "iphone",
+    "reminders",
+    "apple home",
+    "contacts",
+    "alarms"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133750214498587071",
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133750214498587071"
+  },
+  {
+   "id": "x-2133750215706571160",
+   "posted_at": "2026-12-18T02:24:29Z",
+   "author": "ChatGPT",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Pin your dot to the Mac menu bar",
+   "tip": "Go to your dot's profile > Customize > Menu bar to dock your dot in the macOS menu bar. It displays an unread badge when a reply is ready and opens a compact popover chat with text, dictation, and call controls.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "mac",
+    "menu bar"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2133750215706571160",
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133750215706571160"
+  },
+  {
+   "id": "x-2133818711358538227",
+   "posted_at": "2026-12-18T06:56:39Z",
+   "author": "_samirism",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Summon your dot from anywhere on Mac with Cmd + .",
+   "tip": "Press Cmd + . from any app on macOS to pop open your dot's floating menu-bar chat window immediately.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "mac",
+    "shortcut",
+    "menu bar"
+   ],
+   "source_url": "https://x.com/_samirism/status/2133818711358538227",
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133818711358538227"
+  },
+  {
+   "id": "x-2133638459948724472",
+   "posted_at": "2026-12-17T19:00:24Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Auto-connect 20+ team plugins with Managed Authorization",
+   "tip": "Workspace owners and admins on ChatGPT Business and Enterprise can turn on Managed Authorization under Workspace settings > Plugins > Set up > Managed Authorization to auto-connect members to 20+ plugins (including Slack, Notion, Figma, Asana, Jira, GitHub, Datadog, Zendesk, HubSpot, and Sentry) with no extra sign-in. Choose OpenAI-issued identity or Okta Cross App Access (Microsoft Entra Agent ID coming soon); members keep their existing app permissions, and Enterprise admins can roll out by team using role-based access control.",
+   "source_type": "post",
+   "tags": [
+    "plugins",
+    "managed auth",
+    "enterprise",
+    "okta",
+    "admin"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2133638459948724472",
+   "related_urls": [
+    "https://help.openai.com/en/articles/20001751-managed-authorization-for-chatgpt-plugins"
+   ],
+   "credit": "Announced by @DaniyalMohaa, shared by @TheRealAdamG and @thsottiaux",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133638459948724472"
+  },
+  {
+   "id": "x-2133609396383166851",
+   "posted_at": "2026-12-17T17:04:55Z",
+   "author": "reach_vb",
+   "date": "2026-12-17",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "title": "Tell Codex how to name and organize your sidebar threads",
+   "tip": "Add a rule in your custom instructions telling Codex how to format thread names and how often to rename them as work evolves. You can also ask Codex or your dot to group threads into named sections so your sidebar stays clean.",
+   "source_type": "post",
+   "tags": [
+    "codex",
+    "dots",
+    "sidebar",
+    "custom instructions",
+    "threads"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2133609396383166851",
+   "credit": "Building on @ajambrosino",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133609396383166851"
+  },
+  {
+   "id": "x-2133690825628688765",
+   "posted_at": "2026-12-17T22:28:29Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-17",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Use the Exa AI plugin for agentic web search in ChatGPT and Codex",
+   "tip": "Connect the Exa AI plugin in ChatGPT and Codex when agents need grounded, multi-step web research rather than a single lookup. On Exa's ATLAS benchmark for agentic web research, LLMs without search scored 8%; pairing OpenAI's Astra model with agentic search turns broad research prompts into structured, verified tables.",
+   "source_type": "video",
+   "tags": [
+    "exa",
+    "plugins",
+    "web search",
+    "codex",
+    "atlas"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+   "video_timestamp": "0:07",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133690825628688765"
+  },
+  {
+   "id": "x-2133657300233748901",
+   "posted_at": "2026-12-17T20:15:16Z",
+   "author": "danshipper",
+   "date": "2026-12-17",
+   "topic": "Models",
+   "subcategory": "Reviews & evaluations",
+   "title": "Use GPT-6.3 Astra Persistent for thorough copy editing",
+   "tip": "In head-to-head testing across 12 drafts (three runs per model), GPT-6.3 Astra Persistent found 36% more useful copy edits than GPT-6.3 Astra High and GPT-6.2 Astra High.",
+   "source_type": "post",
+   "tags": [
+    "astra",
+    "persistent",
+    "copy editing",
+    "evaluation"
+   ],
+   "source_url": "https://x.com/danshipper/status/2133657300233748901",
+   "credit": "Experiment by @JannikJung (@every)",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18",
+   "source_id": "x-2133657300233748901"
   }
  ],
  "sources": [
@@ -7456,6 +7694,111 @@
    "date": "2026-12-16",
    "added_at": "2026-12-17T05:12:54-07:00",
    "edition": "2026-12-17"
+  },
+  {
+   "type": "video",
+   "title": "Your dot now works with Apple Watch",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "duration_s": 112,
+   "summary_status": "done",
+   "summary": "@romainhuet demos ChatGPT's dot on Apple Watch: dictating multi-app tasks (Slack + messaging), adding Open Dot / Call Dot / Start Dictation complications, and reading proactive updates in the same cross-device thread.",
+   "id": "x-2133750213110321174",
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2133750213110321174",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "title": "Connect your dot to iPhone Reminders, Home, Contacts, and Alarms",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "duration_s": 41,
+   "summary_status": "done",
+   "summary": "Three short clips showing a dot proactively controlling Apple Home lights, updating an Apple Reminders packing list with an in-chat card, and saving conference contacts from email signatures to Apple Contacts.",
+   "id": "x-2133750214498587071",
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2133750214498587071",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "title": "Add your dot to the Mac menu bar",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "duration_s": 10,
+   "summary_status": "done",
+   "summary": "Shows a dot minimizing into the macOS menu bar (profile > Customize > Menu bar), displaying an unread badge, and opening a compact popover chat.",
+   "id": "x-2133750215706571160",
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2133750215706571160",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "title": "Cmd + . quick access to your dot on Mac",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "duration_s": 8,
+   "summary_status": "done",
+   "summary": "Short clip showing a dot popping open from the macOS menu bar into a floating chat window via Cmd + .",
+   "id": "x-2133818711358538227",
+   "author": "_samirism",
+   "url": "https://x.com/_samirism/status/2133818711358538227",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "title": "Exa AI plugin for agentic web search in ChatGPT and Codex",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "duration_s": 67,
+   "summary_status": "done",
+   "summary": "Exa AI explains its agentic web search plugin for ChatGPT and Codex and its ATLAS benchmark (where LLMs without search score 8%), showing Astra generating structured research datasets at a fraction of human cost.",
+   "id": "x-2133690825628688765",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133638459948724472",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2133638459948724472",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133609396383166851",
+   "type": "post",
+   "title": null,
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2133609396383166851",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133657300233748901",
+   "type": "post",
+   "title": null,
+   "author": "danshipper",
+   "url": "https://x.com/danshipper/status/2133657300233748901",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:10:45-07:00",
+   "edition": "2026-12-18"
   }
  ],
  "schema_version": 2

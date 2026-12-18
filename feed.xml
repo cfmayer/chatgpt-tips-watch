@@ -5,8 +5,103 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-17T05:12:54-07:00</updated>
+  <updated>2026-12-18T05:10:45-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Dots: Cmd + . quick access to your dot on Mac</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133818711358538227"/>
+    <link rel="related" href="https://x.com/_samirism/status/2133818711358538227"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133818711358538227</id>
+    <published>2026-12-18T06:56:39Z</published>
+    <updated>2026-12-18T05:10:45-07:00</updated>
+    <author><name>@_samirism</name></author>
+    <category term="edition-2026-12-18"/>
+    <summary>Short clip showing a dot popping open from the macOS menu bar into a floating chat window via Cmd + .
+• 0:00 Summon your dot from anywhere on Mac with Cmd + .: Press Cmd + . from any app on macOS to pop open your dot&#x27;s floating menu-bar chat window immediately. (Source: https://x.com/_samirism/status/2133818711358538227)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Add your dot to the Mac menu bar</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133750215706571160"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2133750215706571160"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133750215706571160</id>
+    <published>2026-12-18T02:24:29Z</published>
+    <updated>2026-12-18T05:10:45-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-18"/>
+    <summary>Shows a dot minimizing into the macOS menu bar (profile &gt; Customize &gt; Menu bar), displaying an unread badge, and opening a compact popover chat.
+• 0:00 Pin your dot to the Mac menu bar: Go to your dot&#x27;s profile &gt; Customize &gt; Menu bar to dock your dot in the macOS menu bar. It displays an unread badge when a reply is ready and opens a compact popover chat with text, dictation, and call controls. (Source: https://x.com/ChatGPT/status/2133750215706571160)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Your dot now works with Apple Watch</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133750213110321174"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2133750213110321174"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133750213110321174</id>
+    <published>2026-12-18T02:24:28Z</published>
+    <updated>2026-12-18T05:10:45-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-18"/>
+    <summary>@romainhuet demos ChatGPT&#x27;s dot on Apple Watch: dictating multi-app tasks (Slack + messaging), adding Open Dot / Call Dot / Start Dictation complications, and reading proactive updates in the same cross-device thread.
+• 0:08 Dictate multi-step tasks across connected apps from Apple Watch: Open your dot on Apple Watch to dictate requests that span connected apps — such as messaging a teammate and pulling a door code from Slack in one prompt. When the dot finishes in the background, it notifies your wrist with the answer.
+• 0:48 Add three quick-launch Dot complications to your Apple Watch face: Customize an Apple Watch face with three ChatGPT complications: Open Dot (opens chat), Call Dot (starts a voice call right away), and Start Dictation (starts transcribing immediately). For the easiest tap target, pair the X-Large watch face with a single central Open Dot complication.
+• 1:17 Follow the same persistent Dot thread across Mac, iPhone, and Apple Watch: Your Apple Watch dot shares the same conversation history as your laptop and iPhone. Scroll down inside the watch app to review earlier messages or receive proactive updates from your dot right on your wrist. (Source: https://x.com/ChatGPT/status/2133750213110321174)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Connect your dot to iPhone Reminders, Home, Contacts, and Alarms</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133750214498587071"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2133750214498587071"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133750214498587071</id>
+    <published>2026-12-18T02:24:28Z</published>
+    <updated>2026-12-18T05:10:45-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-18"/>
+    <summary>Three short clips showing a dot proactively controlling Apple Home lights, updating an Apple Reminders packing list with an in-chat card, and saving conference contacts from email signatures to Apple Contacts.
+• 0:00 Connect your dot and ChatGPT to iPhone Reminders, Home, Contacts, and Alarms: Link your dot to native iPhone apps so it can add items to Reminders (with an interactive list card right in chat), control Apple Home devices like lights and room temperature, save new contacts parsed from email signatures, and set alarms. (Source: https://x.com/ChatGPT/status/2133750214498587071)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: Exa AI plugin for agentic web search in ChatGPT and Codex</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133690825628688765"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2133690825628688765"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133690825628688765</id>
+    <published>2026-12-17T22:28:29Z</published>
+    <updated>2026-12-18T05:10:45-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-18"/>
+    <summary>Exa AI explains its agentic web search plugin for ChatGPT and Codex and its ATLAS benchmark (where LLMs without search score 8%), showing Astra generating structured research datasets at a fraction of human cost.
+• 0:07 Use the Exa AI plugin for agentic web search in ChatGPT and Codex: Connect the Exa AI plugin in ChatGPT and Codex when agents need grounded, multi-step web research rather than a single lookup. On Exa&#x27;s ATLAS benchmark for agentic web research, LLMs without search scored 8%; pairing OpenAI&#x27;s Astra model with agentic search turns broad research prompts into structured, verified tables. (Source: https://x.com/OpenAIDevs/status/2133690825628688765)</summary>
+  </entry>
+  <entry>
+    <title>Models › Reviews &amp; evaluations: Use GPT-6.3 Astra Persistent for thorough copy editing</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133657300233748901"/>
+    <link rel="related" href="https://x.com/danshipper/status/2133657300233748901"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133657300233748901</id>
+    <published>2026-12-17T20:15:16Z</published>
+    <updated>2026-12-18T05:10:45-07:00</updated>
+    <author><name>@danshipper</name></author>
+    <category term="edition-2026-12-18"/>
+    <summary>• Use GPT-6.3 Astra Persistent for thorough copy editing: In head-to-head testing across 12 drafts (three runs per model), GPT-6.3 Astra Persistent found 36% more useful copy edits than GPT-6.3 Astra High and GPT-6.2 Astra High. (Source: https://x.com/danshipper/status/2133657300233748901)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: Auto-connect 20+ team plugins with Managed Authorization</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133638459948724472"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2133638459948724472"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133638459948724472</id>
+    <published>2026-12-17T19:00:24Z</published>
+    <updated>2026-12-18T05:10:45-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-18"/>
+    <summary>• Auto-connect 20+ team plugins with Managed Authorization: Workspace owners and admins on ChatGPT Business and Enterprise can turn on Managed Authorization under Workspace settings &gt; Plugins &gt; Set up &gt; Managed Authorization to auto-connect members to 20+ plugins (including Slack, Notion, Figma, Asana, Jira, GitHub, Datadog, Zendesk, HubSpot, and Sentry) with no extra sign-in. Choose OpenAI-issued identity or Okta Cross App Access (Microsoft Entra Agent ID coming soon); members keep their existing app permissions, and Enterprise admins can roll out by team using role-based access control. (Source: https://x.com/TheRealAdamG/status/2133638459948724472)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Feedback &amp; app: Tell Codex how to name and organize your sidebar threads</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133609396383166851"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2133609396383166851"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133609396383166851</id>
+    <published>2026-12-17T17:04:55Z</published>
+    <updated>2026-12-18T05:10:45-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-18"/>
+    <summary>• Tell Codex how to name and organize your sidebar threads: Add a rule in your custom instructions telling Codex how to format thread names and how often to rename them as work evolves. You can also ask Codex or your dot to group threads into named sections so your sidebar stays clean. (Source: https://x.com/reach_vb/status/2133609396383166851)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Skydive: Painting with Skydive as a live coach</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133475644382355720"/>
@@ -637,113 +732,5 @@
     <category term="edition-2026-12-06"/>
     <summary>• Let your dot read iMessage and WhatsApp without computer use: Ask your dot to install imsgcrawl or wacrawl so it can read your iMessage or WhatsApp messages directly instead of driving the apps with computer use. Then give it a standing job like &quot;check my messages every 10 minutes and help me be a better friend&quot; to catch replies you owe.
 • Or skip the install: a dot can query the Mac&#x27;s message databases: On a Mac, Messages and WhatsApp Desktop already keep local SQLite databases, and a dot can query them read-only with the Mac&#x27;s built-in SQLite tools, no extra install needed. steipete confirmed newer models just open the SQLite files; the crawl tools are still handy if you want a separate searchable archive. (Source: https://x.com/steipete/status/2129329840520339954)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Share your location with your dot over iMessage</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129331569391550546"/>
-    <link rel="related" href="https://x.com/steipete/status/2129331569391550546"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129331569391550546</id>
-    <published>2026-12-05T21:46:21Z</published>
-    <updated>2026-12-06T05:05:59-07:00</updated>
-    <author><name>@steipete</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• Share your location with your dot over iMessage: You can share your location with your dot through iMessage. Pair it with a tool like spogo (a Spotify CLI) and the dot can act on where you are; steipete&#x27;s dot now DJs whenever he gets to the gym. (Source: https://x.com/steipete/status/2129331569391550546)</summary>
-  </entry>
-  <entry>
-    <title>Models › 3D &amp; game workflows: Building creative ideas with Codex: Chad Nelson with Romain Huet</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128996835369042311"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2128996835369042311"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128996835369042311</id>
-    <published>2026-12-04T23:36:15Z</published>
-    <updated>2026-12-05T05:10:55-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>OpenAI creative specialist Chad Nelson shows Romain Huet projects he built with Codex: a custom ad design tool, a 3D forest scene generated from one reference image, a Lake Tahoe ski game built from home videos and an elevation map (refined with an in-game slope editor), and a space game with a GPT-Live voice wingman. Ends with advice to just dive in and ask.
-• 1:41 Turn a reference image into a 3D browser scene with a quality-bar prompt: Attach a reference image and spell out the bar: &quot;Build me this in 3D ... Use 2K textures for the trees, rocks, plants and details (have imagegen render images based on this image). Capture the atmosphere, water motion and surface reflections. Don&#x27;t stop until you get it to exceptional visual quality ... It can be high-polygon, but make sure it works in a browser.&quot;
-• 2:49 Feed videos, maps and controls into a game-building prompt: For a game, attach real references (home videos, an elevation map, summer terrain photos) and say what each is for, e.g. use the elevation map for the terrain and the videos for the winter look. State the poly budget (&quot;med-high poly but play in a web browser&quot;) and list the controls explicitly (arrow keys to tuck, brake and turn; Space to jump).
-• 3:57 Ask Codex to build an in-game editor instead of perfecting one prompt: Rather than chasing a perfect single prompt, have the model build an editing tool inside your project (here a slope editor for painting ski runs, placing trees and adding jumps) so you can fine-tune the result by hand while playing.
-• 4:54 Give a GPT-Live game character a backstory: To make an in-game companion you can talk to, power it with GPT-Live and give it a backstory (the demo&#x27;s wingman was &quot;born and raised on Mars&quot;) so it holds dynamic voice conversations instead of scripted dialogue. (Source: https://x.com/OpenAIDevs/status/2128996835369042311)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Usage &amp; monitoring: Try the API playgrounds on the OpenAI Developers site without logging in</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128973874465571298"/>
-    <link rel="related" href="https://x.com/dkundel/status/2128973874465571298"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128973874465571298</id>
-    <published>2026-12-04T22:05:00Z</published>
-    <updated>2026-12-05T05:10:55-07:00</updated>
-    <author><name>@dkundel</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>• Try the API playgrounds on the OpenAI Developers site without logging in: developers.openai.com now has live API playgrounds you can try with no sign-in: Responses, Images, Decisions, GPT-Live and Voice expression, each with the code behind the example. Sign in to use the full OpenAI Playground with more models. (Source: https://x.com/dkundel/status/2128973874465571298)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Underwhelmed by your dot? Give it access to more</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128865341006918132"/>
-    <link rel="related" href="https://x.com/pvncher/status/2128865341006918132"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2128865341006918132</id>
-    <published>2026-12-04T14:53:44Z</published>
-    <updated>2026-12-05T05:10:55-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>• Underwhelmed by your dot? Give it access to more: If a dot feels underwhelming after setup, give it access to things: connectors, and the other computers you have the ChatGPT app on. It can spawn threads that do work, including computer use on each of those machines, and it gets better the more you use it. (Source: https://x.com/pvncher/status/2128865341006918132)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Sites: Build your first Site | Getting Started with ChatGPT Sites · Ep. 1</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-tivikEpFTIY"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=tivikEpFTIY"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-tivikEpFTIY</id>
-    <published>2026-12-04T09:57:09Z</published>
-    <updated>2026-12-04T05:15:44-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>Gabriel Chua builds a run-training tracker from one prompt: asking for clarifying questions and three layouts, replying to highlighted text, combining mockups, editing with the annotation tool and publishing for mobile.
-• 0:19 Start a Site by mentioning @Sites or asking for a website: In ChatGPT or Codex, mention @Sites or just ask for a website, and describe the problem you want solved. You can dictate the request with the microphone instead of typing.
-• 0:54 Ask for clarifying questions and three layouts before it builds: Before any code is written, prompt: &quot;Can you ask me some clarifying questions so we can sharpen the idea together? Please also show me three different layouts before you start building.&quot; Then mix the mockups you like, e.g. &quot;Combine 1 and 2.&quot;
-• 1:28 Answer one question at a time by highlighting it: When ChatGPT asks several questions at once, highlight the part you&#x27;re answering in its reply and respond to that selection directly, instead of writing one long answer.
-• 1:55 Click an element in the preview to ask for a specific change: Use the annotation tool at the top left of the Site preview (&quot;Point at items to ask about or change&quot;): click an element or drag to select an area, then type the change, e.g. &quot;Show the pace per km too.&quot; Hold Space to use the webpage normally while annotating. (Source: https://www.youtube.com/watch?v=tivikEpFTIY)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Sites: Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-la8wDFOcAbM"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=la8wDFOcAbM"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-la8wDFOcAbM</id>
-    <published>2026-12-04T09:57:09Z</published>
-    <updated>2026-12-04T05:15:44-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>Making Sites others can use: real-time multiplayer sync, built-in database and file storage, Sign in with ChatGPT, custom URL, analytics, email allow-lists, passcodes in secret environment variables, and sharing on personal vs Business/Enterprise plans.
-• 1:07 Check your Site&#x27;s Database and Analytics tabs: Sites come with a built-in database and file storage. Open the Site&#x27;s Database tab to see the stored tables, and the Analytics tab for unique visitors, requests, page views, traffic over time and top paths.
-• 1:28 Limit a Site to specific people with Sign in with ChatGPT: Add a &quot;Sign in with ChatGPT&quot; button so the Site knows who&#x27;s visiting. To restrict access, say it in plain language, e.g. &quot;I only want my family to access it. Use Sign in with ChatGPT. Their emails are ...&quot; and the Site checks signed-in users against that list.
-• 1:44 Change your Site&#x27;s URL in Settings: To pick a different web address, go to Settings &gt; General, click Change next to URL, type the new name and confirm with Change URL.
-• 2:00 Know how sharing differs by plan: On personal plans (Plus or Pro) a Site is either private or public, meaning anyone with the link. On Business and Enterprise, sharing works like workplace tools: add people or teams by email and set Link access to &quot;Only those invited.&quot;
-• 2:31 Keep a guest passcode in a secret environment variable: Ask for a simple passcode (&quot;Add a simple passcode for guests&quot;), then store it under Settings &gt; Environment variables with the Secret toggle on. If you change the value later, re-deploy the Site for it to take effect. (Source: https://www.youtube.com/watch?v=la8wDFOcAbM)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Sites: Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-Y0TCFh57s2A"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=Y0TCFh57s2A"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-Y0TCFh57s2A</id>
-    <published>2026-12-04T09:57:09Z</published>
-    <updated>2026-12-04T05:15:44-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>Plugins with Sites: tagging Stripe, HubSpot and Linear to build a dashboard, scheduling daily refreshes, computer use when no plugin exists, and letting visitors act through their own connected apps.
-• 0:52 Tag plugins to build a live dashboard from your tools: Click @ Plugins in the composer and tag the apps to pull from, e.g. @Stripe, @HubSpot and @Linear: &quot;Build me a private dashboard with a summary of payments, my sales pipeline and key product milestones from Linear. Add a few useful charts.&quot; Visitors see the data on the Site but don&#x27;t get access to the underlying accounts.
-• 1:36 Keep a Site&#x27;s data fresh with a scheduled task: Ask &quot;please update this dashboard every morning at 9 a.m.&quot;, click Set up scheduled task, choose repeat and time, then Create. Review or change the prompt and timing later under Scheduled in the sidebar.
-• 1:50 No plugin for your tool? Use computer use: If there isn&#x27;t a plugin for a tool you rely on, consider computer use so Codex or ChatGPT can get the information it needs when building or updating your Site.
-• 2:07 Let visitors act through their own connected apps: A Site can use the visitor&#x27;s own apps: they sign in with Continue with ChatGPT, turn on &quot;Allow this site to use connected apps&quot;, check the permission level (e.g. Read and write for Slack) and continue. The demo then posts a Slack discussion and saves a Gmail draft for them. (Source: https://www.youtube.com/watch?v=Y0TCFh57s2A)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Sites: Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-7WAElql7uJM"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=7WAElql7uJM"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-7WAElql7uJM</id>
-    <published>2026-12-04T09:57:09Z</published>
-    <updated>2026-12-04T05:15:44-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>Adding AI with the OpenAI API: the OpenAI Developers plugin, API keys stored as Site secrets and called server-side, separate pay-as-you-go billing, example apps, and picking a model.
-• 0:33 Use the OpenAI Developers plugin to add AI to a Site: Prompt &quot;@OpenAI Developers Help me add AI to my Site.&quot; It walks you through creating an OpenAI API Platform account and API key. API billing is pay-as-you-go and separate from your ChatGPT subscription and its credits.
-• 0:52 Store your API key as a Site secret and call the API from the server: Save the API key as a secret in Site settings and make API calls from the server, so the key never ends up in the page&#x27;s client-side code.
-• 2:37 Ask ChatGPT which model fits, then check the model catalog: To choose a model for a Site feature, ask e.g. &quot;Which model should I use for my workshop guide? Compare response time, answer quality and cost.&quot; and confirm pricing in the API platform&#x27;s Model catalog. (Source: https://www.youtube.com/watch?v=7WAElql7uJM)</summary>
   </entry>
 </feed>
