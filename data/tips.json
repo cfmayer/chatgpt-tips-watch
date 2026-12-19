@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-18T05:10:45-07:00",
+ "last_run": "2026-12-19T05:10:57-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -269,6 +269,14 @@
    "edition": "2026-12-18",
    "window": "2026-12-17/2026-12-18",
    "tips_added": 10,
+   "sources_added": 8,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "window": "2026-12-18T12:10:45Z/2026-12-19T12:05:27Z",
+   "tips_added": 9,
    "sources_added": 8,
    "source_summaries_updated": 0
   }
@@ -6201,6 +6209,226 @@
    "added_at": "2026-12-18T05:10:45-07:00",
    "edition": "2026-12-18",
    "source_id": "x-2133657300233748901"
+  },
+  {
+   "id": "x-2133960979360985268",
+   "posted_at": "2026-12-18T16:21:59Z",
+   "author": "OpenAI",
+   "date": "2026-12-18",
+   "topic": "ChatGPT features",
+   "subcategory": "Mobile & voice",
+   "title": "Use live video and phone screen sharing in ChatGPT Voice (GPT-Live-1.2)",
+   "tip": "Start a voice conversation on iOS or Android and tap the video icon in the top right for real-time camera guidance (troubleshooting, step-by-step tasks, or translating signs), or open the + menu and choose Share screen to walk through an app or form. GPT-Live-1.2 is now the default voice model on Plus, Pro, Business, and Enterprise (and powers voice in Codex and Dot calls) with 15 new voices (41 total across 11 languages), while GPT-Live-1.2 Quip is the default on Free and Go.",
+   "source_type": "video",
+   "tags": [
+    "gpt-live",
+    "voice",
+    "live video",
+    "screen sharing",
+    "mobile"
+   ],
+   "source_url": "https://x.com/OpenAI/status/2133960979360985268",
+   "video_timestamp": "0:05",
+   "related_urls": [
+    "https://openai.com/index/introducing-gpt-live-1-2/"
+   ],
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2133960979360985268"
+  },
+  {
+   "id": "x-2133961310098583746",
+   "posted_at": "2026-12-18T16:23:18Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-18",
+   "topic": "OpenAI API",
+   "subcategory": "Realtime & voice",
+   "title": "Build audio-visual voice agents with GPT-Live-1.2 and tune turn-taking with speech_eagerness",
+   "tip": "GPT-Live-1.2 adds native full-duplex video input to the OpenAI API alongside 10 new API voices (40 total, including Indian English), letting agents watch a camera or shared screen, diagnose bugs, trigger backend tool calls, and visually verify the fix in one continuous session. Adjust how quickly the agent chimes in using the new speech_eagerness parameter — turn it up for faster back-and-forth or down to give users more pause time.",
+   "source_type": "video",
+   "tags": [
+    "gpt-live",
+    "realtime api",
+    "video",
+    "speech_eagerness",
+    "voice agents"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2133961310098583746",
+   "video_timestamp": "0:45",
+   "related_urls": [
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://x.com/reach_vb/status/2133964783867031614"
+   ],
+   "credit": "speech_eagerness details via @reach_vb",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2133961310098583746"
+  },
+  {
+   "id": "x-2134136570831687835",
+   "posted_at": "2026-12-19T03:59:43Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-18",
+   "topic": "OpenAI API",
+   "subcategory": "Realtime & voice",
+   "title": "Pick the right OpenAI API audio primitive for your app",
+   "tip": "Match the API surface to what you need to control: use the Realtime API (GPT-Live) for full speech-to-speech agents with interruptions and tool calls; Voice agents (STT -> text agent -> TTS) to wrap an existing text agent; Audio understanding (Responses API) to answer questions about a recording; File transcription for bounded uploads; Live transcription for streaming captions without assistant speech; Live translation for dedicated continuous translation; Text to speech for narration; and Audio in Chat Completions for bounded multimodal chat turns.",
+   "source_type": "post",
+   "tags": [
+    "audio",
+    "realtime api",
+    "transcription",
+    "tts",
+    "voice agents"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2134136570831687835",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2134136570831687835"
+  },
+  {
+   "id": "x-2134029835479499198",
+   "posted_at": "2026-12-18T20:55:35Z",
+   "author": "ChatGPT",
+   "date": "2026-12-18",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Use Skydive in the ChatGPT desktop app for Windows (and Plus/Business Standard holiday access)",
+   "tip": "Skydive (computer use) now runs in the ChatGPT desktop app for Windows in addition to Mac. Through January 2, Plus and Business Standard users on both Windows and Mac get up to 1 hour per week of Skydive free, with usage included.",
+   "source_type": "post",
+   "tags": [
+    "skydive",
+    "windows",
+    "plus",
+    "computer use"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2134029835479499198",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2134029835479499198"
+  },
+  {
+   "id": "x-2134107420523929923",
+   "posted_at": "2026-12-19T02:03:53Z",
+   "author": "gabrielchua",
+   "date": "2026-12-18",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Pair Skydive with your Dot to snap windows, capture slides, and run visual review loops",
+   "tip": "Use voice commands ('Hey Skydive') to snap apps side-by-side (such as Keynote right and ChatGPT left), pull screenshots from browser tabs or docs directly onto slides, and close the loop by having Skydive screenshot every slide and send them to your Dot for design feedback before applying the polish back in Keynote.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "dots",
+    "keynote",
+    "window management",
+    "workflow"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2134107420523929923",
+   "video_timestamp": "7:31",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2134107420523929923"
+  },
+  {
+   "id": "x-2134107420523929923-2",
+   "posted_at": "2026-12-19T02:03:53Z",
+   "author": "gabrielchua",
+   "date": "2026-12-18",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Automate screen recording, editing, and export across desktop apps with Skydive",
+   "tip": "Skydive can drive native macOS creative tools end-to-end in a single voice chain: launch Screen Studio, record the full screen, stop and remove auto-zooms in the editor, export to Downloads, and drag the finished clip straight into a Keynote slide.",
+   "source_type": "video",
+   "tags": [
+    "skydive",
+    "screen studio",
+    "keynote",
+    "automation"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2134107420523929923",
+   "video_timestamp": "5:49",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2134107420523929923"
+  },
+  {
+   "id": "x-2134048809529614495",
+   "posted_at": "2026-12-18T22:10:59Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-18",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Use Mac menu-bar Dot shortcuts for Appshots (Opt+Opt) and custom hold-to-dictate",
+   "tip": "Alongside Cmd+. to open your Dot in the Mac menu bar, press Opt+Opt simultaneously to send an Appshot straight to your Dot, and bind a custom hold-to-dictate shortcut (such as Opt+.) to your preference.",
+   "source_type": "post",
+   "tags": [
+    "dots",
+    "mac",
+    "shortcuts",
+    "appshot",
+    "dictation"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2134048809529614495",
+   "related_urls": [
+    "https://x.com/iamkim/status/2134042246295265431"
+   ],
+   "credit": "Shortcuts by @iamkim",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2134048809529614495"
+  },
+  {
+   "id": "x-2134039032632135764",
+   "posted_at": "2026-12-18T21:32:08Z",
+   "author": "ChatGPT",
+   "date": "2026-12-18",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Connect marketing tools to ChatGPT with the ChatGPT for Marketing plugin",
+   "tip": "Enable the ChatGPT for Marketing plugin to ground ChatGPT in your brand guidelines, customer research, and past campaigns across connected tools — pulling research from Slack, drafting briefs in Notion, mocking up visuals in Canva, cutting video concepts in Runway, and drafting campaign emails in ActiveCampaign.",
+   "source_type": "video",
+   "tags": [
+    "plugins",
+    "marketing",
+    "slack",
+    "notion",
+    "canva",
+    "runway"
+   ],
+   "source_url": "https://x.com/ChatGPT/status/2134039032632135764",
+   "video_timestamp": "0:12",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2134039032632135764"
+  },
+  {
+   "id": "x-2134098397699231957",
+   "posted_at": "2026-12-19T01:28:02Z",
+   "author": "chefbrent",
+   "date": "2026-12-18",
+   "topic": "Agents & security",
+   "subcategory": "Persistent agents",
+   "title": "Structure agentic video-review loops with concrete timing, status triggers, and proxy renders",
+   "tip": "When wiring an Astra + Dot editing pipeline (as in OpenAI DX's internal Cutroom tool), replace vague frame notes ('hold a little longer') with concrete parameters ('Keep it wide. Two more seconds' = 60 frames at 30 fps) and gate agent runs on explicit status transitions (Feedback Ready triggers a new cut; Approved ends the loop). Render low-resolution proxies during review for speed, and swap in camera originals only on Approved to export the 4K ProRes master, 1080p H.264, SRT captions, and thumbnails.",
+   "source_type": "video",
+   "tags": [
+    "dots",
+    "astra",
+    "video editing",
+    "cutroom",
+    "feedback loop"
+   ],
+   "source_url": "https://x.com/chefbrent/status/2134098397699231957",
+   "video_timestamp": "0:50",
+   "related_urls": [
+    "https://x.com/romainhuet/status/2134121758345322595",
+    "https://x.com/dkundel/status/2134182773468680692"
+   ],
+   "credit": "Workflow by @chefbrent; shared by @romainhuet, @dkundel, @reach_vb",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19",
+   "source_id": "x-2134098397699231957"
   }
  ],
  "sources": [
@@ -7799,6 +8027,111 @@
    "date": "2026-12-17",
    "added_at": "2026-12-18T05:10:45-07:00",
    "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "title": "Live Video in ChatGPT Voice (GPT-Live-1.2)",
+   "topic": "ChatGPT features",
+   "subcategory": "Mobile & voice",
+   "duration_s": 76,
+   "summary_status": "done",
+   "summary": "Launch demo of GPT-Live-1.2 showing live camera guidance in ChatGPT Voice for troubleshooting, baking, plumbing, and car repair.",
+   "id": "x-2133960979360985268",
+   "author": "OpenAI",
+   "url": "https://x.com/OpenAI/status/2133960979360985268",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "title": "GPT-Live-1.2 in the OpenAI API, ChatGPT, and Codex",
+   "topic": "OpenAI API",
+   "subcategory": "Realtime & voice",
+   "duration_s": 103,
+   "summary_status": "done",
+   "summary": "Walkthrough of a companion iOS app using GPT-Live-1.2 full-duplex video to watch a physical E-ink clock, diagnose a countdown rollover bug, invoke a backend repair tool call, and visually verify the fix.",
+   "id": "x-2133961310098583746",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2133961310098583746",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "title": "Live Skydive + Dot demo: building a Keynote deck, recording Screen Studio, and visual review",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "duration_s": 708,
+   "summary_status": "done",
+   "summary": "11.8-minute unscripted demo of Skydive snapping windows, pulling screenshots into Keynote, automating Screen Studio recording/editing/export, and sending slide screenshots to a Dot for review.",
+   "id": "x-2134107420523929923",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2134107420523929923",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "title": "ChatGPT for Marketing plugin walkthrough",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "duration_s": 69,
+   "summary_status": "done",
+   "summary": "Concept demo of the ChatGPT for Marketing plugin chaining Slack research, Notion briefs, Canva mockups, Runway video cuts, and ActiveCampaign email drafts.",
+   "id": "x-2134039032632135764",
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2134039032632135764",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "title": "Cutroom: Astra + Dots automated video editing workflow",
+   "topic": "Agents & security",
+   "subcategory": "Persistent agents",
+   "duration_s": 322,
+   "summary_status": "done",
+   "summary": "5.4-minute walkthrough of OpenAI DX's internal Cutroom tool showing frame-accurate annotations, concrete timing feedback, status-gated Dot edits, proxy vs. 4K ProRes rendering, and A/B cut comparisons.",
+   "id": "x-2134098397699231957",
+   "author": "chefbrent",
+   "url": "https://x.com/chefbrent/status/2134098397699231957",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134136570831687835",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2134136570831687835",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134029835479499198",
+   "type": "post",
+   "title": null,
+   "author": "ChatGPT",
+   "url": "https://x.com/ChatGPT/status/2134029835479499198",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134048809529614495",
+   "type": "post",
+   "title": null,
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2134048809529614495",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:10:57-07:00",
+   "edition": "2026-12-19"
   }
  ],
  "schema_version": 2

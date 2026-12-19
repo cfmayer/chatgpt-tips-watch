@@ -5,8 +5,102 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-18T05:10:45-07:00</updated>
+  <updated>2026-12-19T05:10:57-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>OpenAI API › Realtime &amp; voice: Pick the right OpenAI API audio primitive for your app</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134136570831687835"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2134136570831687835"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134136570831687835</id>
+    <published>2026-12-19T03:59:43Z</published>
+    <updated>2026-12-19T05:10:57-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Pick the right OpenAI API audio primitive for your app: Match the API surface to what you need to control: use the Realtime API (GPT-Live) for full speech-to-speech agents with interruptions and tool calls; Voice agents (STT -&gt; text agent -&gt; TTS) to wrap an existing text agent; Audio understanding (Responses API) to answer questions about a recording; File transcription for bounded uploads; Live transcription for streaming captions without assistant speech; Live translation for dedicated continuous translation; Text to speech for narration; and Audio in Chat Completions for bounded multimodal chat turns. (Source: https://x.com/TheRealAdamG/status/2134136570831687835)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Live Skydive + Dot demo: building a Keynote deck, recording Screen Studio, and visual review</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134107420523929923"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2134107420523929923"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134107420523929923</id>
+    <published>2026-12-19T02:03:53Z</published>
+    <updated>2026-12-19T05:10:57-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>11.8-minute unscripted demo of Skydive snapping windows, pulling screenshots into Keynote, automating Screen Studio recording/editing/export, and sending slide screenshots to a Dot for review.
+• 5:49 Automate screen recording, editing, and export across desktop apps with Skydive: Skydive can drive native macOS creative tools end-to-end in a single voice chain: launch Screen Studio, record the full screen, stop and remove auto-zooms in the editor, export to Downloads, and drag the finished clip straight into a Keynote slide.
+• 7:31 Pair Skydive with your Dot to snap windows, capture slides, and run visual review loops: Use voice commands (&#x27;Hey Skydive&#x27;) to snap apps side-by-side (such as Keynote right and ChatGPT left), pull screenshots from browser tabs or docs directly onto slides, and close the loop by having Skydive screenshot every slide and send them to your Dot for design feedback before applying the polish back in Keynote. (Source: https://x.com/gabrielchua/status/2134107420523929923)</summary>
+  </entry>
+  <entry>
+    <title>Agents &amp; security › Persistent agents: Cutroom: Astra + Dots automated video editing workflow</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134098397699231957"/>
+    <link rel="related" href="https://x.com/chefbrent/status/2134098397699231957"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134098397699231957</id>
+    <published>2026-12-19T01:28:02Z</published>
+    <updated>2026-12-19T05:10:57-07:00</updated>
+    <author><name>@chefbrent</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>5.4-minute walkthrough of OpenAI DX&#x27;s internal Cutroom tool showing frame-accurate annotations, concrete timing feedback, status-gated Dot edits, proxy vs. 4K ProRes rendering, and A/B cut comparisons.
+• 0:50 Structure agentic video-review loops with concrete timing, status triggers, and proxy renders: When wiring an Astra + Dot editing pipeline (as in OpenAI DX&#x27;s internal Cutroom tool), replace vague frame notes (&#x27;hold a little longer&#x27;) with concrete parameters (&#x27;Keep it wide. Two more seconds&#x27; = 60 frames at 30 fps) and gate agent runs on explicit status transitions (Feedback Ready triggers a new cut; Approved ends the loop). Render low-resolution proxies during review for speed, and swap in camera originals only on Approved to export the 4K ProRes master, 1080p H.264, SRT captions, and thumbnails. (Source: https://x.com/chefbrent/status/2134098397699231957)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Use Mac menu-bar Dot shortcuts for Appshots (Opt+Opt) and custom hold-to-dictate</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134048809529614495"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2134048809529614495"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134048809529614495</id>
+    <published>2026-12-18T22:10:59Z</published>
+    <updated>2026-12-19T05:10:57-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Use Mac menu-bar Dot shortcuts for Appshots (Opt+Opt) and custom hold-to-dictate: Alongside Cmd+. to open your Dot in the Mac menu bar, press Opt+Opt simultaneously to send an Appshot straight to your Dot, and bind a custom hold-to-dictate shortcut (such as Opt+.) to your preference. (Source: https://x.com/OpenAIDevs/status/2134048809529614495)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: ChatGPT for Marketing plugin walkthrough</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134039032632135764"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2134039032632135764"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134039032632135764</id>
+    <published>2026-12-18T21:32:08Z</published>
+    <updated>2026-12-19T05:10:57-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>Concept demo of the ChatGPT for Marketing plugin chaining Slack research, Notion briefs, Canva mockups, Runway video cuts, and ActiveCampaign email drafts.
+• 0:12 Connect marketing tools to ChatGPT with the ChatGPT for Marketing plugin: Enable the ChatGPT for Marketing plugin to ground ChatGPT in your brand guidelines, customer research, and past campaigns across connected tools — pulling research from Slack, drafting briefs in Notion, mocking up visuals in Canva, cutting video concepts in Runway, and drafting campaign emails in ActiveCampaign. (Source: https://x.com/ChatGPT/status/2134039032632135764)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Use Skydive in the ChatGPT desktop app for Windows (and Plus/Business Standard holiday access)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134029835479499198"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2134029835479499198"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134029835479499198</id>
+    <published>2026-12-18T20:55:35Z</published>
+    <updated>2026-12-19T05:10:57-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Use Skydive in the ChatGPT desktop app for Windows (and Plus/Business Standard holiday access): Skydive (computer use) now runs in the ChatGPT desktop app for Windows in addition to Mac. Through January 2, Plus and Business Standard users on both Windows and Mac get up to 1 hour per week of Skydive free, with usage included. (Source: https://x.com/ChatGPT/status/2134029835479499198)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Realtime &amp; voice: GPT-Live-1.2 in the OpenAI API, ChatGPT, and Codex</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133961310098583746"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2133961310098583746"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133961310098583746</id>
+    <published>2026-12-18T16:23:18Z</published>
+    <updated>2026-12-19T05:10:57-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>Walkthrough of a companion iOS app using GPT-Live-1.2 full-duplex video to watch a physical E-ink clock, diagnose a countdown rollover bug, invoke a backend repair tool call, and visually verify the fix.
+• 0:45 Build audio-visual voice agents with GPT-Live-1.2 and tune turn-taking with speech_eagerness: GPT-Live-1.2 adds native full-duplex video input to the OpenAI API alongside 10 new API voices (40 total, including Indian English), letting agents watch a camera or shared screen, diagnose bugs, trigger backend tool calls, and visually verify the fix in one continuous session. Adjust how quickly the agent chimes in using the new speech_eagerness parameter — turn it up for faster back-and-forth or down to give users more pause time. (Source: https://x.com/OpenAIDevs/status/2133961310098583746)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Mobile &amp; voice: Live Video in ChatGPT Voice (GPT-Live-1.2)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133960979360985268"/>
+    <link rel="related" href="https://x.com/OpenAI/status/2133960979360985268"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133960979360985268</id>
+    <published>2026-12-18T16:21:59Z</published>
+    <updated>2026-12-19T05:10:57-07:00</updated>
+    <author><name>@OpenAI</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>Launch demo of GPT-Live-1.2 showing live camera guidance in ChatGPT Voice for troubleshooting, baking, plumbing, and car repair.
+• 0:05 Use live video and phone screen sharing in ChatGPT Voice (GPT-Live-1.2): Start a voice conversation on iOS or Android and tap the video icon in the top right for real-time camera guidance (troubleshooting, step-by-step tasks, or translating signs), or open the + menu and choose Share screen to walk through an app or form. GPT-Live-1.2 is now the default voice model on Plus, Pro, Business, and Enterprise (and powers voice in Codex and Dot calls) with 15 new voices (41 total across 11 languages), while GPT-Live-1.2 Quip is the default on Free and Go. (Source: https://x.com/OpenAI/status/2133960979360985268)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Dots: Cmd + . quick access to your dot on Mac</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133818711358538227"/>
@@ -643,94 +737,5 @@
 • 2:21 Use it as a concise editor and second pair of eyes: Every found GPT-6.3 Astra writes clean, minimal, friendly prose (lots of &quot;I&quot; and &quot;you&quot;). Dan Shipper reaches for it to clean up a draft or as a second opinion when other models haven&#x27;t got it right, but not when he wants long, critic-style thinking-partner output.
 • 4:29 Don&#x27;t assume Persistent beats Extra High on scoped coding fixes: On Every&#x27;s senior-engineer benchmark (fix a breaking, vibe-coded codebase), GPT-6.3 Astra scored 90% at Extra High but 69% with persistence: it spent too long and overbuilt the solution. Dan Shipper&#x27;s take is that persistence needs tuning to be reliably useful, so try Extra High first for well-defined fixes.
 • 4:29 Tell Astra which tickets to leave alone: Clearing a backlog, GPT-6.3 Astra opened 26 PRs in about 20 minutes and 21 were approvable, but it also worked tickets that were waiting on a decision or already done. If you hand it a queue, say which items are off limits, and reach for a more careful model when you need minimal changes. (Source: https://x.com/danshipper/status/2131467108550905874)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › App layout &amp; navigation: Customize the left sidebar and find pages and slides in Recents</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131197125086281741"/>
-    <link rel="related" href="https://x.com/romainhuet/status/2131197125086281741"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131197125086281741</id>
-    <published>2026-12-11T01:19:25Z</published>
-    <updated>2026-12-11T05:11:14-07:00</updated>
-    <author><name>@romainhuet</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Customize the left sidebar and find pages and slides in Recents: The December 10 release for ChatGPT and Codex on web and desktop makes the left sidebar fully customizable, so you can arrange it around what you use. Recents now also lists artifacts such as pages and slides, not just conversations, so you can jump back to a document you made from the same list. (Source: https://x.com/romainhuet/status/2131197125086281741)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Plugins &amp; work solutions: Connect Labcorp and Quest lab results to Health in ChatGPT</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130773889240440918"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2130773889240440918"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130773889240440918</id>
-    <published>2026-12-09T21:17:37Z</published>
-    <updated>2026-12-10T05:05:22-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-12-10"/>
-    <summary>• Connect Labcorp and Quest lab results to Health in ChatGPT: You can now connect lab results from Labcorp and Quest Diagnostics (alongside Function) to Health in ChatGPT, then ask how your results have changed over time or have it help you prepare questions for your next doctor&#x27;s visit. Open Health in ChatGPT to connect your lab results. ChatGPT can also help you find available doctor appointments through Zocdoc and lab appointments through Labcorp and Quest Diagnostics. (Source: https://x.com/ChatGPT/status/2130773889240440918)</summary>
-  </entry>
-  <entry>
-    <title>Agents &amp; security › MCP &amp; tool access: Mount MCP servers as a filesystem with openai/mcpfs</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130509296798409170"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2130509296798409170"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130509296798409170</id>
-    <published>2026-12-09T03:46:13Z</published>
-    <updated>2026-12-09T05:06:54-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>• Mount MCP servers as a filesystem with openai/mcpfs: openai/mcpfs exposes one or more MCP servers as a read-only filesystem (Linux FUSE locally, or virtio-fs into a VM guest), so agents can use them with ordinary Unix tools: resources and skills are files, and each tool is a shell command with --help, named options or JSON input. The README&#x27;s example mounts the OpenAI Docs MCP (https://developers.openai.com/mcp) and runs tools/search_openai_docs --query &#x27;...&#x27;. It&#x27;s a developer demo, not production ready, so only mount servers you trust. (Source: https://x.com/TheRealAdamG/status/2130509296798409170)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Plugins &amp; work solutions: Use the financial data bundled with ChatGPT for Financial Services</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130319549237014534"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2130319549237014534"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130319549237014534</id>
-    <published>2026-12-08T15:12:14Z</published>
-    <updated>2026-12-09T05:06:54-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>• Use the financial data bundled with ChatGPT for Financial Services: ChatGPT for Financial Services (a separate plan built on Enterprise) includes hosted data you can query without separate provider subscriptions: SEC EDGAR filings, Quartr earnings calls and decks, Daloopa historical financials (24-hour delay, 3,000 data points per user per month), Fiscal.ai, PitchBook, Crunchbase, LSEG/Reuters News (U.S. professionals at eligible firms only), Financial Modeling Prep prices, and Nasdaq quotes (delayed at least 15 minutes). Ask it to research companies, compare peers or build editable models, research notes and pitchbooks with citations. (Source: https://x.com/TheRealAdamG/status/2130319549237014534)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Plugins &amp; design workflows: Attach a video walkthrough to your PR with the Capture plugin</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130036423755780118"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2130036423755780118"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130036423755780118</id>
-    <published>2026-12-07T20:27:12Z</published>
-    <updated>2026-12-08T05:13:41-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-08"/>
-    <summary>• 0:07 Attach a video walkthrough to your PR with the Capture plugin: After Codex opens a PR, tag the Capture plugin in the next prompt, e.g. &quot;@Capture the new behavior in the PR, send it to Jamie&quot;. Capture records your app or project in action, edits the footage, and produces a demo you can share with reviewers or teammates; in the demo the recording lands embedded in the PR comment. (Source: https://x.com/OpenAIDevs/status/2130036423755780118)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Add a dot to small group DMs, not big ones</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129912754836550028"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2129912754836550028"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129912754836550028</id>
-    <published>2026-12-07T12:15:47Z</published>
-    <updated>2026-12-08T05:13:41-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-12-08"/>
-    <summary>• Add a dot to small group DMs, not big ones: reach_vb finds a dot in a group DM a big accelerant (the always-on agent is at your service for whatever you want), but says this only works for small one- or two-person DMs. (Source: https://x.com/reach_vb/status/2129912754836550028)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Ask your dot to find ways to save you money</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129660931747594751"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2129660931747594751"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129660931747594751</id>
-    <published>2026-12-06T19:35:07Z</published>
-    <updated>2026-12-07T05:11:21-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Ask your dot to find ways to save you money: Sam Altman&#x27;s suggestion for Plus subscribers: ask your dot to look for ways to save you money, such as cancelling unused subscriptions, finding refunds you&#x27;re eligible for, or negotiating lower rates. reach_vb&#x27;s dot (max) filed a delayed-train reimbursement claim for him that is getting him a £27.85 refund. (Source: https://x.com/reach_vb/status/2129660931747594751)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Let your dot read iMessage and WhatsApp without computer use</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129329840520339954"/>
-    <link rel="related" href="https://x.com/steipete/status/2129329840520339954"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2129329840520339954</id>
-    <published>2026-12-05T21:39:29Z</published>
-    <updated>2026-12-06T05:05:59-07:00</updated>
-    <author><name>@steipete</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• Let your dot read iMessage and WhatsApp without computer use: Ask your dot to install imsgcrawl or wacrawl so it can read your iMessage or WhatsApp messages directly instead of driving the apps with computer use. Then give it a standing job like &quot;check my messages every 10 minutes and help me be a better friend&quot; to catch replies you owe.
-• Or skip the install: a dot can query the Mac&#x27;s message databases: On a Mac, Messages and WhatsApp Desktop already keep local SQLite databases, and a dot can query them read-only with the Mac&#x27;s built-in SQLite tools, no extra install needed. steipete confirmed newer models just open the SQLite files; the crawl tools are still handy if you want a separate searchable archive. (Source: https://x.com/steipete/status/2129329840520339954)</summary>
   </entry>
 </feed>
