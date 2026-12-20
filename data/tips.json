@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-19T05:10:57-07:00",
+ "last_run": "2026-12-20T05:14:49-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -278,6 +278,14 @@
    "window": "2026-12-18T12:10:45Z/2026-12-19T12:05:27Z",
    "tips_added": 9,
    "sources_added": 8,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20",
+   "window": "2026-12-19T12:05:27Z/2026-12-20T12:14:49Z",
+   "tips_added": 4,
+   "sources_added": 4,
    "source_summaries_updated": 0
   }
  ],
@@ -6429,6 +6437,98 @@
    "added_at": "2026-12-19T05:10:57-07:00",
    "edition": "2026-12-19",
    "source_id": "x-2134098397699231957"
+  },
+  {
+   "id": "x-2134424312387871106",
+   "posted_at": "2026-12-19T23:03:06Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-19",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Start with the smallest plugin shape that fits your use case",
+   "tip": "When building a plugin for ChatGPT and Codex, pick its shape by need: skills only when instructions and the tools the model already has are enough; an MCP server only when it needs MCP tools but no extra workflow instructions; skills plus an MCP server when skills should guide the model through workflows that use your MCP tools; and an MCP server with UI when visual interaction materially improves part of an MCP-backed workflow. You can add an MCP server or UI later without changing the plugin's purpose.",
+   "source_type": "post",
+   "tags": [
+    "plugins",
+    "skills",
+    "mcp",
+    "plugin ui",
+    "codex"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2134424312387871106",
+   "related_urls": [
+    "https://developers.openai.com/plugins/concepts/plugins"
+   ],
+   "added_at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20",
+   "source_id": "x-2134424312387871106"
+  },
+  {
+   "id": "x-2134449060962595169",
+   "posted_at": "2026-12-20T00:41:26Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-19",
+   "topic": "OpenAI API",
+   "subcategory": "Audio & video input",
+   "title": "Diarize a recording with an audio understanding model",
+   "tip": "Send a recording to an audio-enabled OpenAI model through the Responses API with a prompt asking for JSON segments, each with a stable speaker ID (S1, S2, ...), start and end times in seconds, and the text. Ask it to keep speaker IDs stable when a speaker returns, represent simultaneous speech as separate overlapping segments, keep the original language, not infer names or roles, and mark unclear speech as [inaudible]. Then replay short spans around speaker changes or overlaps to review uncertain speech, and check labels and timings against reference annotations.",
+   "source_type": "post",
+   "tags": [
+    "diarization",
+    "audio understanding",
+    "transcription",
+    "responses api",
+    "cookbook"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2134449060962595169",
+   "related_urls": [
+    "https://developers.openai.com/cookbook/examples/audio/diarization/audio_understanding_diarization"
+   ],
+   "added_at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20",
+   "source_id": "x-2134449060962595169"
+  },
+  {
+   "id": "x-2134441312963182823",
+   "posted_at": "2026-12-20T00:10:39Z",
+   "author": "pvncher",
+   "date": "2026-12-19",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Try Persistent mode and let it use subagents instead of Ultra",
+   "tip": "Asked what to start with instead of Ultra, pvncher recommends using Persistent mode and telling it it can use subagents as needed, which he expects to be better overall than Ultra.",
+   "source_type": "post",
+   "tags": [
+    "persistent mode",
+    "subagents",
+    "ultra",
+    "astra"
+   ],
+   "source_url": "https://x.com/pvncher/status/2134441312963182823",
+   "added_at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20",
+   "source_id": "x-2134441312963182823"
+  },
+  {
+   "id": "x-2134547802000965656",
+   "posted_at": "2026-12-20T07:13:48Z",
+   "author": "dkundel",
+   "date": "2026-12-20",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Let your dot reach a headless machine through Codex Cloud",
+   "tip": "To let your dot connect to a headless machine, connect that machine to Codex Cloud first. Once it is connected, it should also show up as an option for your dot to connect to, on the same computer where you created the Codex Cloud connection.",
+   "source_type": "post",
+   "tags": [
+    "dots",
+    "codex cloud",
+    "headless",
+    "remote"
+   ],
+   "source_url": "https://x.com/dkundel/status/2134547802000965656",
+   "added_at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20",
+   "source_id": "x-2134547802000965656"
   }
  ],
  "sources": [
@@ -8132,6 +8232,46 @@
    "date": "2026-12-18",
    "added_at": "2026-12-19T05:10:57-07:00",
    "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134424312387871106",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2134424312387871106",
+   "date": "2026-12-19",
+   "added_at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134449060962595169",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2134449060962595169",
+   "date": "2026-12-19",
+   "added_at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134441312963182823",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2134441312963182823",
+   "date": "2026-12-19",
+   "added_at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134547802000965656",
+   "type": "post",
+   "title": null,
+   "author": "dkundel",
+   "url": "https://x.com/dkundel/status/2134547802000965656",
+   "date": "2026-12-20",
+   "added_at": "2026-12-20T05:14:49-07:00",
+   "edition": "2026-12-20"
   }
  ],
  "schema_version": 2

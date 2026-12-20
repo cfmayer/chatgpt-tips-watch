@@ -5,8 +5,52 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-19T05:10:57-07:00</updated>
+  <updated>2026-12-20T05:14:49-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Dots: Let your dot reach a headless machine through Codex Cloud</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134547802000965656"/>
+    <link rel="related" href="https://x.com/dkundel/status/2134547802000965656"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134547802000965656</id>
+    <published>2026-12-20T07:13:48Z</published>
+    <updated>2026-12-20T05:14:49-07:00</updated>
+    <author><name>@dkundel</name></author>
+    <category term="edition-2026-12-20"/>
+    <summary>• Let your dot reach a headless machine through Codex Cloud: To let your dot connect to a headless machine, connect that machine to Codex Cloud first. Once it is connected, it should also show up as an option for your dot to connect to, on the same computer where you created the Codex Cloud connection. (Source: https://x.com/dkundel/status/2134547802000965656)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Audio &amp; video input: Diarize a recording with an audio understanding model</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134449060962595169"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2134449060962595169"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134449060962595169</id>
+    <published>2026-12-20T00:41:26Z</published>
+    <updated>2026-12-20T05:14:49-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-20"/>
+    <summary>• Diarize a recording with an audio understanding model: Send a recording to an audio-enabled OpenAI model through the Responses API with a prompt asking for JSON segments, each with a stable speaker ID (S1, S2, ...), start and end times in seconds, and the text. Ask it to keep speaker IDs stable when a speaker returns, represent simultaneous speech as separate overlapping segments, keep the original language, not infer names or roles, and mark unclear speech as [inaudible]. Then replay short spans around speaker changes or overlaps to review uncertain speech, and check labels and timings against reference annotations. (Source: https://x.com/TheRealAdamG/status/2134449060962595169)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: Try Persistent mode and let it use subagents instead of Ultra</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134441312963182823"/>
+    <link rel="related" href="https://x.com/pvncher/status/2134441312963182823"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134441312963182823</id>
+    <published>2026-12-20T00:10:39Z</published>
+    <updated>2026-12-20T05:14:49-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-20"/>
+    <summary>• Try Persistent mode and let it use subagents instead of Ultra: Asked what to start with instead of Ultra, pvncher recommends using Persistent mode and telling it it can use subagents as needed, which he expects to be better overall than Ultra. (Source: https://x.com/pvncher/status/2134441312963182823)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: Start with the smallest plugin shape that fits your use case</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134424312387871106"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2134424312387871106"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134424312387871106</id>
+    <published>2026-12-19T23:03:06Z</published>
+    <updated>2026-12-20T05:14:49-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-20"/>
+    <summary>• Start with the smallest plugin shape that fits your use case: When building a plugin for ChatGPT and Codex, pick its shape by need: skills only when instructions and the tools the model already has are enough; an MCP server only when it needs MCP tools but no extra workflow instructions; skills plus an MCP server when skills should guide the model through workflows that use your MCP tools; and an MCP server with UI when visual interaction materially improves part of an MCP-backed workflow. You can add an MCP server or UI later without changing the plugin&#x27;s purpose. (Source: https://x.com/TheRealAdamG/status/2134424312387871106)</summary>
+  </entry>
   <entry>
     <title>OpenAI API › Realtime &amp; voice: Pick the right OpenAI API audio primitive for your app</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134136570831687835"/>
@@ -689,53 +733,5 @@
     <summary>• Persistent mode replaces /goal; save it for open-ended, ambitious work: Persistent mode replaces goal mode: with an open-ended task Codex can keep working indefinitely, acting on your feedback about one part and continuing with the rest in the same turn instead of waiting for reminders. On supported models both /persistent and /goal turn it on, so you can keep typing /goal followed by your request. pvncher suggests using it for your most ambitious or creative tasks; your usual permissions and approvals still apply.
 • Let a persistent task wait for new input: Persistent mode can keep a task open while Codex waits for something to change. Tell it what to check, what to do when something changes and when to stop. While the app shows Resting, Codex is waiting between checks and uses no model tokens; it resumes on its own to check and act. For example, while you review a page in ChatGPT Space, Codex checks for new comments, makes the requested edits and replies in each thread.
 • Turn on Persistent mode in Settings before looking for it: Persistent mode is off by default. In the ChatGPT desktop app go to Settings &gt; General and turn on Persistent mode; that adds an infinity button (∞) to the model picker. Then pick GPT-6.3 Astra, select ∞ next to the reasoning slider (the picker shows Persistent, and reasoning effort is fixed while it is on) and send your prompt. It can use substantially more tokens, so you may hit usage limits sooner. (Source: https://x.com/pvncher/status/2131512542782447697)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Responses API &amp; reasoning: Turn on persistent reasoning in the API</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131510053069087090"/>
-    <link rel="related" href="https://x.com/steipete/status/2131510053069087090"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131510053069087090</id>
-    <published>2026-12-11T22:02:52Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@steipete</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Turn on persistent reasoning in the API: Persistent reasoning (beta in the Responses API) gives GPT-6.3 Astra up to 24 hours on one task. Set reasoning.experimental.persistent.deadline to &quot;24h&quot; (the only supported value), include the hosted clock tool ({&quot;type&quot;: &quot;clock&quot;}) and leave reasoning effort unset; the docs&#x27; examples also run it with background: true. steipete finds it far better than /goal. (Source: https://x.com/steipete/status/2131510053069087090)</summary>
-  </entry>
-  <entry>
-    <title>Models › Audio &amp; video understanding: What will you build now that your projects can see and hear? (GPT-6.3 Astra audio and video understanding)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131497013447729453"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2131497013447729453"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131497013447729453</id>
-    <published>2026-12-11T21:11:03Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>Launch reel (racing game from a photo, piano coaching in 3D, a gripper simulated and printed, Persistent mode toggled from the model picker), then Romain Huet in OpenAI&#x27;s music room: Codex with GPT-6.3 Astra identifies a Rachmaninoff cello sonata from the raw audio, mixes the tracks, and edits three camera angles into a music video that follows the melody.
-• 1:45 Ask for an audio analysis first, then build on it: In OpenAI&#x27;s music-room demo, all recordings (a multi-angle performance with two audio tracks) went to Codex with the prompt &quot;Analyze the audio tracks and mix the sound&quot;. Astra identified the piece and how the instruments trade the melody. The follow-up used that analysis: &quot;Now use that mix and the three camera angles to make a music video. Follow the melody. Cut between the musicians as they trade the lead. Go wide when they share it. Add an elegant note visualizer along the bottom for both instruments.&quot; (Source: https://x.com/OpenAIDevs/status/2131497013447729453)</summary>
-  </entry>
-  <entry>
-    <title>Models › Deprecations &amp; availability: Update the desktop app or CLI to get GPT-6.3 Astra</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131473806346813510"/>
-    <link rel="related" href="https://x.com/thsottiaux/status/2131473806346813510"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131473806346813510</id>
-    <published>2026-12-11T19:38:50Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@thsottiaux</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Update the desktop app or CLI to get GPT-6.3 Astra: GPT-6.3 Astra is rolling out with 3x the usage of GPT-6.2 Astra on paid plans (Plus, Pro and Business). If you don&#x27;t see it in Codex, update the desktop app or the CLI; Persistent mode comes with it. (Source: https://x.com/thsottiaux/status/2131473806346813510)</summary>
-  </entry>
-  <entry>
-    <title>Models › Reviews &amp; evaluations: Every Vibe Check: GPT-6.3 Astra</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131467108550905874"/>
-    <link rel="related" href="https://x.com/danshipper/status/2131467108550905874"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131467108550905874</id>
-    <published>2026-12-11T19:12:14Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@danshipper</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>Every&#x27;s day-0 review across writing, coding, design, knowledge work and audio. Strong concise writing and a big coding gain (90% on their senior-engineer benchmark at Extra High), but persistence overbuilt on that task, the junior-engineer backlog run was too aggressive, design defaults are samey, slides are weak, and native audio understanding is the standout.
-• 2:21 Use it as a concise editor and second pair of eyes: Every found GPT-6.3 Astra writes clean, minimal, friendly prose (lots of &quot;I&quot; and &quot;you&quot;). Dan Shipper reaches for it to clean up a draft or as a second opinion when other models haven&#x27;t got it right, but not when he wants long, critic-style thinking-partner output.
-• 4:29 Don&#x27;t assume Persistent beats Extra High on scoped coding fixes: On Every&#x27;s senior-engineer benchmark (fix a breaking, vibe-coded codebase), GPT-6.3 Astra scored 90% at Extra High but 69% with persistence: it spent too long and overbuilt the solution. Dan Shipper&#x27;s take is that persistence needs tuning to be reliably useful, so try Extra High first for well-defined fixes.
-• 4:29 Tell Astra which tickets to leave alone: Clearing a backlog, GPT-6.3 Astra opened 26 PRs in about 20 minutes and 21 were approvable, but it also worked tickets that were waiting on a decision or already done. If you hand it a queue, say which items are off limits, and reach for a more careful model when you need minimal changes. (Source: https://x.com/danshipper/status/2131467108550905874)</summary>
   </entry>
 </feed>
