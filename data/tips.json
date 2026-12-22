@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-20T05:14:49-07:00",
+ "last_run": "2026-12-22T05:08:00-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -286,6 +286,14 @@
    "window": "2026-12-19T12:05:27Z/2026-12-20T12:14:49Z",
    "tips_added": 4,
    "sources_added": 4,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "window": "2026-12-21T12:00:00Z/2026-12-22T12:05:00Z",
+   "tips_added": 10,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -6529,6 +6537,264 @@
    "added_at": "2026-12-20T05:14:49-07:00",
    "edition": "2026-12-20",
    "source_id": "x-2134547802000965656"
+  },
+  {
+   "id": "x-2135082229554381254-1",
+   "posted_at": "2026-12-21T18:37:26Z",
+   "author": "romainhuet",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Drag the effort slider to ∞ or run /goal to trigger Persistent mode",
+   "tip": "Drag the Codex model effort slider all the way right to the infinity (∞) icon to switch to GPT-6.3 Astra Persistent, or type /goal in chat to activate it automatically. Brainstorm the initial concept with the model first, then turn on Persistent mode so it can research references and iterate on finer details for hours before responding.",
+   "source_type": "video",
+   "video_timestamp": "3:14",
+   "tags": [
+    "persistent mode",
+    "effort slider",
+    "/goal",
+    "codex",
+    "astra"
+   ],
+   "source_url": "https://x.com/romainhuet/status/2135082229554381254",
+   "related_urls": [
+    "https://x.com/romainhuet/status/2135123222756823305"
+   ],
+   "credit": "Also shared by @OpenAIDevs",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135082229554381254"
+  },
+  {
+   "id": "x-2135082229554381254-2",
+   "posted_at": "2026-12-21T18:37:26Z",
+   "author": "romainhuet",
+   "date": "2026-12-21",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "title": "Drag a .mov recording straight into Codex chat for native audio and video analysis",
+   "tip": "GPT-6.3 Astra inspects video frames and listens to audio natively without needing a transcript first. The video understanding plugin is pre-installed in Codex (on the API, enable the video tool). Drag a QuickTime .mov file directly into chat to generate timed visual overlays like chord diagrams and waveforms, or ask follow-ups to critique timing and identify music.",
+   "source_type": "video",
+   "video_timestamp": "6:23",
+   "tags": [
+    "video understanding",
+    "audio understanding",
+    "codex",
+    "mov",
+    "astra"
+   ],
+   "source_url": "https://x.com/romainhuet/status/2135082229554381254",
+   "credit": "Also shared by @OpenAIDevs",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135082229554381254"
+  },
+  {
+   "id": "x-2135082229554381254-3",
+   "posted_at": "2026-12-21T18:37:26Z",
+   "author": "romainhuet",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Prompting & reasoning effort",
+   "title": "Use GPT-6.3 Astra to speed up mobile loads, trim dead code, and cut CI time",
+   "tip": "Ask GPT-6.3 Astra High to optimize mobile page loads: it can simulate a phone browser, write a Node script to verify both mobile and desktop layouts so removals don't regress desktop elements, and refactor slow CI tests. It is also strong at simplifying codebases by deleting 10–15% of unnecessary tests or dead code.",
+   "source_type": "video",
+   "video_timestamp": "1:38",
+   "tags": [
+    "coding",
+    "refactoring",
+    "dead code",
+    "mobile",
+    "ci",
+    "astra"
+   ],
+   "source_url": "https://x.com/romainhuet/status/2135082229554381254",
+   "credit": "Also shared by @OpenAIDevs",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135082229554381254"
+  },
+  {
+   "id": "x-2135082229554381254-4",
+   "posted_at": "2026-12-21T18:37:26Z",
+   "author": "romainhuet",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Plugins & design workflows",
+   "title": "Give GPT-6.3 Astra a list of design directions to generate multiple playable UI prototypes",
+   "tip": "Instead of iterating on a single layout, pass a numbered list of design directions in one Codex prompt (for example, \"Here are 10 directions for...\") so GPT-6.3 Astra builds several distinct, playable frontend prototypes in one run for side-by-side comparison.",
+   "source_type": "video",
+   "video_timestamp": "5:09",
+   "tags": [
+    "frontend",
+    "ui",
+    "prototypes",
+    "design",
+    "astra"
+   ],
+   "source_url": "https://x.com/romainhuet/status/2135082229554381254",
+   "credit": "Also shared by @OpenAIDevs",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135082229554381254"
+  },
+  {
+   "id": "x-2135170277403431298-1",
+   "posted_at": "2026-12-22T00:27:18Z",
+   "author": "gabrielchua",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Cloud environments",
+   "title": "Attach one Codex Cloud thread to both Mac and Windows machines at once",
+   "tip": "Choose Work in > Cloud (Cloud Default environment or a published environment) to run tasks remotely—pure cloud tasks keep running after you close your laptop. When a task needs local files, keep that computer awake and online so the cloud thread can attach to it. A single Codex Cloud thread can connect to both a Mac and a Windows machine at the same time to port and test an app across operating systems.",
+   "source_type": "video",
+   "video_timestamp": "0:05",
+   "tags": [
+    "codex cloud",
+    "mac",
+    "windows",
+    "remote",
+    "multi-environment"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2135170277403431298",
+   "related_urls": [
+    "https://learn.chatgpt.com/docs/cloud"
+   ],
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135170277403431298"
+  },
+  {
+   "id": "x-2135170277403431298-2",
+   "posted_at": "2026-12-22T00:27:18Z",
+   "author": "gabrielchua",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Cloud environments",
+   "title": "Kick off local-machine Codex Cloud tasks from your dot or phone without blocking on approvals",
+   "tip": "Start a Codex Cloud thread through your dot (or a mobile voice prompt) so it connects to your remote Mac and uses the dependencies already installed there instead of copying them to the cloud. If an action pauses waiting for your approval while you are away or asleep, Codex keeps working on unrelated tasks in the meantime.",
+   "source_type": "video",
+   "video_timestamp": "0:20",
+   "tags": [
+    "codex cloud",
+    "dots",
+    "mobile",
+    "approvals",
+    "remote"
+   ],
+   "source_url": "https://x.com/gabrielchua/status/2135170277403431298",
+   "related_urls": [
+    "https://x.com/gabrielchua/status/2135192563355361479",
+    "https://x.com/gabrielchua/status/2135192845317468547",
+    "https://x.com/gabrielchua/status/2135193347837026311",
+    "https://learn.chatgpt.com/docs/cloud"
+   ],
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135170277403431298"
+  },
+  {
+   "id": "x-2135080508904329337",
+   "posted_at": "2026-12-21T18:30:35Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-21",
+   "topic": "OpenAI API",
+   "subcategory": "Responses API & reasoning",
+   "title": "Re-test GPT-6.3 Astra Fast mode with service_tier: fast after a 48% speed jump",
+   "tip": "GPT-6.3 Astra's median output speed in Fast mode rose 48% in live Vercel AI Gateway traffic (from 124 tokens/s on Dec 16 to 183 tokens/s on Dec 18). Existing Fast mode requests get the speedup with no code changes; to enable it, add \"service_tier\": \"fast\" to your Responses or Chat Completions API request.",
+   "source_type": "video",
+   "video_timestamp": "0:02",
+   "tags": [
+    "fast mode",
+    "service_tier",
+    "latency",
+    "api",
+    "astra"
+   ],
+   "source_url": "https://x.com/OpenAIDevs/status/2135080508904329337",
+   "related_urls": [
+    "https://x.com/OpenAIDevs/status/2135080520795164912",
+    "https://developers.openai.com/api/docs/guides/fast-mode"
+   ],
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135080508904329337"
+  },
+  {
+   "id": "x-2135195693715194314",
+   "posted_at": "2026-12-22T02:08:18Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "title": "Press Tab in Codex desktop to accept editable Composer Predictions",
+   "tip": "After Codex finishes responding in a supported desktop thread, Composer Predictions may suggest a follow-up message in the composer box. Press Tab to turn the suggestion into an editable draft (it never auto-sends), or keep typing to ignore it. Predictions use only the current thread's context—they don't pull memories or connected apps on their own and still work with memory turned off.",
+   "source_type": "post",
+   "tags": [
+    "composer predictions",
+    "codex",
+    "desktop",
+    "tab",
+    "shortcuts"
+   ],
+   "source_url": "https://x.com/TheRealAdamG/status/2135195693715194314",
+   "related_urls": [
+    "https://learn.chatgpt.com/docs/features/composer-predictions"
+   ],
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135195693715194314"
+  },
+  {
+   "id": "x-2135116315035660700",
+   "posted_at": "2026-12-21T20:52:52Z",
+   "author": "pvncher",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Prefer Persistent mode over Goal mode for complex long-horizon GPT-6.3 Astra tasks",
+   "tip": "For complex, long-horizon work on GPT-6.3 Astra, use Persistent mode rather than Goal mode. Goal mode can still burn a lot of tokens, and pairing Goal mode with lower reasoning effort is not ideal for long-horizon tasks.",
+   "source_type": "post",
+   "tags": [
+    "persistent mode",
+    "goal mode",
+    "reasoning effort",
+    "tokens",
+    "astra"
+   ],
+   "source_url": "https://x.com/pvncher/status/2135116315035660700",
+   "related_urls": [
+    "https://x.com/pvncher/status/2135114460826333406"
+   ],
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135116315035660700"
+  },
+  {
+   "id": "x-2135149026936782869",
+   "posted_at": "2026-12-21T23:02:51Z",
+   "author": "reach_vb",
+   "date": "2026-12-21",
+   "topic": "Agents & security",
+   "subcategory": "Cyber tools",
+   "title": "Apply for expanded Daybreak Blue access to run vulnerability work with fewer refusals",
+   "tip": "Individual security researchers and teams can now apply for the expanded Daybreak Blue alpha to use GPT-6 Astra and GPT-6.1 Sol with fewer refusals when finding, validating, and patching vulnerabilities (GPT-6.2 Cyber is rolling out separately to select Daybreak Red customers).",
+   "source_type": "post",
+   "tags": [
+    "daybreak blue",
+    "daybreak red",
+    "gpt-6.2 cyber",
+    "security",
+    "vulnerabilities"
+   ],
+   "source_url": "https://x.com/reach_vb/status/2135149026936782869",
+   "related_urls": [
+    "https://openai.com/daybreak/access/",
+    "https://x.com/OpenAI/status/2135114759423078503"
+   ],
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22",
+   "source_id": "x-2135149026936782869"
   }
  ],
  "sources": [
@@ -8272,6 +8538,81 @@
    "date": "2026-12-20",
    "added_at": "2026-12-20T05:14:49-07:00",
    "edition": "2026-12-20"
+  },
+  {
+   "type": "video",
+   "title": "GPT-6.3 Astra in 8 minutes",
+   "author": "romainhuet",
+   "url": "https://x.com/romainhuet/status/2135082229554381254",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "duration_s": 495,
+   "summary_status": "done",
+   "summary": "@romainhuet demos GPT-6.3 Astra across four areas: mobile load optimization, dead-code removal and CI speedups; activating Persistent mode via the ∞ effort slider or /goal for long-running 3D builds; generating multiple playable frontend prototypes from a list of design directions; and dragging a QuickTime .mov recording into Codex for native frame-by-frame audio and video understanding.",
+   "id": "x-2135082229554381254",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "type": "video",
+   "title": "Running Codex Cloud across laptops, phones, and multiple OS environments",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2135170277403431298",
+   "date": "2026-12-21",
+   "topic": "Codex",
+   "subcategory": "Cloud environments",
+   "duration_s": 55,
+   "summary_status": "done",
+   "summary": "@gabrielchua shows selecting Work in > Cloud (Cloud Default environment), running pure cloud tasks with the laptop closed, keeping a Mac awake and online to attach local files, triggering local-file tasks by voice from a phone, and attaching one Codex Cloud thread to both Mac and Windows simultaneously for cross-OS porting.",
+   "id": "x-2135170277403431298",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "type": "video",
+   "title": "GPT-6.3 Astra Fast mode output speed up 48% on the OpenAI API",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2135080508904329337",
+   "date": "2026-12-21",
+   "topic": "OpenAI API",
+   "subcategory": "Responses API & reasoning",
+   "duration_s": 11,
+   "summary_status": "done",
+   "summary": "Short data graphic showing GPT-6.3 Astra Fast mode median output speed rising 48% on the OpenAI API (124 tokens/s on Dec 16 to 183 tokens/s on Dec 18, measured by Vercel AI Gateway).",
+   "id": "x-2135080508904329337",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135195693715194314",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2135195693715194314",
+   "date": "2026-12-21",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135116315035660700",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2135116315035660700",
+   "date": "2026-12-21",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135149026936782869",
+   "type": "post",
+   "title": null,
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2135149026936782869",
+   "date": "2026-12-21",
+   "added_at": "2026-12-22T05:08:00-07:00",
+   "edition": "2026-12-22"
   }
  ],
  "schema_version": 2

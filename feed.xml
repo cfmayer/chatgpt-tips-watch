@@ -5,8 +5,81 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-20T05:14:49-07:00</updated>
+  <updated>2026-12-22T05:08:00-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Codex › Feedback &amp; app: Press Tab in Codex desktop to accept editable Composer Predictions</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135195693715194314"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2135195693715194314"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135195693715194314</id>
+    <published>2026-12-22T02:08:18Z</published>
+    <updated>2026-12-22T05:08:00-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>• Press Tab in Codex desktop to accept editable Composer Predictions: After Codex finishes responding in a supported desktop thread, Composer Predictions may suggest a follow-up message in the composer box. Press Tab to turn the suggestion into an editable draft (it never auto-sends), or keep typing to ignore it. Predictions use only the current thread&#x27;s context—they don&#x27;t pull memories or connected apps on their own and still work with memory turned off. (Source: https://x.com/TheRealAdamG/status/2135195693715194314)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Cloud environments: Running Codex Cloud across laptops, phones, and multiple OS environments</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135170277403431298"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2135170277403431298"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135170277403431298</id>
+    <published>2026-12-22T00:27:18Z</published>
+    <updated>2026-12-22T05:08:00-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>@gabrielchua shows selecting Work in &gt; Cloud (Cloud Default environment), running pure cloud tasks with the laptop closed, keeping a Mac awake and online to attach local files, triggering local-file tasks by voice from a phone, and attaching one Codex Cloud thread to both Mac and Windows simultaneously for cross-OS porting.
+• 0:05 Attach one Codex Cloud thread to both Mac and Windows machines at once: Choose Work in &gt; Cloud (Cloud Default environment or a published environment) to run tasks remotely—pure cloud tasks keep running after you close your laptop. When a task needs local files, keep that computer awake and online so the cloud thread can attach to it. A single Codex Cloud thread can connect to both a Mac and a Windows machine at the same time to port and test an app across operating systems.
+• 0:20 Kick off local-machine Codex Cloud tasks from your dot or phone without blocking on approvals: Start a Codex Cloud thread through your dot (or a mobile voice prompt) so it connects to your remote Mac and uses the dependencies already installed there instead of copying them to the cloud. If an action pauses waiting for your approval while you are away or asleep, Codex keeps working on unrelated tasks in the meantime. (Source: https://x.com/gabrielchua/status/2135170277403431298)</summary>
+  </entry>
+  <entry>
+    <title>Agents &amp; security › Cyber tools: Apply for expanded Daybreak Blue access to run vulnerability work with fewer refusals</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135149026936782869"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2135149026936782869"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135149026936782869</id>
+    <published>2026-12-21T23:02:51Z</published>
+    <updated>2026-12-22T05:08:00-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>• Apply for expanded Daybreak Blue access to run vulnerability work with fewer refusals: Individual security researchers and teams can now apply for the expanded Daybreak Blue alpha to use GPT-6 Astra and GPT-6.1 Sol with fewer refusals when finding, validating, and patching vulnerabilities (GPT-6.2 Cyber is rolling out separately to select Daybreak Red customers). (Source: https://x.com/reach_vb/status/2135149026936782869)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: Prefer Persistent mode over Goal mode for complex long-horizon GPT-6.3 Astra tasks</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135116315035660700"/>
+    <link rel="related" href="https://x.com/pvncher/status/2135116315035660700"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135116315035660700</id>
+    <published>2026-12-21T20:52:52Z</published>
+    <updated>2026-12-22T05:08:00-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>• Prefer Persistent mode over Goal mode for complex long-horizon GPT-6.3 Astra tasks: For complex, long-horizon work on GPT-6.3 Astra, use Persistent mode rather than Goal mode. Goal mode can still burn a lot of tokens, and pairing Goal mode with lower reasoning effort is not ideal for long-horizon tasks. (Source: https://x.com/pvncher/status/2135116315035660700)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Prompting &amp; reasoning effort: GPT-6.3 Astra in 8 minutes</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135082229554381254"/>
+    <link rel="related" href="https://x.com/romainhuet/status/2135082229554381254"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135082229554381254</id>
+    <published>2026-12-21T18:37:26Z</published>
+    <updated>2026-12-22T05:08:00-07:00</updated>
+    <author><name>@romainhuet</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>@romainhuet demos GPT-6.3 Astra across four areas: mobile load optimization, dead-code removal and CI speedups; activating Persistent mode via the ∞ effort slider or /goal for long-running 3D builds; generating multiple playable frontend prototypes from a list of design directions; and dragging a QuickTime .mov recording into Codex for native frame-by-frame audio and video understanding.
+• 1:38 Use GPT-6.3 Astra to speed up mobile loads, trim dead code, and cut CI time: Ask GPT-6.3 Astra High to optimize mobile page loads: it can simulate a phone browser, write a Node script to verify both mobile and desktop layouts so removals don&#x27;t regress desktop elements, and refactor slow CI tests. It is also strong at simplifying codebases by deleting 10–15% of unnecessary tests or dead code.
+• 3:14 Drag the effort slider to ∞ or run /goal to trigger Persistent mode: Drag the Codex model effort slider all the way right to the infinity (∞) icon to switch to GPT-6.3 Astra Persistent, or type /goal in chat to activate it automatically. Brainstorm the initial concept with the model first, then turn on Persistent mode so it can research references and iterate on finer details for hours before responding.
+• 5:09 Give GPT-6.3 Astra a list of design directions to generate multiple playable UI prototypes: Instead of iterating on a single layout, pass a numbered list of design directions in one Codex prompt (for example, &quot;Here are 10 directions for...&quot;) so GPT-6.3 Astra builds several distinct, playable frontend prototypes in one run for side-by-side comparison.
+• 6:23 Drag a .mov recording straight into Codex chat for native audio and video analysis: GPT-6.3 Astra inspects video frames and listens to audio natively without needing a transcript first. The video understanding plugin is pre-installed in Codex (on the API, enable the video tool). Drag a QuickTime .mov file directly into chat to generate timed visual overlays like chord diagrams and waveforms, or ask follow-ups to critique timing and identify music. (Source: https://x.com/romainhuet/status/2135082229554381254)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Responses API &amp; reasoning: GPT-6.3 Astra Fast mode output speed up 48% on the OpenAI API</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135080508904329337"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2135080508904329337"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135080508904329337</id>
+    <published>2026-12-21T18:30:35Z</published>
+    <updated>2026-12-22T05:08:00-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>Short data graphic showing GPT-6.3 Astra Fast mode median output speed rising 48% on the OpenAI API (124 tokens/s on Dec 16 to 183 tokens/s on Dec 18, measured by Vercel AI Gateway).
+• 0:02 Re-test GPT-6.3 Astra Fast mode with service_tier: fast after a 48% speed jump: GPT-6.3 Astra&#x27;s median output speed in Fast mode rose 48% in live Vercel AI Gateway traffic (from 124 tokens/s on Dec 16 to 183 tokens/s on Dec 18). Existing Fast mode requests get the speedup with no code changes; to enable it, add &quot;service_tier&quot;: &quot;fast&quot; to your Responses or Chat Completions API request. (Source: https://x.com/OpenAIDevs/status/2135080508904329337)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Dots: Let your dot reach a headless machine through Codex Cloud</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2134547802000965656"/>
@@ -660,78 +733,5 @@
     <author><name>@TheRealAdamG</name></author>
     <category term="edition-2026-12-12"/>
     <summary>• Analyze video in the Responses API with video_read: Video understanding in the Responses API (GPT-6.3 Astra only for now) uses a native video_read tool. The model works agentically, requesting a time range and frame rate to inspect parts of the file. Either upload the video with the Files API (purpose user_data) and pass it as an input_video_reference with execution &quot;server&quot;, or host it yourself and answer the video_read tool calls statelessly. (Source: https://x.com/TheRealAdamG/status/2131569893422018824)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Audio &amp; video input: Pass audio as input_audio in the Responses API</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131569803852943782"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2131569803852943782"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131569803852943782</id>
-    <published>2026-12-12T02:00:18Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Pass audio as input_audio in the Responses API: The Responses API accepts audio files and embedded audio data as input. Upload a file with the Files API (purpose user_data) and include it as {&quot;type&quot;: &quot;input_audio&quot;, &quot;file_id&quot;: ...} next to your input_text. The model analyzes speech, music and background sounds, so you can ask things like what interrupted a speaker and when. (Source: https://x.com/TheRealAdamG/status/2131569803852943782)</summary>
-  </entry>
-  <entry>
-    <title>Models › Audio &amp; video understanding: Get pitch feedback by singing or playing to it</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131566102622994683"/>
-    <link rel="related" href="https://x.com/romainhuet/status/2131566102622994683"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131566102622994683</id>
-    <published>2026-12-12T01:45:36Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@romainhuet</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Get pitch feedback by singing or playing to it: romainhuet sang in French while playing guitar: GPT-6.3 Astra recognized the song, told him how to improve his pitch and made him a short vocal exercise. (Source: https://x.com/romainhuet/status/2131566102622994683)</summary>
-  </entry>
-  <entry>
-    <title>Models › 3D &amp; game workflows: Browse the OpenAI Developers Showcase for builds you can learn from</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131551718697496833"/>
-    <link rel="related" href="https://x.com/kagigz/status/2131551718697496833"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131551718697496833</id>
-    <published>2026-12-12T00:48:26Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@kagigz</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Browse the OpenAI Developers Showcase for builds you can learn from: The OpenAI Developers Showcase collects games, apps, websites, animated shorts and API demos built with Codex and the OpenAI API, so you can see how they were made. kagigz says GPT-6.3 Astra built her showcase reel too, using video understanding to make the transitions. (Source: https://x.com/kagigz/status/2131551718697496833)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Persistent mode: State the work time in the prompt itself</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131537806073684464"/>
-    <link rel="related" href="https://x.com/dkundel/status/2131537806073684464"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131537806073684464</id>
-    <published>2026-12-11T23:53:09Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@dkundel</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• State the work time in the prompt itself: dkundel&#x27;s 40-second photorealistic forest-drive clip came from a single prompt on Persistent with a 6-hour budget. The prompt described the shot (POV from inside a car, low sun from the left, anamorphic lens flares), asked Astra to &quot;Create your own custom renderer in C++ or Rust to render on GPUs&quot;, and ended with &quot;Work on this for 6h to get the best possible result you can achieve.&quot; (Source: https://x.com/dkundel/status/2131537806073684464)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Persistent mode: Batch feedback before you log off and give one shared deadline</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131522632688291959"/>
-    <link rel="related" href="https://x.com/dkundel/status/2131522632688291959"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131522632688291959</id>
-    <published>2026-12-11T22:52:52Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@dkundel</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Batch feedback before you log off and give one shared deadline: Persistent mode is time aware, so you can queue several pieces of feedback at the end of the day and give a total budget. dkundel sent five messages in eight minutes to a thread already working on two cuts and wrapped up with &quot;You can use subagents to divide and conquer. In total for all things you have 6.5h&quot;. Both cuts were ready about five and a half hours later.
-• Ask for status in the same thread; use side chats for experiments: With Persistent mode you no longer need /side just to check in: ask &quot;how much longer?&quot; in the working thread and Codex answers and keeps going. Use side chats instead to try other ideas, such as rendering alternative openings, without confusing the agent working on the main task.
-• Show Codex past work instead of describing motion: dkundel keeps a small &quot;motion library&quot; of HyperFrames components, made by giving the model existing motion videos and asking it to break them into individual scene components. Pointing Codex at those references (plus the app&#x27;s source code and design-team references) worked better than describing how a cursor should move.
-• Comment on specific ideas with Annotations, steer from your phone: Select parts of Codex&#x27;s response and leave Annotations to give feedback on individual ideas before asking it to proceed. When away from your desk, open Codex remote on your phone and steer the running session with a quick voice dictation; there is no need to queue the message separately.
-• Run parallel work in a new thread that @mentions the main one: To explore something in parallel (dkundel&#x27;s case: picking the soundtrack while the video was being finished), start a new thread and @mention the other thread so the two can communicate when there are new edits. Codex can also spin up threads on other machines, for example to render alternative concepts or final 4K clips in parallel.
-• Let Astra watch its own renders: Every frame of an animation can look fine while the whole feels off. With video perception, Astra caught problems before they reached dkundel: watching the piano demo, it found and fixed a stutter where the hands moved at 24 frames per second in a 60 fps video. (Source: https://x.com/dkundel/status/2131522632688291959)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Persistent mode: Persistent mode replaces /goal; save it for open-ended, ambitious work</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131470647322911217"/>
-    <link rel="related" href="https://x.com/pvncher/status/2131512542782447697"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131470647322911217</id>
-    <published>2026-12-11T19:26:17Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Persistent mode replaces /goal; save it for open-ended, ambitious work: Persistent mode replaces goal mode: with an open-ended task Codex can keep working indefinitely, acting on your feedback about one part and continuing with the rest in the same turn instead of waiting for reminders. On supported models both /persistent and /goal turn it on, so you can keep typing /goal followed by your request. pvncher suggests using it for your most ambitious or creative tasks; your usual permissions and approvals still apply.
-• Let a persistent task wait for new input: Persistent mode can keep a task open while Codex waits for something to change. Tell it what to check, what to do when something changes and when to stop. While the app shows Resting, Codex is waiting between checks and uses no model tokens; it resumes on its own to check and act. For example, while you review a page in ChatGPT Space, Codex checks for new comments, makes the requested edits and replies in each thread.
-• Turn on Persistent mode in Settings before looking for it: Persistent mode is off by default. In the ChatGPT desktop app go to Settings &gt; General and turn on Persistent mode; that adds an infinity button (∞) to the model picker. Then pick GPT-6.3 Astra, select ∞ next to the reasoning slider (the picker shows Persistent, and reasoning effort is fixed while it is on) and send your prompt. It can use substantially more tokens, so you may hit usage limits sooner. (Source: https://x.com/pvncher/status/2131512542782447697)</summary>
   </entry>
 </feed>
