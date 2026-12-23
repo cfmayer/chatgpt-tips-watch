@@ -5,8 +5,112 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-22T05:08:00-07:00</updated>
+  <updated>2026-12-23T05:14:52-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Skydive: Tell Skydive to close finished browser tabs via Settings &gt; Skydive</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135670466220310730"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2135670466220310730"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135670466220310730</id>
+    <published>2026-12-23T09:34:52Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>• Tell Skydive to close finished browser tabs via Settings &gt; Skydive: Skydive leaves opened browser tabs around by default because some users prefer keeping them. To have it clean up automatically, open Settings &gt; Skydive and add a custom instruction telling Skydive to close tabs when it finishes a task. (Source: https://x.com/gabrielchua/status/2135670466220310730)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Use one primary &#x27;mono-dot&#x27; with subagents, and note thread-posting limits</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135548669248332017"/>
+    <link rel="related" href="https://x.com/steipete/status/2135548669248332017"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135548669248332017</id>
+    <published>2026-12-23T01:30:53Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@steipete</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>• Use one primary &#x27;mono-dot&#x27; with subagents, and note thread-posting limits: For personal workflows, stick to one primary dot identity backed by subagents rather than managing dozens of separate agent identities that message each other. Note that a dot can currently post replies into threads it created itself, while posting into arbitrary user threads is not yet enabled. (Source: https://x.com/steipete/status/2135548669248332017)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Improved Dot Activity view on web and desktop</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135518576547422580"/>
+    <link rel="related" href="https://x.com/_samirism/status/2135518576547422580"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135518576547422580</id>
+    <published>2026-12-22T23:31:19Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@_samirism</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>@_samirism shows clicking the dot header icon to open the Activity sidebar (In progress and Scheduled tasks), opening a &#x27;Needs attention&#x27; task to view its Outputs and Progress checklist, and clicking an inline action button to unblock the task.
+• 0:05 Track and unblock Dot background tasks in the new Activity sidebar: On web and desktop, click your dot&#x27;s icon in the chat header to open the right-hand Activity sidebar showing In progress and Scheduled tasks. Open any task marked Needs attention to inspect its generated Outputs and step-by-step Progress checklist, then click an inline action button in the thread to unblock it and resume where you left off. (Source: https://x.com/_samirism/status/2135518576547422580)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Dot meeting notes, private mid-meeting questions, and proactive action items on Mac</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135518574274134515"/>
+    <link rel="related" href="https://x.com/_samirism/status/2135518574274134515"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135518574274134515</id>
+    <published>2026-12-22T23:31:18Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@_samirism</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>@_samirism demos OpenAI Dots joining a Mac meeting via &#x27;Join &amp; take notes&#x27;, recording in a floating top pill, answering private questions via &#x27;Ask about this meeting&#x27;, proactively drafting action items before the call ends, and saving structured notes to Space &gt; Meetings.
+• 0:16 Let your dot take meeting notes, answer private questions, and start action items on Mac: Eligible Business and Enterprise users on macOS can click Join &amp; take notes on a meeting notification so their dot transcribes and works during the call. While the meeting is still running, click Ask about this meeting in the ChatGPT app to ask private questions or let your dot proactively draft action items before the call ends; structured notes, decisions, and action items save to Space &gt; Meetings. (Source: https://x.com/_samirism/status/2135518574274134515)</summary>
+  </entry>
+  <entry>
+    <title>Models › 3D &amp; game workflows: Structure Blender + Python 3D recreations in three stages with Persistent mode</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135481208759001223"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2135481208759001223"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135481208759001223</id>
+    <published>2026-12-22T21:02:50Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>• Structure Blender + Python 3D recreations in three stages with Persistent mode: For multi-hour 3D video builds in Codex with GPT-6.3 Astra Persistent mode, pair Python and Blender with a visual reference in three stages: (1) model the scene, assets, and liveries via Python scripts, (2) script the physics simulation once and capture it from multiple camera angles (driving effects like spray from wheel speed), and (3) batch-render frames, recreate HUD graphics, and sync synthetic audio to motion parameters. (Source: https://x.com/reach_vb/status/2135481208759001223)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: Cut Persistent-mode over-validation by slimming custom instructions and pruning tests</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135468429167509899"/>
+    <link rel="related" href="https://x.com/pvncher/status/2135468429167509899"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135468429167509899</id>
+    <published>2026-12-22T20:12:03Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>• Cut Persistent-mode over-validation by slimming custom instructions and pruning tests: If GPT-6.3 Astra in Persistent mode spends too much time on unnecessary validation and ceremony, slim down your custom instructions first—you don&#x27;t need a forced planning step or a separate plan-review agent. You can also instruct the model to delete redundant tests, since less validation precedent in the repo reduces over-testing. (Source: https://x.com/pvncher/status/2135468429167509899)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: Excel, Word, and PowerPoint add-ins with shared ChatGPT history</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135466216458469736"/>
+    <link rel="related" href="https://x.com/OpenAI/status/2135466216458469736"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135466216458469736</id>
+    <published>2026-12-22T20:03:15Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@OpenAI</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>@OpenAI demos analyzing an earnings call in ChatGPT on the web, then opening the ChatGPT side panel in Microsoft Excel, clicking the paperclip icon to Search chats, attaching the earlier conversation, and updating a valuation model and styling template directly in Excel.
+• 0:21 Pull web ChatGPT threads directly into Excel, Word, and PowerPoint add-ins: OpenAI&#x27;s Excel, Word, and PowerPoint add-ins now share your ChatGPT conversation history. Do initial research on the web (such as reviewing an earnings call), then open the ChatGPT side panel in Excel, click the paperclip icon, and use Search chats to attach that thread so ChatGPT can update cells, scenarios, and template styling with full context. (Source: https://x.com/OpenAI/status/2135466216458469736)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: Company Screeners in ChatGPT for Financial Services</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135466166076477716"/>
+    <link rel="related" href="https://x.com/OpenAI/status/2135466166076477716"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135466166076477716</id>
+    <published>2026-12-22T20:03:03Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@OpenAI</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>@OpenAI shows opening Company Research &gt; New screener, filtering public companies with natural-language financial criteria, tightening thresholds in follow-up prompts, inspecting company Financials/Documents/Ownership in the side panel, and exporting with Make this a Sheet.
+• 0:06 Build and refine company shortlists with Company Screeners: In ChatGPT for Financial Services, open Company Research &gt; New screener to filter companies in plain English (such as revenue growth above 10%, positive operating margins, and positive free cash flow). Tighten criteria in follow-up prompts—including excluding acquisitions with filing citations—click any row to inspect Financials, Documents, and Ownership in the side panel, or click Make this a Sheet to export. (Source: https://x.com/OpenAI/status/2135466166076477716)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Plugins &amp; work solutions: ChatGPT for Financial Services upgrade with GPT-6.3 Astra and bundled financial data</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135466129850249397"/>
+    <link rel="related" href="https://x.com/OpenAI/status/2135466129850249397"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135466129850249397</id>
+    <published>2026-12-22T20:02:55Z</published>
+    <updated>2026-12-23T05:14:52-07:00</updated>
+    <author><name>@OpenAI</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>@OpenAI highlights GPT-6.3 Astra High paired with Bundled data toggles (Company Filings, Financials &amp; KPIs, Earnings Calls &amp; Events, Investor Presentations, Market Prices &amp; Trading, Analyst Estimates), Company Screeners, split-screen transcript citations, and Excel updates.
+• 0:28 Enable Bundled data, LSEG consensus estimates, and Grata Intelligence for financial research: In ChatGPT for Financial Services with GPT-6.3 Astra High, switch on the Bundled data toggles (Company Filings, Financials &amp; KPIs, Earnings Calls &amp; Events, Investor Presentations, Market Prices &amp; Trading, Analyst Estimates). Two new built-in datasets let you compare earnings against LSEG I/B/E/S consensus estimates and compare potential acquisition targets in Grata Intelligence by ownership and estimated revenue. (Source: https://x.com/OpenAI/status/2135466129850249397)</summary>
+  </entry>
   <entry>
     <title>Codex › Feedback &amp; app: Press Tab in Codex desktop to accept editable Composer Predictions</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135195693715194314"/>
@@ -628,110 +732,5 @@
     <category term="edition-2026-12-14"/>
     <summary>xQc performs a dodge roll on camera, attaches the clip in his agent workspace with a prompt asking for a new roll animation that matches his move when he hits shift, and then plays the game as his knight performs the same clumsy somersault.
 • 0:31 Film a motion and have Codex turn it into a game animation: With GPT-6.3 Astra&#x27;s native video understanding, a video can be the prompt: streamer xQc filmed himself doing a dodge roll, attached the clip, and asked Codex for a new roll animation that matches his move exactly, triggered by the shift key. Minutes later his game knight rolled the same way. (Source: https://x.com/alexmichael/status/2132327486491156502)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Persistent mode: Give Astra a 24-hour ambitious goal, with quality over the deadline</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132278530331533376"/>
-    <link rel="related" href="https://x.com/pvncher/status/2132278530331533376"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132278530331533376</id>
-    <published>2026-12-14T00:56:32Z</published>
-    <updated>2026-12-14T05:15:29-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>• Give Astra a 24-hour ambitious goal, with quality over the deadline: pvncher reports good results giving Astra the goal of being the most ambitious it can be in the next 24 hours, putting quality over hitting the deadline. The trick: be really clear about what quality looks like by going back and forth with it before sending it off. (Source: https://x.com/pvncher/status/2132278530331533376)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Prompting &amp; reasoning effort: Say what success looks like, how to verify it, and what the model may decide</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131871770730795488"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2131871770730795488"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131871770730795488</id>
-    <published>2026-12-12T22:00:13Z</published>
-    <updated>2026-12-14T05:15:29-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>• Say what success looks like, how to verify it, and what the model may decide: After having Codex distill best practices from about 3,000 of his GPT-6.3 Astra sessions, reach_vb&#x27;s first rule: define what success looks like, how to verify it and what the model can decide independently. His example: &quot;fix the pagination bug. you can change the underlying query but preserve the API contract. add a regression test that fails before the fix and passes after.&quot;
-• Invite the model to challenge your assumptions: Encourage independent judgment: ask the model to challenge your assumptions and stand by its reasoning when the evidence supports it.
-• For long-running tasks, let it try other approaches when blocked: For long-running tasks, let it explore alternative approaches when blocked and finish everything it can independently.
-• Migrate old automations to a new model with evals: When moving older Astra/Sol automations to GPT-6.3 Astra: start with your existing system prompt and reasoning effort, convert past runs or sessions into an eval, then remove unnecessary instructions one at a time and measure the impact with the eval. reach_vb suggests appshotting the steps and asking Codex to do it for you. (Source: https://x.com/reach_vb/status/2131871770730795488)</summary>
-  </entry>
-  <entry>
-    <title>Models › Audio &amp; video understanding: Testing GPT-6.3 Astra&#x27;s video understanding, then asking it how</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132117315500249128"/>
-    <link rel="related" href="https://x.com/rileybrown/status/2132117315500249128"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132117315500249128</id>
-    <published>2026-12-13T14:15:55Z</published>
-    <updated>2026-12-14T05:15:29-07:00</updated>
-    <author><name>@rileybrown</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>Six on-camera tests with effects added by Codex (marker trajectory trail, harmonized humming, water-bottle lightsaber, chip and calorie counter, facial-expression readout, air-written text), followed from 2:22 by a narrated letter from Codex explaining the tracking, masking and pitch-shifting methods behind each one.
-• 2:22 Ask the model to explain how it built each video effect: Riley Brown ran six video-understanding tests (object toss, hum harmony, water-bottle lightsaber, chip counter, emotion analysis, air writing) and then asked Codex to explain how it did everything. The explanations walk through its methods, such as narrowing a color search to a small radius around the fingertips after a background lamp was mistaken for a chip, and dividing the eyelid gap by eye width so the measure holds at any distance from the camera. (Source: https://x.com/rileybrown/status/2132117315500249128)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Persistent mode: Use Persistent mode to monitor and alert</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132064865611108362"/>
-    <link rel="related" href="https://x.com/pvncher/status/2132064865611108362"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132064865611108362</id>
-    <published>2026-12-13T10:47:30Z</published>
-    <updated>2026-12-13T05:13:14-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>• Use Persistent mode to monitor and alert: Persistent mode has two halves: the model keeps going as long as it has more to do and has time to do it, and it does not end its turn but can park in a sleep until some condition is met. For example, ask Astra in Persistent mode to monitor logs and ping a Slack channel when something noteworthy happens. (Source: https://x.com/pvncher/status/2132064865611108362)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Large builds &amp; agent fleets: The invisible cut: making the GPT-6.3 Astra film with Codex</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131819093120471546"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2131819093120471546"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131819093120471546</id>
-    <published>2026-12-12T18:30:53Z</published>
-    <updated>2026-12-13T05:13:14-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>Behind-the-scenes of the GPT-6.3 Astra launch film&#x27;s continuous shot: Codex used the waterline as a mask to rise from reef to city, restyled clips with prompts (claymation, video game), tracked matching lights across shots with OpenCV optical flow, had three subagents check lettering on a race car&#x27;s wing frame by frame, blended a dashboard into the sky with the Codex video tool, and isolated sound effects with Bandit v2.
-• 0:39 Split visual review across parallel subagents: While editing the GPT-6.3 Astra launch video with Codex, Astra spun up subagents to verify its work, catch issues and refine each cut. The behind-the-scenes video shows three parallel checks on lettering added to a race car&#x27;s rear wing: one finds the car in the spray, one watches the lettering turn, and one checks the finish line. (Source: https://x.com/reach_vb/status/2131819093120471546)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Prompting &amp; reasoning effort: Give GPT-6.3 Astra a time budget in plain words</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131634402371518654"/>
-    <link rel="related" href="https://x.com/thsottiaux/status/2131634402371518654"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131634402371518654</id>
-    <published>2026-12-12T06:17:00Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@thsottiaux</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Give GPT-6.3 Astra a time budget in plain words: GPT-6.3 Astra responds well to time-based constraints. Try &quot;Quick, I need this in 2 mins&quot; when speed matters, or &quot;You can take 20 mins on this, no problem it&#x27;s not urgent and I prefer it to be very polished&quot; when quality matters.
-• Pair Persistent mode with an overnight deadline: Combine a deadline with Persistent mode for long jobs, e.g. &quot;Keep working on this through the night and show me the latest draft by 8am tomorrow&quot;. (Source: https://x.com/thsottiaux/status/2131634402371518654)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Feedback &amp; app: Report GPT-6.3 Astra problems with /feedback and share the id</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131582314325082147"/>
-    <link rel="related" href="https://x.com/pvncher/status/2131582314325082147"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131582314325082147</id>
-    <published>2026-12-12T02:50:01Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Report GPT-6.3 Astra problems with /feedback and share the id: If something goes wrong with GPT-6.3 Astra in Codex, run /feedback and pass the resulting id along with a description of the issue; pvncher asked people to reply to his post with the issue and id. (Source: https://x.com/pvncher/status/2131582314325082147)</summary>
-  </entry>
-  <entry>
-    <title>Models › Audio &amp; video understanding: Send raw voice notes instead of transcribing them first</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131572449842242002"/>
-    <link rel="related" href="https://x.com/pvncher/status/2131572449842242002"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131572449842242002</id>
-    <published>2026-12-12T02:10:49Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Send raw voice notes instead of transcribing them first: Skip external speech-to-text with GPT-6.3 Astra: it can process the audio file directly, so it hears things like laughing and pauses, and @RhysSullivan found its transcription more accurate too. (Source: https://x.com/pvncher/status/2131572449842242002)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Audio &amp; video input: Analyze video in the Responses API with video_read</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131569893422018824"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2131569893422018824"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2131569893422018824</id>
-    <published>2026-12-12T02:00:39Z</published>
-    <updated>2026-12-12T05:15:12-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>• Analyze video in the Responses API with video_read: Video understanding in the Responses API (GPT-6.3 Astra only for now) uses a native video_read tool. The model works agentically, requesting a time range and frame rate to inspect parts of the file. Either upload the video with the Files API (purpose user_data) and pass it as an input_video_reference with execution &quot;server&quot;, or host it yourself and answer the video_read tool calls statelessly. (Source: https://x.com/TheRealAdamG/status/2131569893422018824)</summary>
   </entry>
 </feed>

@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-22T05:08:00-07:00",
+ "last_run": "2026-12-23T05:14:52-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -294,6 +294,14 @@
    "window": "2026-12-21T12:00:00Z/2026-12-22T12:05:00Z",
    "tips_added": 10,
    "sources_added": 6,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23",
+   "window": "2026-12-22T12:03:00Z/2026-12-23T12:10:00Z",
+   "tips_added": 9,
+   "sources_added": 9,
    "source_summaries_updated": 0
   }
  ],
@@ -6795,6 +6803,227 @@
    "added_at": "2026-12-22T05:08:00-07:00",
    "edition": "2026-12-22",
    "source_id": "x-2135149026936782869"
+  },
+  {
+   "id": "x-2135468429167509899-1",
+   "posted_at": "2026-12-22T20:12:03Z",
+   "author": "pvncher",
+   "date": "2026-12-22",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Cut Persistent-mode over-validation by slimming custom instructions and pruning tests",
+   "tip": "If GPT-6.3 Astra in Persistent mode spends too much time on unnecessary validation and ceremony, slim down your custom instructions first—you don't need a forced planning step or a separate plan-review agent. You can also instruct the model to delete redundant tests, since less validation precedent in the repo reduces over-testing.",
+   "source_type": "post",
+   "source_url": "https://x.com/pvncher/status/2135468429167509899",
+   "tags": [
+    "persistent mode",
+    "custom instructions",
+    "testing",
+    "validation",
+    "astra"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23",
+   "source_id": "x-2135468429167509899"
+  },
+  {
+   "id": "x-2135670466220310730-1",
+   "posted_at": "2026-12-23T09:34:52Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "title": "Tell Skydive to close finished browser tabs via Settings > Skydive",
+   "tip": "Skydive leaves opened browser tabs around by default because some users prefer keeping them. To have it clean up automatically, open Settings > Skydive and add a custom instruction telling Skydive to close tabs when it finishes a task.",
+   "source_type": "post",
+   "source_url": "https://x.com/gabrielchua/status/2135670466220310730",
+   "tags": [
+    "skydive",
+    "custom instructions",
+    "tabs",
+    "settings"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23",
+   "source_id": "x-2135670466220310730"
+  },
+  {
+   "id": "x-2135518574274134515-1",
+   "posted_at": "2026-12-22T23:31:18Z",
+   "author": "_samirism",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Let your dot take meeting notes, answer private questions, and start action items on Mac",
+   "tip": "Eligible Business and Enterprise users on macOS can click Join & take notes on a meeting notification so their dot transcribes and works during the call. While the meeting is still running, click Ask about this meeting in the ChatGPT app to ask private questions or let your dot proactively draft action items before the call ends; structured notes, decisions, and action items save to Space > Meetings.",
+   "source_type": "video",
+   "video_timestamp": "0:16",
+   "source_url": "https://x.com/_samirism/status/2135518574274134515",
+   "source_id": "x-2135518574274134515",
+   "tags": [
+    "dots",
+    "meetings",
+    "notes",
+    "macos",
+    "space"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135518576547422580-1",
+   "posted_at": "2026-12-22T23:31:19Z",
+   "author": "_samirism",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Track and unblock Dot background tasks in the new Activity sidebar",
+   "tip": "On web and desktop, click your dot's icon in the chat header to open the right-hand Activity sidebar showing In progress and Scheduled tasks. Open any task marked Needs attention to inspect its generated Outputs and step-by-step Progress checklist, then click an inline action button in the thread to unblock it and resume where you left off.",
+   "source_type": "video",
+   "video_timestamp": "0:05",
+   "source_url": "https://x.com/_samirism/status/2135518576547422580",
+   "source_id": "x-2135518576547422580",
+   "related_urls": [
+    "https://x.com/_samirism/status/2135518575486234751"
+   ],
+   "tags": [
+    "dots",
+    "activity view",
+    "background tasks",
+    "desktop"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135548669248332017-1",
+   "posted_at": "2026-12-23T01:30:53Z",
+   "author": "steipete",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "title": "Use one primary 'mono-dot' with subagents, and note thread-posting limits",
+   "tip": "For personal workflows, stick to one primary dot identity backed by subagents rather than managing dozens of separate agent identities that message each other. Note that a dot can currently post replies into threads it created itself, while posting into arbitrary user threads is not yet enabled.",
+   "source_type": "post",
+   "source_url": "https://x.com/steipete/status/2135548669248332017",
+   "related_urls": [
+    "https://x.com/steipete/status/2135460476347924791"
+   ],
+   "tags": [
+    "dots",
+    "subagents",
+    "threads",
+    "architecture"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23",
+   "source_id": "x-2135548669248332017"
+  },
+  {
+   "id": "x-2135466216458469736-1",
+   "posted_at": "2026-12-22T20:03:15Z",
+   "author": "OpenAI",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Pull web ChatGPT threads directly into Excel, Word, and PowerPoint add-ins",
+   "tip": "OpenAI's Excel, Word, and PowerPoint add-ins now share your ChatGPT conversation history. Do initial research on the web (such as reviewing an earnings call), then open the ChatGPT side panel in Excel, click the paperclip icon, and use Search chats to attach that thread so ChatGPT can update cells, scenarios, and template styling with full context.",
+   "source_type": "video",
+   "video_timestamp": "0:21",
+   "source_url": "https://x.com/OpenAI/status/2135466216458469736",
+   "source_id": "x-2135466216458469736",
+   "related_urls": [
+    "https://x.com/TheRealAdamG/status/2135594834010513534",
+    "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/"
+   ],
+   "credit": "Also shared by @TheRealAdamG",
+   "tags": [
+    "excel",
+    "word",
+    "powerpoint",
+    "office add-ins",
+    "shared history"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135466166076477716-1",
+   "posted_at": "2026-12-22T20:03:03Z",
+   "author": "OpenAI",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Build and refine company shortlists with Company Screeners",
+   "tip": "In ChatGPT for Financial Services, open Company Research > New screener to filter companies in plain English (such as revenue growth above 10%, positive operating margins, and positive free cash flow). Tighten criteria in follow-up prompts—including excluding acquisitions with filing citations—click any row to inspect Financials, Documents, and Ownership in the side panel, or click Make this a Sheet to export.",
+   "source_type": "video",
+   "video_timestamp": "0:06",
+   "source_url": "https://x.com/OpenAI/status/2135466166076477716",
+   "source_id": "x-2135466166076477716",
+   "related_urls": [
+    "https://x.com/TheRealAdamG/status/2135568361853431982"
+   ],
+   "tags": [
+    "financial services",
+    "company screeners",
+    "investing",
+    "spreadsheets"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135466129850249397-1",
+   "posted_at": "2026-12-22T20:02:55Z",
+   "author": "OpenAI",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "title": "Enable Bundled data, LSEG consensus estimates, and Grata Intelligence for financial research",
+   "tip": "In ChatGPT for Financial Services with GPT-6.3 Astra High, switch on the Bundled data toggles (Company Filings, Financials & KPIs, Earnings Calls & Events, Investor Presentations, Market Prices & Trading, Analyst Estimates). Two new built-in datasets let you compare earnings against LSEG I/B/E/S consensus estimates and compare potential acquisition targets in Grata Intelligence by ownership and estimated revenue.",
+   "source_type": "video",
+   "video_timestamp": "0:28",
+   "source_url": "https://x.com/OpenAI/status/2135466129850249397",
+   "source_id": "x-2135466129850249397",
+   "related_urls": [
+    "https://x.com/OpenAI/status/2135466171248025862"
+   ],
+   "tags": [
+    "financial services",
+    "bundled data",
+    "lseg",
+    "grata",
+    "astra"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135481208759001223-1",
+   "posted_at": "2026-12-22T21:02:50Z",
+   "author": "reach_vb",
+   "date": "2026-12-22",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Structure Blender + Python 3D recreations in three stages with Persistent mode",
+   "tip": "For multi-hour 3D video builds in Codex with GPT-6.3 Astra Persistent mode, pair Python and Blender with a visual reference in three stages: (1) model the scene, assets, and liveries via Python scripts, (2) script the physics simulation once and capture it from multiple camera angles (driving effects like spray from wheel speed), and (3) batch-render frames, recreate HUD graphics, and sync synthetic audio to motion parameters.",
+   "source_type": "post",
+   "source_url": "https://x.com/reach_vb/status/2135481208759001223",
+   "related_urls": [
+    "https://x.com/reach_vb/status/2135471966010118655",
+    "https://x.com/reach_vb/status/2135492577315226068"
+   ],
+   "tags": [
+    "blender",
+    "python",
+    "3d",
+    "persistent mode",
+    "codex",
+    "astra"
+   ],
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23",
+   "source_id": "x-2135481208759001223"
   }
  ],
  "sources": [
@@ -8613,6 +8842,121 @@
    "date": "2026-12-21",
    "added_at": "2026-12-22T05:08:00-07:00",
    "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135518574274134515",
+   "type": "video",
+   "title": "Dot meeting notes, private mid-meeting questions, and proactive action items on Mac",
+   "author": "_samirism",
+   "url": "https://x.com/_samirism/status/2135518574274134515",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "duration_s": 34,
+   "summary_status": "done",
+   "summary": "@_samirism demos OpenAI Dots joining a Mac meeting via 'Join & take notes', recording in a floating top pill, answering private questions via 'Ask about this meeting', proactively drafting action items before the call ends, and saving structured notes to Space > Meetings.",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135518576547422580",
+   "type": "video",
+   "title": "Improved Dot Activity view on web and desktop",
+   "author": "_samirism",
+   "url": "https://x.com/_samirism/status/2135518576547422580",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "duration_s": 22,
+   "summary_status": "done",
+   "summary": "@_samirism shows clicking the dot header icon to open the Activity sidebar (In progress and Scheduled tasks), opening a 'Needs attention' task to view its Outputs and Progress checklist, and clicking an inline action button to unblock the task.",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135466216458469736",
+   "type": "video",
+   "title": "Excel, Word, and PowerPoint add-ins with shared ChatGPT history",
+   "author": "OpenAI",
+   "url": "https://x.com/OpenAI/status/2135466216458469736",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "duration_s": 69,
+   "summary_status": "done",
+   "summary": "@OpenAI demos analyzing an earnings call in ChatGPT on the web, then opening the ChatGPT side panel in Microsoft Excel, clicking the paperclip icon to Search chats, attaching the earlier conversation, and updating a valuation model and styling template directly in Excel.",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135466166076477716",
+   "type": "video",
+   "title": "Company Screeners in ChatGPT for Financial Services",
+   "author": "OpenAI",
+   "url": "https://x.com/OpenAI/status/2135466166076477716",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "duration_s": 62,
+   "summary_status": "done",
+   "summary": "@OpenAI shows opening Company Research > New screener, filtering public companies with natural-language financial criteria, tightening thresholds in follow-up prompts, inspecting company Financials/Documents/Ownership in the side panel, and exporting with Make this a Sheet.",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135466129850249397",
+   "type": "video",
+   "title": "ChatGPT for Financial Services upgrade with GPT-6.3 Astra and bundled financial data",
+   "author": "OpenAI",
+   "url": "https://x.com/OpenAI/status/2135466129850249397",
+   "date": "2026-12-22",
+   "topic": "ChatGPT features",
+   "subcategory": "Plugins & work solutions",
+   "duration_s": 107,
+   "summary_status": "done",
+   "summary": "@OpenAI highlights GPT-6.3 Astra High paired with Bundled data toggles (Company Filings, Financials & KPIs, Earnings Calls & Events, Investor Presentations, Market Prices & Trading, Analyst Estimates), Company Screeners, split-screen transcript citations, and Excel updates.",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135468429167509899",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2135468429167509899",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135670466220310730",
+   "type": "post",
+   "title": null,
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2135670466220310730",
+   "date": "2026-12-23",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135548669248332017",
+   "type": "post",
+   "title": null,
+   "author": "steipete",
+   "url": "https://x.com/steipete/status/2135548669248332017",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135481208759001223",
+   "type": "post",
+   "title": null,
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2135481208759001223",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T05:14:52-07:00",
+   "edition": "2026-12-23"
   }
  ],
  "schema_version": 2
