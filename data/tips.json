@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-23T05:14:52-07:00",
+ "last_run": "2026-12-25T05:16:15-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -302,6 +302,14 @@
    "window": "2026-12-22T12:03:00Z/2026-12-23T12:10:00Z",
    "tips_added": 9,
    "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25",
+   "window": "2026-12-23T12:14:52Z/2026-12-25T12:11:07Z",
+   "tips_added": 15,
+   "sources_added": 7,
    "source_summaries_updated": 0
   }
  ],
@@ -7024,6 +7032,365 @@
    "added_at": "2026-12-23T05:14:52-07:00",
    "edition": "2026-12-23",
    "source_id": "x-2135481208759001223"
+  },
+  {
+   "id": "x-2135927323971232018-1",
+   "posted_at": "2026-12-24T02:35:32Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "title": "Capture screenshots with underlying text using Codex Appshots",
+   "tip": "Use Appshots in the Codex desktop app to capture a screenshot together with its extracted screen text (inspectable via 'View text' on the preview). Trigger it with the desktop shortcut (⌘⇧⌥ + Appshot key on Mac; ⊞⇧Alt + Appshot key on Windows), then drop an Appshot of a failing test or UI error straight into a chat and ask Codex to fix it and add a regression test.",
+   "source_type": "video",
+   "video_timestamp": "0:04",
+   "source_url": "https://x.com/gabrielchua/status/2135927323971232018",
+   "source_id": "x-2135927323971232018",
+   "tags": [
+    "codex",
+    "desktop app",
+    "appshots",
+    "screenshots",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135927323971232018-2",
+   "posted_at": "2026-12-24T02:35:32Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "title": "Spin up parallel threads directly from an active Codex chat",
+   "tip": "Ask Codex inside an ongoing conversation to start a separate thread for a side task (for example, 'Start a new chat for code review. Could a late scan also hide a return?'). Codex spawns parallel working threads and shows inline status bubbles for each sub-task without derailing your main thread.",
+   "source_type": "video",
+   "video_timestamp": "0:18",
+   "source_url": "https://x.com/gabrielchua/status/2135927323971232018",
+   "source_id": "x-2135927323971232018",
+   "tags": [
+    "codex",
+    "desktop app",
+    "threads",
+    "multitasking",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135927323971232018-3",
+   "posted_at": "2026-12-24T02:35:32Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "title": "Reference earlier Codex threads via drag-and-drop or @-mentions",
+   "tip": "Pull context from prior chats into a new prompt either by dragging a thread from the sidebar straight into the input box or by typing `@` and picking the thread from the autocomplete menu (e.g., combining a design thread and a bug-fix thread in one prompt).",
+   "source_type": "video",
+   "video_timestamp": "0:31",
+   "source_url": "https://x.com/gabrielchua/status/2135927323971232018",
+   "source_id": "x-2135927323971232018",
+   "tags": [
+    "codex",
+    "desktop app",
+    "context",
+    "threads",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135927323971232018-4",
+   "posted_at": "2026-12-24T02:35:32Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "title": "Organize the Codex sidebar with custom sections or chat commands",
+   "tip": "Click the sidebar menu next to a chat and choose `+ New section` to group related chats and projects by drag-and-drop, or prompt Codex directly to manage its own workspace—such as 'Pin this report, and rename this thread'—to create a Pinned section and rename the active chat automatically.",
+   "source_type": "video",
+   "video_timestamp": "0:44",
+   "source_url": "https://x.com/gabrielchua/status/2135927323971232018",
+   "source_id": "x-2135927323971232018",
+   "tags": [
+    "codex",
+    "desktop app",
+    "sidebar",
+    "organization",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135824420178682339-1",
+   "posted_at": "2026-12-23T19:46:38Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-23",
+   "topic": "Agents & security",
+   "subcategory": "Persistent agents",
+   "title": "Customize prebuilt Agents API reviewers for CI diagnosis, code review, and security review",
+   "tip": "The Agents API beta offers three customizable prebuilt agents: pass a repo and completed GitHub Actions run ID to the CI diagnosis agent (it compares the first relevant log error against comparable runs and rechecks attempt number and commit SHA on reruns); use the code review agent to trace the same input at merge base vs. PR head for callers and guards; and give the security review agent the PR diff, merge-base/head SHAs, and allowed paths to check reachability, new access, and safeguards. For mechanical PR reviews, put plain-text risk rules in a repo file (like OpenAI's `TEMPEST.md`) so low-risk changes auto-review while sensitive logic requires a code owner.",
+   "source_type": "video",
+   "video_timestamp": "3:43",
+   "source_url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+   "source_id": "x-2135824420178682339",
+   "related_urls": [
+    "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis",
+    "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+    "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review"
+   ],
+   "tags": [
+    "agents api",
+    "ci",
+    "code review",
+    "security review",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135824420178682339-2",
+   "posted_at": "2026-12-23T19:46:38Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-23",
+   "topic": "Agents & security",
+   "subcategory": "Persistent agents",
+   "title": "Measure agent reliability by full session outcomes, not per-turn success",
+   "tip": "High single-turn success rates can hide poor end-to-end reliability: if a five-step agent workflow passes four turns and fails on the fifth, the entire session outcome is lost. Evaluate and optimize long-running agents on full session completion rather than individual turn metrics.",
+   "source_type": "video",
+   "video_timestamp": "4:54",
+   "source_url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+   "source_id": "x-2135824420178682339",
+   "tags": [
+    "agents api",
+    "evals",
+    "reliability",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135824420178682339-3",
+   "posted_at": "2026-12-23T19:46:38Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-23",
+   "topic": "Agents & security",
+   "subcategory": "Persistent agents",
+   "title": "Use Code Mode in the Agents API to fan out parallel tool calls",
+   "tip": "Instead of sequential tool calls that wait for each response one by one, the Agents API's Code Mode has the model write a JavaScript block executed inside the harness—allowing an agent to fan out many tool calls (such as 20 log queries with different arguments) in parallel and synthesize the results in one step.",
+   "source_type": "video",
+   "video_timestamp": "5:51",
+   "source_url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+   "source_id": "x-2135824420178682339",
+   "tags": [
+    "agents api",
+    "code mode",
+    "tool calling",
+    "parallelism",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135759844418154535-1",
+   "posted_at": "2026-12-23T15:30:02Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Plugins & design workflows",
+   "title": "Keep Codex skills as an interface layer instead of hardcoding tasks",
+   "tip": "When writing a Codex skill for hardware or external tools, don't hardcode specific task procedures into the skill itself. Keep the skill focused on what tools exist, what the system looks like, and how to read sensors or cameras, and leave the actual task instructions in the user's prompt.",
+   "source_type": "video",
+   "video_timestamp": "4:43",
+   "source_url": "https://x.com/gabrielchua/status/2135759844418154535",
+   "source_id": "x-2135759844418154535",
+   "credit": "Hebbian Robotics (@brandon1, @kstonekuan)",
+   "tags": [
+    "skills",
+    "codex",
+    "astra",
+    "architecture",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135759844418154535-2",
+   "posted_at": "2026-12-23T15:30:02Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "title": "Pair qualitative goals with explicit time budgets in Persistent mode",
+   "tip": "For complex, high-fidelity iterations in GPT-6.3 Astra's Persistent mode, combine a qualitative target with a strict time budget (e.g., 'this is great but you can make it 100x more realistic, you have a time budget of 15 minutes to do so') and iterate with natural-language feedback in the same context window so Astra retains prior calibration and work.",
+   "source_type": "video",
+   "video_timestamp": "7:22",
+   "source_url": "https://x.com/gabrielchua/status/2135759844418154535",
+   "source_id": "x-2135759844418154535",
+   "credit": "Hebbian Robotics (@brandon1, @kstonekuan)",
+   "tags": [
+    "persistent mode",
+    "astra",
+    "prompting",
+    "time budget",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135759844418154535-3",
+   "posted_at": "2026-12-23T15:30:02Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "Agents & security",
+   "subcategory": "Persistent agents",
+   "title": "Expose internal state telemetry so GPT-6.3 Astra can self-debug failures",
+   "tip": "Don't limit an agent to external outputs or camera feeds alone—expose internal state telemetry (such as servo motor states when a robot arm hits a tracking limit) as a readable tool so GPT-6.3 Astra can diagnose why an action fell short and adjust automatically.",
+   "source_type": "video",
+   "video_timestamp": "9:52",
+   "source_url": "https://x.com/gabrielchua/status/2135759844418154535",
+   "source_id": "x-2135759844418154535",
+   "credit": "Hebbian Robotics (@brandon1, @kstonekuan)",
+   "tags": [
+    "astra",
+    "debugging",
+    "telemetry",
+    "agents",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135759844418154535-4",
+   "posted_at": "2026-12-23T15:30:02Z",
+   "author": "gabrielchua",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Large builds & agent fleets",
+   "title": "Coordinate concurrent GPT-6.3 Astra agents with non-overlapping roles and explicit hand-offs",
+   "tip": "When running multiple independent GPT-6.3 Astra agents in a shared space without direct messaging, assign non-overlapping responsibilities and instruct each to observe the other's state to avoid collisions; when one agent controls multiple workers, define explicit staging and hand-off rules in the prompt.",
+   "source_type": "video",
+   "video_timestamp": "0:47",
+   "source_url": "https://x.com/gabrielchua/status/2135759844418154535",
+   "source_id": "x-2135759844418154535",
+   "credit": "Hebbian Robotics (@brandon1, @kstonekuan)",
+   "tags": [
+    "multi-agent",
+    "astra",
+    "prompting",
+    "coordination",
+    "video"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135893530501685493-1",
+   "posted_at": "2026-12-24T00:21:15Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-23",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "title": "Generate and sync layered stereo audio in ChatGPT and Codex",
+   "tip": "ChatGPT (all paid plans on desktop and web) and Codex now tap into a dedicated sound generation model for stereo sound effects, ambience, instrumental music, and speech. Pair it with GPT-6.3 Astra—which can see and hear scenes—to sync generated clips to visual cues across games, animations, and videos.",
+   "source_type": "video",
+   "source_url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+   "source_id": "x-2135893530501685493",
+   "related_urls": [
+    "https://deploymentsafety.openai.com/sound"
+   ],
+   "tags": [
+    "sound",
+    "audio",
+    "astra",
+    "codex",
+    "chatgpt"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136150396171358680-1",
+   "posted_at": "2026-12-24T17:21:56Z",
+   "author": "reach_vb",
+   "date": "2026-12-24",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "title": "Score video footage in Codex by scrubbing audio first and running two review rounds",
+   "tip": "To generate synced sound design for existing video with GPT-6.3 Astra and Codex's sound model, strip the original audio track off the footage first, describe the desired narrative and pacing structure in chat, and do two review rounds on the generated audio clips to refine timing and layering (used to produce 41 synced sounds for NASA launch footage).",
+   "source_type": "post",
+   "source_url": "https://x.com/reach_vb/status/2136150396171358680",
+   "related_urls": [
+    "https://x.com/reach_vb/status/2136121439979700497"
+   ],
+   "tags": [
+    "sound",
+    "audio",
+    "codex",
+    "astra",
+    "workflow"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25",
+   "source_id": "x-2136150396171358680"
+  },
+  {
+   "id": "x-2135918114684481769-1",
+   "posted_at": "2026-12-24T01:58:56Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-23",
+   "topic": "ChatGPT features",
+   "subcategory": "Use cases & starter prompts",
+   "title": "Structure long autonomous research prompts in Persistent mode with interview, citation, and screenshot steps",
+   "tip": "For deep personal research builds in GPT-6.3 Astra Persistent mode (such as an interactive family history site), structure the prompt in clear stages: interview you first with targeted follow-ups, research public records equally across branches, build an interactive searchable UI, enforce research integrity (cite every claim, distinguish confirmed facts from probable links, never invent missing details, protect living relatives' privacy), and instruct the agent to work autonomously while sharing progress screenshots and only pausing when personal knowledge unlocks a lead.",
+   "source_type": "post",
+   "source_url": "https://x.com/TheRealAdamG/status/2135918114684481769",
+   "related_urls": [
+    "https://x.com/TheRealAdamG/status/2136140346145022401"
+   ],
+   "tags": [
+    "persistent mode",
+    "astra",
+    "prompting",
+    "research"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25",
+   "source_id": "x-2135918114684481769"
+  },
+  {
+   "id": "x-2136158943533760668-1",
+   "posted_at": "2026-12-24T17:55:54Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-24",
+   "topic": "ChatGPT features",
+   "subcategory": "App layout & navigation",
+   "title": "Run an unpersonalized ChatGPT search without changing account settings",
+   "tip": "To run a single ChatGPT web search without Memory, custom instructions, or plugins affecting query generation and ranking, start a Temporary Chat and choose **Unpersonalized** before sending your first message. For persistent changes, toggle Memory under `Settings → Personalization → Memory` (turning off 'Reference saved memories' also disables 'Reference chat history') and manage device location under `Settings → Data controls → Location`, or name a region directly in your prompt.",
+   "source_type": "post",
+   "source_url": "https://x.com/TheRealAdamG/status/2136158943533760668",
+   "related_urls": [
+    "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+   ],
+   "tags": [
+    "chatgpt search",
+    "memory",
+    "personalization",
+    "temporary chat"
+   ],
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25",
+   "source_id": "x-2136158943533760668"
   }
  ],
  "sources": [
@@ -8957,6 +9324,96 @@
    "date": "2026-12-22",
    "added_at": "2026-12-23T05:14:52-07:00",
    "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135927323971232018",
+   "type": "video",
+   "title": "Five Codex desktop app features for staying in the flow",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2135927323971232018",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Feedback & app",
+   "duration_s": 74,
+   "summary_status": "done",
+   "summary": "@gabrielchua walks through five Codex desktop app workflow features: Appshots (screenshot plus extracted text via View text), spawning parallel threads from chat, referencing past threads via drag-and-drop or @-mentions, creating custom sidebar sections, and prompting Codex to pin and rename threads.",
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135824420178682339",
+   "type": "video",
+   "title": "Prebuilt agents in the Agents API beta (CI diagnosis, code review, security review)",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+   "date": "2026-12-23",
+   "topic": "Agents & security",
+   "subcategory": "Persistent agents",
+   "duration_s": 549,
+   "summary_status": "done",
+   "summary": "@OpenAIDevs introduces three customizable prebuilt agents in the Agents API beta (CI diagnosis, code review, security review) and shares how OpenAI runs internal agents (Maxwell for Slack triage, Tempest with TEMPEST.md rules, Scully for flaky-test CI diagnosis), session-level reliability metrics, checkpointing, and Code Mode for parallel JavaScript tool orchestration.",
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135759844418154535",
+   "type": "video",
+   "title": "Building robot-use agents with GPT-6.3 Astra and Codex (Hebbian Robotics)",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2135759844418154535",
+   "date": "2026-12-23",
+   "topic": "Codex",
+   "subcategory": "Large builds & agent fleets",
+   "duration_s": 701,
+   "summary_status": "done",
+   "summary": "@gabrielchua interviews Hebbian Robotics (@brandon1 and @kstonekuan) on building robot-use agents with GPT-6.3 Astra and Codex, covering keeping skills as interface layers, pairing qualitative goals with time budgets in Persistent mode, exposing internal hardware telemetry for self-debugging, and coordinating concurrent agents with clear roles and hand-offs.",
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135893530501685493",
+   "type": "video",
+   "title": "Improved sound generation in ChatGPT and Codex",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+   "date": "2026-12-23",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "duration_s": 67,
+   "summary_status": "done",
+   "summary": "@OpenAIDevs announces a dedicated sound generation model in ChatGPT (paid plans on desktop and web) and Codex for layering stereo sound effects, ambience, instrumental music, and speech—especially effective when paired with GPT-6.3 Astra's audio/video understanding to sync audio to visual cues. The 67s clip is an audio/visual demo reel.",
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136150396171358680",
+   "type": "post",
+   "title": null,
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2136150396171358680",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135918114684481769",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2135918114684481769",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136158943533760668",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2136158943533760668",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:16:15-07:00",
+   "edition": "2026-12-25"
   }
  ],
  "schema_version": 2

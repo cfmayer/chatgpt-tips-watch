@@ -5,8 +5,97 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-23T05:14:52-07:00</updated>
+  <updated>2026-12-25T05:16:15-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › App layout &amp; navigation: Run an unpersonalized ChatGPT search without changing account settings</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136158943533760668"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2136158943533760668"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136158943533760668</id>
+    <published>2026-12-24T17:55:54Z</published>
+    <updated>2026-12-25T05:16:15-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>• Run an unpersonalized ChatGPT search without changing account settings: To run a single ChatGPT web search without Memory, custom instructions, or plugins affecting query generation and ranking, start a Temporary Chat and choose **Unpersonalized** before sending your first message. For persistent changes, toggle Memory under `Settings → Personalization → Memory` (turning off &#x27;Reference saved memories&#x27; also disables &#x27;Reference chat history&#x27;) and manage device location under `Settings → Data controls → Location`, or name a region directly in your prompt. (Source: https://x.com/TheRealAdamG/status/2136158943533760668)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: Score video footage in Codex by scrubbing audio first and running two review rounds</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136150396171358680"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2136150396171358680"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136150396171358680</id>
+    <published>2026-12-24T17:21:56Z</published>
+    <updated>2026-12-25T05:16:15-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>• Score video footage in Codex by scrubbing audio first and running two review rounds: To generate synced sound design for existing video with GPT-6.3 Astra and Codex&#x27;s sound model, strip the original audio track off the footage first, describe the desired narrative and pacing structure in chat, and do two review rounds on the generated audio clips to refine timing and layering (used to produce 41 synced sounds for NASA launch footage). (Source: https://x.com/reach_vb/status/2136150396171358680)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Feedback &amp; app: Five Codex desktop app features for staying in the flow</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135927323971232018"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2135927323971232018"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135927323971232018</id>
+    <published>2026-12-24T02:35:32Z</published>
+    <updated>2026-12-25T05:16:15-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>@gabrielchua walks through five Codex desktop app workflow features: Appshots (screenshot plus extracted text via View text), spawning parallel threads from chat, referencing past threads via drag-and-drop or @-mentions, creating custom sidebar sections, and prompting Codex to pin and rename threads.
+• 0:04 Capture screenshots with underlying text using Codex Appshots: Use Appshots in the Codex desktop app to capture a screenshot together with its extracted screen text (inspectable via &#x27;View text&#x27; on the preview). Trigger it with the desktop shortcut (⌘⇧⌥ + Appshot key on Mac; ⊞⇧Alt + Appshot key on Windows), then drop an Appshot of a failing test or UI error straight into a chat and ask Codex to fix it and add a regression test.
+• 0:18 Spin up parallel threads directly from an active Codex chat: Ask Codex inside an ongoing conversation to start a separate thread for a side task (for example, &#x27;Start a new chat for code review. Could a late scan also hide a return?&#x27;). Codex spawns parallel working threads and shows inline status bubbles for each sub-task without derailing your main thread.
+• 0:31 Reference earlier Codex threads via drag-and-drop or @-mentions: Pull context from prior chats into a new prompt either by dragging a thread from the sidebar straight into the input box or by typing `@` and picking the thread from the autocomplete menu (e.g., combining a design thread and a bug-fix thread in one prompt).
+• 0:44 Organize the Codex sidebar with custom sections or chat commands: Click the sidebar menu next to a chat and choose `+ New section` to group related chats and projects by drag-and-drop, or prompt Codex directly to manage its own workspace—such as &#x27;Pin this report, and rename this thread&#x27;—to create a Pinned section and rename the active chat automatically. (Source: https://x.com/gabrielchua/status/2135927323971232018)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Use cases &amp; starter prompts: Structure long autonomous research prompts in Persistent mode with interview, citation, and screenshot steps</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135918114684481769"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2135918114684481769"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135918114684481769</id>
+    <published>2026-12-24T01:58:56Z</published>
+    <updated>2026-12-25T05:16:15-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>• Structure long autonomous research prompts in Persistent mode with interview, citation, and screenshot steps: For deep personal research builds in GPT-6.3 Astra Persistent mode (such as an interactive family history site), structure the prompt in clear stages: interview you first with targeted follow-ups, research public records equally across branches, build an interactive searchable UI, enforce research integrity (cite every claim, distinguish confirmed facts from probable links, never invent missing details, protect living relatives&#x27; privacy), and instruct the agent to work autonomously while sharing progress screenshots and only pausing when personal knowledge unlocks a lead. (Source: https://x.com/TheRealAdamG/status/2135918114684481769)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: Improved sound generation in ChatGPT and Codex</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135893530501685493"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2135893530501685493"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135893530501685493</id>
+    <published>2026-12-24T00:21:15Z</published>
+    <updated>2026-12-25T05:16:15-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>@OpenAIDevs announces a dedicated sound generation model in ChatGPT (paid plans on desktop and web) and Codex for layering stereo sound effects, ambience, instrumental music, and speech—especially effective when paired with GPT-6.3 Astra&#x27;s audio/video understanding to sync audio to visual cues. The 67s clip is an audio/visual demo reel.
+• Generate and sync layered stereo audio in ChatGPT and Codex: ChatGPT (all paid plans on desktop and web) and Codex now tap into a dedicated sound generation model for stereo sound effects, ambience, instrumental music, and speech. Pair it with GPT-6.3 Astra—which can see and hear scenes—to sync generated clips to visual cues across games, animations, and videos. (Source: https://x.com/OpenAIDevs/status/2135893530501685493)</summary>
+  </entry>
+  <entry>
+    <title>Agents &amp; security › Persistent agents: Prebuilt agents in the Agents API beta (CI diagnosis, code review, security review)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135824420178682339"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2135824420178682339"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135824420178682339</id>
+    <published>2026-12-23T19:46:38Z</published>
+    <updated>2026-12-25T05:16:15-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>@OpenAIDevs introduces three customizable prebuilt agents in the Agents API beta (CI diagnosis, code review, security review) and shares how OpenAI runs internal agents (Maxwell for Slack triage, Tempest with TEMPEST.md rules, Scully for flaky-test CI diagnosis), session-level reliability metrics, checkpointing, and Code Mode for parallel JavaScript tool orchestration.
+• 3:43 Customize prebuilt Agents API reviewers for CI diagnosis, code review, and security review: The Agents API beta offers three customizable prebuilt agents: pass a repo and completed GitHub Actions run ID to the CI diagnosis agent (it compares the first relevant log error against comparable runs and rechecks attempt number and commit SHA on reruns); use the code review agent to trace the same input at merge base vs. PR head for callers and guards; and give the security review agent the PR diff, merge-base/head SHAs, and allowed paths to check reachability, new access, and safeguards. For mechanical PR reviews, put plain-text risk rules in a repo file (like OpenAI&#x27;s `TEMPEST.md`) so low-risk changes auto-review while sensitive logic requires a code owner.
+• 4:54 Measure agent reliability by full session outcomes, not per-turn success: High single-turn success rates can hide poor end-to-end reliability: if a five-step agent workflow passes four turns and fails on the fifth, the entire session outcome is lost. Evaluate and optimize long-running agents on full session completion rather than individual turn metrics.
+• 5:51 Use Code Mode in the Agents API to fan out parallel tool calls: Instead of sequential tool calls that wait for each response one by one, the Agents API&#x27;s Code Mode has the model write a JavaScript block executed inside the harness—allowing an agent to fan out many tool calls (such as 20 log queries with different arguments) in parallel and synthesize the results in one step. (Source: https://x.com/OpenAIDevs/status/2135824420178682339)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Large builds &amp; agent fleets: Building robot-use agents with GPT-6.3 Astra and Codex (Hebbian Robotics)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135759844418154535"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2135759844418154535"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135759844418154535</id>
+    <published>2026-12-23T15:30:02Z</published>
+    <updated>2026-12-25T05:16:15-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>@gabrielchua interviews Hebbian Robotics (@brandon1 and @kstonekuan) on building robot-use agents with GPT-6.3 Astra and Codex, covering keeping skills as interface layers, pairing qualitative goals with time budgets in Persistent mode, exposing internal hardware telemetry for self-debugging, and coordinating concurrent agents with clear roles and hand-offs.
+• 0:47 Coordinate concurrent GPT-6.3 Astra agents with non-overlapping roles and explicit hand-offs: When running multiple independent GPT-6.3 Astra agents in a shared space without direct messaging, assign non-overlapping responsibilities and instruct each to observe the other&#x27;s state to avoid collisions; when one agent controls multiple workers, define explicit staging and hand-off rules in the prompt.
+• 4:43 Keep Codex skills as an interface layer instead of hardcoding tasks: When writing a Codex skill for hardware or external tools, don&#x27;t hardcode specific task procedures into the skill itself. Keep the skill focused on what tools exist, what the system looks like, and how to read sensors or cameras, and leave the actual task instructions in the user&#x27;s prompt.
+• 7:22 Pair qualitative goals with explicit time budgets in Persistent mode: For complex, high-fidelity iterations in GPT-6.3 Astra&#x27;s Persistent mode, combine a qualitative target with a strict time budget (e.g., &#x27;this is great but you can make it 100x more realistic, you have a time budget of 15 minutes to do so&#x27;) and iterate with natural-language feedback in the same context window so Astra retains prior calibration and work.
+• 9:52 Expose internal state telemetry so GPT-6.3 Astra can self-debug failures: Don&#x27;t limit an agent to external outputs or camera feeds alone—expose internal state telemetry (such as servo motor states when a robot arm hits a tracking limit) as a readable tool so GPT-6.3 Astra can diagnose why an action fell short and adjust automatically. (Source: https://x.com/gabrielchua/status/2135759844418154535)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Skydive: Tell Skydive to close finished browser tabs via Settings &gt; Skydive</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2135670466220310730"/>
@@ -649,88 +738,5 @@
 • Stop Skydive or take back control instantly: Stop and exit at any time with the on-screen stop button, by pressing Escape twice, or with the same shortcut that starts a session. Moving your own mouse takes control, since Skydive always puts user input ahead of its own. It also asks for your review and pauses a few seconds before actions like sending a message or permanently deleting files.
 • Have Skydive teach you on screen, and restyle its overlay: Skydive can draw text, sketches and annotations on an overlay above your apps. Ask it to teach you something, such as how to use layer masks in a photo editor, and it can circle where to click. It can also answer in on-screen text, which iterates faster than turn-by-turn voice. Ask it to change the overlay&#x27;s background or text color to suit you.
 • Budget Skydive hours: it uses your ChatGPT and Codex limits, even while listening: Skydive draws on your existing ChatGPT and Codex usage while taking actions or listening. If you spent your whole allowance on it, OpenAI&#x27;s estimates are: Pro 100 about 5 hours/week, Pro 200 10 hours, Pro 500 25 hours on Default or 2.7 hours on Fastest, Business Premium 5 hours. Fastest model speed is Pro 500 only. You can also set its mouse speed slower, to follow its clicks, or faster. (Source: https://x.com/TheRealAdamG/status/2132566045269340205)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Hello from Skydive</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132561200055787682"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2132561200055787682"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132561200055787682</id>
-    <published>2026-12-14T19:39:45Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>reach_vb has Skydive write a big hello, sort desktop files into folders while explaining its grouping, open Chrome and draft a post.
-• 0:41 Ask Skydive to explain its plan while it keeps working: reach_vb asks Skydive to organize a cluttered desktop into folders, tells it mid-task to be as fast as possible, and asks how it is grouping the files while it keeps going. (Source: https://x.com/reach_vb/status/2132561200055787682)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Steer Skydive mid-task, and point it at dev chores</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132559140262416852"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2132559140262416852"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132559140262416852</id>
-    <published>2026-12-14T19:31:34Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Steer Skydive mid-task, and point it at dev chores: Skydive works in ChatGPT and Codex. Watch it work and jump in at any point by voice or text to change what it does next. OpenAI Developers suggests using it to dig through a cloud console, test a local build, and navigate unfamiliar tools. (Source: https://x.com/OpenAIDevs/status/2132559140262416852)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Introducing Skydive in ChatGPT</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132557293476823050"/>
-    <link rel="related" href="https://x.com/OpenAI/status/2132557293476823050"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132557293476823050</id>
-    <published>2026-12-14T19:24:14Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@OpenAI</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Launch film: Skydive manages a calendar, reads a handwritten recipe from the webcam, triages email, explores a trail map, edits a shader by voice and attaches screenshots and recordings to replies.
-• 0:22 Hold paper up to the camera and ask Skydive to act on it: In OpenAI&#x27;s launch video, a handwritten recipe is held up to the webcam with the request to read it, make a list of the ingredients and order them online, and a list of the ingredients appears. (Source: https://x.com/OpenAI/status/2132557293476823050)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Skydive demo by @baynkr</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132552072709206345"/>
-    <link rel="related" href="https://x.com/danshipper/status/2132552072709206345"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132552072709206345</id>
-    <published>2026-12-14T19:03:29Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@danshipper</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Voice-driven demo: annotating a chart in TradingView, finding a recent article in Slack, having Skydive ask ChatGPT a question, and building a grocery list from vague instructions.
-• 0:45 Talk to Skydive about what&#x27;s on screen: Skydive understands context from your screen, so you can say things like &quot;help me set this up&quot; or &quot;circle that&quot; instead of naming each element. In @baynkr&#x27;s demo, a casual request for an interesting article shared in the last two days became a filtered Slack search. (Source: https://x.com/danshipper/status/2132552072709206345)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Chat + Work &amp; usage: Chat and Work are now one ChatGPT experience</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132537083780825269"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2132537083780825269"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132537083780825269</id>
-    <published>2026-12-14T18:03:56Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Announcement clip: a pelican bikes past a Chat/Work fork onto one ChatGPT road, with a brief glimpse of Skydive settings and a livestream title card.
-• Use the reasoning slider, then drop back to Instant: With Chat and Work merged into one ChatGPT experience, Instant can automatically use higher reasoning for complex tasks. Use the slider to choose how deeply ChatGPT thinks about a task, then switch back to Instant for a follow-up. With higher reasoning, any model can use ChatGPT&#x27;s built-in browser and create or edit files in the cloud.
-• Instant text chats are free of your usage allowance: In the unified Chat &amp; Work experience, ChatGPT and Codex share one usage allowance, while Instant text chats are unlimited and don&#x27;t count against it. You keep every model on your plan and can still choose which one to use. (Source: https://x.com/ChatGPT/status/2132537083780825269)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Large builds &amp; agent fleets: Ask Codex to raise its subagent limit and turn on Persistent mode</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327938427425201"/>
-    <link rel="related" href="https://x.com/thsottiaux/status/2132327938427425201"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327938427425201</id>
-    <published>2026-12-14T04:12:51Z</published>
-    <updated>2026-12-14T05:15:29-07:00</updated>
-    <author><name>@thsottiaux</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>• Ask Codex to raise its subagent limit and turn on Persistent mode: thsottiaux&#x27;s suggestion: run this in Codex: &quot;change my system settings to allow 128 subagents and to use persistent mode&quot;. To go further, have Codex locate the active global Codex instructions file (respecting custom paths and overrides, creating AGENTS.md if necessary) and append, without removing existing content: &quot;Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.&quot; (Source: https://x.com/thsottiaux/status/2132327938427425201)</summary>
-  </entry>
-  <entry>
-    <title>Models › Audio &amp; video understanding: xQc&#x27;s dodge roll, turned into a game animation by Codex</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327486491156502"/>
-    <link rel="related" href="https://x.com/alexmichael/status/2132327486491156502"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132327486491156502</id>
-    <published>2026-12-14T04:11:04Z</published>
-    <updated>2026-12-14T05:15:29-07:00</updated>
-    <author><name>@alexmichael</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>xQc performs a dodge roll on camera, attaches the clip in his agent workspace with a prompt asking for a new roll animation that matches his move when he hits shift, and then plays the game as his knight performs the same clumsy somersault.
-• 0:31 Film a motion and have Codex turn it into a game animation: With GPT-6.3 Astra&#x27;s native video understanding, a video can be the prompt: streamer xQc filmed himself doing a dodge roll, attached the clip, and asked Codex for a new roll animation that matches his move exactly, triggered by the shift key. Minutes later his game knight rolled the same way. (Source: https://x.com/alexmichael/status/2132327486491156502)</summary>
   </entry>
 </feed>
