@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-25T05:16:15-07:00",
+ "last_run": "2026-12-26T05:05:47-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -310,6 +310,14 @@
    "window": "2026-12-23T12:14:52Z/2026-12-25T12:11:07Z",
    "tips_added": 15,
    "sources_added": 7,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-26T05:05:47-07:00",
+   "edition": "2026-12-26",
+   "window": "2026-12-25T12:16:15Z/2026-12-26T12:03:11Z",
+   "tips_added": 1,
+   "sources_added": 1,
    "source_summaries_updated": 0
   }
  ],
@@ -7391,6 +7399,30 @@
    "added_at": "2026-12-25T05:16:15-07:00",
    "edition": "2026-12-25",
    "source_id": "x-2136158943533760668"
+  },
+  {
+   "id": "x-2136570576609399208-1",
+   "posted_at": "2026-12-25T21:11:35Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-25",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "title": "Connect Google Drive via MCP so GPT-6.3 Astra can turn existing archives into a ChatGPT Site",
+   "tip": "Put existing research files or personal archives (such as digitized family history notes) on an accessible drive like Google Drive connected via MCP—GPT-6.3 Astra can read and build directly from those source files, and turn the entire collection into a browsable ChatGPT Site.",
+   "source_type": "post",
+   "source_url": "https://x.com/TheRealAdamG/status/2136570576609399208",
+   "related_urls": [
+    "https://x.com/pnashjenkins/status/2136246139846586816"
+   ],
+   "tags": [
+    "sites",
+    "mcp",
+    "google drive",
+    "astra"
+   ],
+   "added_at": "2026-12-26T05:05:47-07:00",
+   "edition": "2026-12-26",
+   "source_id": "x-2136570576609399208"
   }
  ],
  "sources": [
@@ -9414,6 +9446,16 @@
    "date": "2026-12-24",
    "added_at": "2026-12-25T05:16:15-07:00",
    "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136570576609399208",
+   "type": "post",
+   "title": null,
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2136570576609399208",
+   "date": "2026-12-25",
+   "added_at": "2026-12-26T05:05:47-07:00",
+   "edition": "2026-12-26"
   }
  ],
  "schema_version": 2

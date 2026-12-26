@@ -5,8 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-25T05:16:15-07:00</updated>
+  <updated>2026-12-26T05:05:47-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Sites: Connect Google Drive via MCP so GPT-6.3 Astra can turn existing archives into a ChatGPT Site</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136570576609399208"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2136570576609399208"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136570576609399208</id>
+    <published>2026-12-25T21:11:35Z</published>
+    <updated>2026-12-26T05:05:47-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>• Connect Google Drive via MCP so GPT-6.3 Astra can turn existing archives into a ChatGPT Site: Put existing research files or personal archives (such as digitized family history notes) on an accessible drive like Google Drive connected via MCP—GPT-6.3 Astra can read and build directly from those source files, and turn the entire collection into a browsable ChatGPT Site. (Source: https://x.com/TheRealAdamG/status/2136570576609399208)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › App layout &amp; navigation: Run an unpersonalized ChatGPT search without changing account settings</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136158943533760668"/>
@@ -724,19 +735,5 @@
     <category term="edition-2026-12-15"/>
     <summary>Accessibility story: Steve Way, who has limited mobility, edits a video in Premiere Pro entirely by voice with Skydive, from cuts and color to audio levels and export.
 • 0:25 Edit video entirely by voice with relative commands: Steve Way and Danny Kurtzman edit in Premiere Pro only by talking: &quot;Put the playhead at 15 minutes and 50 seconds&quot;, &quot;Cut there&quot;, &quot;Take what we just cut and move it to a new sequence&quot;, then relative follow-ups like &quot;Go 10 more&quot; and &quot;No, I don&#x27;t like that. Go back.&quot; Skydive tracks the context between requests. (Source: https://x.com/OpenAI/status/2132580140375040288)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Meet Skydive (OpenAI)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132566045269340205"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2132566045269340205"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132566045269340205</id>
-    <published>2026-12-14T19:59:01Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Start a Skydive session: Update the ChatGPT desktop app for Mac to the latest version. The first time, click the new Skydive icon in the bottom-left corner of the app, to the right of your profile. After that, start a session from the Skydive icon in ChatGPT, the same icon in your dock, or a keyboard shortcut. You can type or talk, and switch between text and voice in the same session.
-• Stop Skydive or take back control instantly: Stop and exit at any time with the on-screen stop button, by pressing Escape twice, or with the same shortcut that starts a session. Moving your own mouse takes control, since Skydive always puts user input ahead of its own. It also asks for your review and pauses a few seconds before actions like sending a message or permanently deleting files.
-• Have Skydive teach you on screen, and restyle its overlay: Skydive can draw text, sketches and annotations on an overlay above your apps. Ask it to teach you something, such as how to use layer masks in a photo editor, and it can circle where to click. It can also answer in on-screen text, which iterates faster than turn-by-turn voice. Ask it to change the overlay&#x27;s background or text color to suit you.
-• Budget Skydive hours: it uses your ChatGPT and Codex limits, even while listening: Skydive draws on your existing ChatGPT and Codex usage while taking actions or listening. If you spent your whole allowance on it, OpenAI&#x27;s estimates are: Pro 100 about 5 hours/week, Pro 200 10 hours, Pro 500 25 hours on Default or 2.7 hours on Fastest, Business Premium 5 hours. Fastest model speed is Pro 500 only. You can also set its mouse speed slower, to follow its clicks, or faster. (Source: https://x.com/TheRealAdamG/status/2132566045269340205)</summary>
   </entry>
 </feed>
