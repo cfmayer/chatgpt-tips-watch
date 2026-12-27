@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-26T05:05:47-07:00",
+ "last_run": "2026-12-27T05:10:41-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -318,6 +318,14 @@
    "window": "2026-12-25T12:16:15Z/2026-12-26T12:03:11Z",
    "tips_added": 1,
    "sources_added": 1,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-27T05:10:41-07:00",
+   "edition": "2026-12-27",
+   "window": "2026-12-26/2026-12-27",
+   "tips_added": 4,
+   "sources_added": 2,
    "source_summaries_updated": 0
   }
  ],
@@ -7423,6 +7431,101 @@
    "added_at": "2026-12-26T05:05:47-07:00",
    "edition": "2026-12-26",
    "source_id": "x-2136570576609399208"
+  },
+  {
+   "id": "x-2136946469345354053-1",
+   "posted_at": "2026-12-26T22:05:15Z",
+   "author": "reach_vb",
+   "date": "2026-12-26",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "One plain-language prompt plus a few feedback rounds built a 3D product museum site",
+   "tip": "Describe the whole site in one conversational message: the subject (every Club-Mate flavor, including seasonal ones), hyper-realistic 3D models, permission to write its own C++ rendering engine, an ultra-minimalistic layout for viewing each bottle from different angles, and the copy rule \"make sure each word that you put on the site justifies its existence.\" The run worked for 16m 27s; @reach_vb then refined it over a few rounds of feedback. He says dedicated copywriting and design skills help, but this prompt alone gets about 95% of the way there.",
+   "source_type": "post",
+   "source_url": "https://x.com/reach_vb/status/2136946469345354053",
+   "source_id": "x-2136844148653338708",
+   "related_urls": [
+    "https://club-mate-bottle-archive.reach-vb.chatgpt.site"
+   ],
+   "tags": [
+    "prompting",
+    "3d",
+    "sites",
+    "skills",
+    "astra"
+   ],
+   "added_at": "2026-12-27T05:10:41-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2136945881739821158-1",
+   "posted_at": "2026-12-26T22:02:55Z",
+   "author": "reach_vb",
+   "date": "2026-12-26",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Point out each revision's issues and let Astra iterate",
+   "tip": "Asked how much manual cleanup the glass bottles needed, @reach_vb said the build was three-shot: after each revision he pointed out the issues to the model and it iterated on them.",
+   "source_type": "post",
+   "source_url": "https://x.com/reach_vb/status/2136945881739821158",
+   "source_id": "x-2136844148653338708",
+   "tags": [
+    "iteration",
+    "feedback",
+    "3d",
+    "astra"
+   ],
+   "added_at": "2026-12-27T05:10:41-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2136844148653338708-1",
+   "posted_at": "2026-12-26T15:18:40Z",
+   "author": "reach_vb",
+   "date": "2026-12-26",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "title": "Astra can turn product photos into 3D models with a custom WebAssembly renderer",
+   "tip": "Astra turned photos into 3D models of 8 bottles across 7 Club-Mate flavours and wrote a custom C++ rendering engine that runs in the browser via WebAssembly. The whole project was built with Codex, including the showcase video of the rotating bottles.",
+   "source_type": "post",
+   "source_url": "https://x.com/reach_vb/status/2136844148653338708",
+   "source_id": "x-2136844148653338708",
+   "related_urls": [
+    "https://club-mate-bottle-archive.reach-vb.chatgpt.site"
+   ],
+   "tags": [
+    "3d",
+    "webassembly",
+    "c++",
+    "codex",
+    "astra"
+   ],
+   "added_at": "2026-12-27T05:10:41-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2136861857088692452-1",
+   "posted_at": "2026-12-26T16:29:02Z",
+   "author": "pvncher",
+   "date": "2026-12-26",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "title": "Have Astra's video understanding review generated motion",
+   "tip": "When a generated animation's high-speed motion feels lifeless, render it and have Astra review the clip with video understanding: @pvncher says it should be pretty good at catching motion issues like that.",
+   "source_type": "post",
+   "source_url": "https://x.com/pvncher/status/2136861857088692452",
+   "related_urls": [
+    "https://developers.openai.com/api/docs/guides/tools-video-understanding"
+   ],
+   "tags": [
+    "video understanding",
+    "animation",
+    "review",
+    "astra"
+   ],
+   "added_at": "2026-12-27T05:10:41-07:00",
+   "edition": "2026-12-27",
+   "source_id": "x-2136861857088692452"
   }
  ],
  "sources": [
@@ -9456,6 +9559,28 @@
    "date": "2026-12-25",
    "added_at": "2026-12-26T05:05:47-07:00",
    "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136844148653338708",
+   "type": "post",
+   "title": "Club-Mate 3D bottle museum built with Astra and Codex: the prompt and the iteration",
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2136844148653338708",
+   "date": "2026-12-26",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "added_at": "2026-12-27T05:10:41-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2136861857088692452",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2136861857088692452",
+   "date": "2026-12-26",
+   "added_at": "2026-12-27T05:10:41-07:00",
+   "edition": "2026-12-27"
   }
  ],
  "schema_version": 2

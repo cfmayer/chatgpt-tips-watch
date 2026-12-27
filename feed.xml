@@ -5,8 +5,32 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-26T05:05:47-07:00</updated>
+  <updated>2026-12-27T05:10:41-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Models › 3D &amp; game workflows: Club-Mate 3D bottle museum built with Astra and Codex: the prompt and the iteration</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136844148653338708"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2136844148653338708"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136844148653338708</id>
+    <published>2026-12-26T15:18:40Z</published>
+    <updated>2026-12-27T05:10:41-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>• Astra can turn product photos into 3D models with a custom WebAssembly renderer: Astra turned photos into 3D models of 8 bottles across 7 Club-Mate flavours and wrote a custom C++ rendering engine that runs in the browser via WebAssembly. The whole project was built with Codex, including the showcase video of the rotating bottles.
+• Point out each revision&#x27;s issues and let Astra iterate: Asked how much manual cleanup the glass bottles needed, @reach_vb said the build was three-shot: after each revision he pointed out the issues to the model and it iterated on them.
+• One plain-language prompt plus a few feedback rounds built a 3D product museum site: Describe the whole site in one conversational message: the subject (every Club-Mate flavor, including seasonal ones), hyper-realistic 3D models, permission to write its own C++ rendering engine, an ultra-minimalistic layout for viewing each bottle from different angles, and the copy rule &quot;make sure each word that you put on the site justifies its existence.&quot; The run worked for 16m 27s; @reach_vb then refined it over a few rounds of feedback. He says dedicated copywriting and design skills help, but this prompt alone gets about 95% of the way there. (Source: https://x.com/reach_vb/status/2136844148653338708)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: Have Astra&#x27;s video understanding review generated motion</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136861857088692452"/>
+    <link rel="related" href="https://x.com/pvncher/status/2136861857088692452"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136861857088692452</id>
+    <published>2026-12-26T16:29:02Z</published>
+    <updated>2026-12-27T05:10:41-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>• Have Astra&#x27;s video understanding review generated motion: When a generated animation&#x27;s high-speed motion feels lifeless, render it and have Astra review the clip with video understanding: @pvncher says it should be pretty good at catching motion issues like that. (Source: https://x.com/pvncher/status/2136861857088692452)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Sites: Connect Google Drive via MCP so GPT-6.3 Astra can turn existing archives into a ChatGPT Site</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136570576609399208"/>
@@ -712,28 +736,5 @@
     <author><name>@dkundel</name></author>
     <category term="edition-2026-12-15"/>
     <summary>• Ask Skydive to open Photo Booth so it can see you: dkundel&#x27;s tip: if you want Skydive to see what you are doing, ask it to pull up Photo Booth. Putting the camera feed on screen unlocks a whole range of use cases. (Source: https://x.com/dkundel/status/2132587881042731348)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Audit your own app so Skydive can drive it</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132586576387649994"/>
-    <link rel="related" href="https://x.com/sqs/status/2132586576387649994"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132586576387649994</id>
-    <published>2026-12-14T21:20:36Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@sqs</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Audit your own app so Skydive can drive it: Amp optimized its app for vision-based computer-use agents (text labels on buttons, an agent-friendly command palette, more recognizable outcomes) and tested the changes by running Skydive against a local build. Three prompts to try on your app: (1) &quot;Audit our UI for vision-based computer-use agents like OpenAI Skydive: surface text labels next to ambiguous icon-only buttons, replace hover-only actions with persistent menus or visible controls, make action outcomes immediately obvious on screen, and fix layout shifts or fleeting confirmations that cause misclicks.&quot; (2) &quot;Make our keyboard command palette the easiest way for an agent like OpenAI Skydive to operate the app: make every major action searchable in plain English, include enough context on each row to distinguish similarly named items, make the active selection unmistakable, and avoid shortcut collisions like double-Escape.&quot; (3) &quot;Inspect our app&#x27;s actual macOS Accessibility tree (not just Chromium or the DOM) and fix gaps for computer-use agents: ensure buttons and links expose working AXPress actions, eliminate unnamed AXUnknown elements and unlabeled text inputs, give repeated controls contextual names (such as &quot;Archive &lt;item&gt;&quot;), and expose accurate selected, expanded, and busy states.&quot; (Source: https://x.com/sqs/status/2132586576387649994)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Steve Way and Danny Kurtzman try Skydive</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132580140375040288"/>
-    <link rel="related" href="https://x.com/OpenAI/status/2132580140375040288"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132580140375040288</id>
-    <published>2026-12-14T20:55:01Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@OpenAI</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Accessibility story: Steve Way, who has limited mobility, edits a video in Premiere Pro entirely by voice with Skydive, from cuts and color to audio levels and export.
-• 0:25 Edit video entirely by voice with relative commands: Steve Way and Danny Kurtzman edit in Premiere Pro only by talking: &quot;Put the playhead at 15 minutes and 50 seconds&quot;, &quot;Cut there&quot;, &quot;Take what we just cut and move it to a new sequence&quot;, then relative follow-ups like &quot;Go 10 more&quot; and &quot;No, I don&#x27;t like that. Go back.&quot; Skydive tracks the context between requests. (Source: https://x.com/OpenAI/status/2132580140375040288)</summary>
   </entry>
 </feed>
