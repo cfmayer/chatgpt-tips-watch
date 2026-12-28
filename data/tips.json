@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-27T05:10:41-07:00",
+ "last_run": "2026-12-28T05:08:15-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -326,6 +326,14 @@
    "window": "2026-12-26/2026-12-27",
    "tips_added": 4,
    "sources_added": 2,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-28T05:08:15-07:00",
+   "edition": "2026-12-28",
+   "window": "2026-12-27/2026-12-28",
+   "tips_added": 3,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -7526,6 +7534,70 @@
    "added_at": "2026-12-27T05:10:41-07:00",
    "edition": "2026-12-27",
    "source_id": "x-2136861857088692452"
+  },
+  {
+   "id": "x-2137281341133664590-1",
+   "posted_at": "2026-12-27T20:15:55Z",
+   "author": "pvncher",
+   "date": "2026-12-27",
+   "topic": "Codex",
+   "subcategory": "Large builds & agent fleets",
+   "title": "Ask Astra to write self-contained delegation briefs when it hands work to other models",
+   "tip": "Astra works best with subagents that are forks of itself, which is the default in Codex. If you want it to delegate to other models instead, add instructions that push it to write self-contained delegation briefs, since a non-fork subagent doesn't share its context.",
+   "source_type": "post",
+   "source_url": "https://x.com/pvncher/status/2137281341133664590",
+   "tags": [
+    "subagents",
+    "delegation",
+    "astra",
+    "custom instructions"
+   ],
+   "added_at": "2026-12-28T05:08:15-07:00",
+   "edition": "2026-12-28",
+   "source_id": "x-2137281341133664590"
+  },
+  {
+   "id": "x-2137344298022478311-1",
+   "posted_at": "2026-12-28T00:26:05Z",
+   "author": "reach_vb",
+   "date": "2026-12-27",
+   "topic": "ChatGPT features",
+   "subcategory": "Use cases & starter prompts",
+   "title": "Ask ChatGPT to change a Mac setting you can't reach yourself",
+   "tip": "With a broken Touch Bar and screen brightness accidentally set to 0%, @reach_vb opened ChatGPT in a chat connected to his Mac and asked \"can you increase the brightness on my Mac\". It worked for 38 seconds, raised the brightness from 0% to 19%, and reported that it verified the change.",
+   "source_type": "post",
+   "source_url": "https://x.com/reach_vb/status/2137344298022478311",
+   "tags": [
+    "mac",
+    "computer use",
+    "settings"
+   ],
+   "added_at": "2026-12-28T05:08:15-07:00",
+   "edition": "2026-12-28",
+   "source_id": "x-2137344298022478311"
+  },
+  {
+   "id": "x-2137323677054349758-1",
+   "posted_at": "2026-12-27T23:04:08Z",
+   "author": "steipete",
+   "date": "2026-12-27",
+   "topic": "Codex",
+   "subcategory": "Prompting & reasoning effort",
+   "title": "Add the word \"visualize\" to get inline rendered visuals",
+   "tip": "Codex can render inline HTML visuals in chat, but it rarely triggers them on its own. @steipete says adding the word \"visualize\" to the prompt is what gets them to show up; he assumes the reluctance is a token-use tradeoff.",
+   "source_type": "post",
+   "source_url": "https://x.com/steipete/status/2137323677054349758",
+   "related_urls": [
+    "https://x.com/zeeg/status/2137308696934068572"
+   ],
+   "tags": [
+    "prompting",
+    "visualize",
+    "inline html"
+   ],
+   "added_at": "2026-12-28T05:08:15-07:00",
+   "edition": "2026-12-28",
+   "source_id": "x-2137323677054349758"
   }
  ],
  "sources": [
@@ -9581,6 +9653,36 @@
    "date": "2026-12-26",
    "added_at": "2026-12-27T05:10:41-07:00",
    "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2137281341133664590",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2137281341133664590",
+   "date": "2026-12-27",
+   "added_at": "2026-12-28T05:08:15-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137344298022478311",
+   "type": "post",
+   "title": null,
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2137344298022478311",
+   "date": "2026-12-27",
+   "added_at": "2026-12-28T05:08:15-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137323677054349758",
+   "type": "post",
+   "title": null,
+   "author": "steipete",
+   "url": "https://x.com/steipete/status/2137323677054349758",
+   "date": "2026-12-27",
+   "added_at": "2026-12-28T05:08:15-07:00",
+   "edition": "2026-12-28"
   }
  ],
  "schema_version": 2

@@ -5,8 +5,41 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-27T05:10:41-07:00</updated>
+  <updated>2026-12-28T05:08:15-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Use cases &amp; starter prompts: Ask ChatGPT to change a Mac setting you can&#x27;t reach yourself</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137344298022478311"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2137344298022478311"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137344298022478311</id>
+    <published>2026-12-28T00:26:05Z</published>
+    <updated>2026-12-28T05:08:15-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>• Ask ChatGPT to change a Mac setting you can&#x27;t reach yourself: With a broken Touch Bar and screen brightness accidentally set to 0%, @reach_vb opened ChatGPT in a chat connected to his Mac and asked &quot;can you increase the brightness on my Mac&quot;. It worked for 38 seconds, raised the brightness from 0% to 19%, and reported that it verified the change. (Source: https://x.com/reach_vb/status/2137344298022478311)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Prompting &amp; reasoning effort: Add the word &quot;visualize&quot; to get inline rendered visuals</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137323677054349758"/>
+    <link rel="related" href="https://x.com/steipete/status/2137323677054349758"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137323677054349758</id>
+    <published>2026-12-27T23:04:08Z</published>
+    <updated>2026-12-28T05:08:15-07:00</updated>
+    <author><name>@steipete</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>• Add the word &quot;visualize&quot; to get inline rendered visuals: Codex can render inline HTML visuals in chat, but it rarely triggers them on its own. @steipete says adding the word &quot;visualize&quot; to the prompt is what gets them to show up; he assumes the reluctance is a token-use tradeoff. (Source: https://x.com/steipete/status/2137323677054349758)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Large builds &amp; agent fleets: Ask Astra to write self-contained delegation briefs when it hands work to other models</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137281341133664590"/>
+    <link rel="related" href="https://x.com/pvncher/status/2137281341133664590"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137281341133664590</id>
+    <published>2026-12-27T20:15:55Z</published>
+    <updated>2026-12-28T05:08:15-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>• Ask Astra to write self-contained delegation briefs when it hands work to other models: Astra works best with subagents that are forks of itself, which is the default in Codex. If you want it to delegate to other models instead, add instructions that push it to write self-contained delegation briefs, since a non-fork subagent doesn&#x27;t share its context. (Source: https://x.com/pvncher/status/2137281341133664590)</summary>
+  </entry>
   <entry>
     <title>Models › 3D &amp; game workflows: Club-Mate 3D bottle museum built with Astra and Codex: the prompt and the iteration</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2136844148653338708"/>
@@ -700,41 +733,5 @@
     <category term="edition-2026-12-15"/>
     <summary>Screen recording of the Skydive page in ChatGPT settings, opening the Model speed and Mouse speed menus.
 • 0:01 Pick Skydive&#x27;s model and mouse speed in Settings: The Skydive page in ChatGPT settings has a Speed section. Model speed offers Default (&quot;For everyday tasks&quot;) or Fastest (&quot;For latency-sensitive tasks. Drains usage up to 10x faster.&quot;), and a change applies the next time you stop Skydive. Mouse speed offers Deliberate, Balanced or Fast. The same page notes you can press Esc twice within one second to stop. (Source: https://x.com/ChatGPT/status/2132636472658596060)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Dan Shipper&#x27;s Skydive vibe check</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132636143149887702"/>
-    <link rel="related" href="https://x.com/danshipper/status/2132636143149887702"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132636143149887702</id>
-    <published>2026-12-15T00:37:33Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@danshipper</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Dan Shipper drives YouTube analytics, Google Sheets and a game with Skydive by voice, and talks through its speed, the need to slow it down in games, and why you should keep your hands off while it works.
-• 1:10 Tell Skydive to slow down where speed looks like a bot: Skydive clicks far faster than a person. Dan Shipper&#x27;s vibe check notes that in places that watch for superhuman input, such as a video game, you should tell it to go slower.
-• 2:17 Hands off while Skydive drives: It is hard to use your own mouse and keyboard while Skydive is working. Treat it like a self-driving car: give the instruction, let go of the controls, and step in only to give it a push when it gets stuck. (Source: https://x.com/danshipper/status/2132636143149887702)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Wikiracing with Skydive</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132633890502447170"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2132633890502447170"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132633890502447170</id>
-    <published>2026-12-15T00:28:36Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>gabrielchua runs a Wikipedia race by voice with a no-search rule, asking side questions answered in an on-screen overlay and ending up estimating the Great Wall of China in chicken nuggets.
-• 0:11 Set ground rules up front and ask side questions as it works: gabrielchua starts a wikirace by having Skydive open a stopwatch and Chrome side by side, then sets the constraint &quot;You cannot search, cannot use Command F&quot; so it only clicks links. While it navigates, he keeps asking unrelated questions, and Skydive answers in an on-screen text overlay without stopping the main task. (Source: https://x.com/gabrielchua/status/2132633890502447170)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Ask Skydive to open Photo Booth so it can see you</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132587881042731348"/>
-    <link rel="related" href="https://x.com/dkundel/status/2132587881042731348"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132587881042731348</id>
-    <published>2026-12-14T21:25:47Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@dkundel</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Ask Skydive to open Photo Booth so it can see you: dkundel&#x27;s tip: if you want Skydive to see what you are doing, ask it to pull up Photo Booth. Putting the camera feed on screen unlocks a whole range of use cases. (Source: https://x.com/dkundel/status/2132587881042731348)</summary>
   </entry>
 </feed>
