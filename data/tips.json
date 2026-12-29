@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-28T05:08:15-07:00",
+ "last_run": "2026-12-29T05:14:56-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -334,6 +334,14 @@
    "window": "2026-12-27/2026-12-28",
    "tips_added": 3,
    "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29",
+   "window": "2026-12-28/2026-12-29",
+   "tips_added": 11,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -7598,6 +7606,258 @@
    "added_at": "2026-12-28T05:08:15-07:00",
    "edition": "2026-12-28",
    "source_id": "x-2137323677054349758"
+  },
+  {
+   "id": "x-2137619257206976604-1",
+   "posted_at": "2026-12-28T18:38:40Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+   "topic": "Codex",
+   "subcategory": "Cloud environments",
+   "source_type": "video",
+   "source_id": "x-2137619257206976604",
+   "video_timestamp": "0:02",
+   "title": "Build and preview iPhone and iPad apps in Codex Cloud, no Xcode needed",
+   "tip": "Describe the iOS app you want in Codex Cloud (desktop or mobile) and a live, interactive preview of it appears alongside the chat, so you can iterate as you go without any Xcode setup. Previews support iPhone and iPad apps on ChatGPT Plus, Pro and Business: select a cloud environment in Codex to start. In the demo the preview shows \"Codex has control\" with a Take over button, so you can play-test the app yourself.",
+   "related_urls": [
+    "https://x.com/OpenAIDevs/status/2137619269257191865",
+    "https://learn.chatgpt.com/docs/cloud"
+   ],
+   "tags": [
+    "ios",
+    "iphone",
+    "preview",
+    "codex cloud",
+    "video"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137805023992230190-1",
+   "posted_at": "2026-12-29T06:56:50Z",
+   "author": "dkundel",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/dkundel/status/2137805023992230190",
+   "topic": "Codex",
+   "subcategory": "Cloud environments",
+   "source_type": "post",
+   "source_id": "x-2137619257206976604",
+   "title": "UIKit apps work in the iOS preview too",
+   "tip": "The Codex Cloud iOS preview isn't limited to SwiftUI: @dkundel confirms UIKit works, and the quoted reply says it handles UIKit and UIViewRepresentable. It's meant as a preview, so it won't always match native behavior exactly.",
+   "related_urls": [
+    "https://x.com/i/status/2137700139980525805"
+   ],
+   "tags": [
+    "ios",
+    "uikit",
+    "preview",
+    "codex cloud"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137710929789980992-1",
+   "posted_at": "2026-12-29T00:42:57Z",
+   "author": "gabrielchua",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/gabrielchua/status/2137710929789980992",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "source_type": "video",
+   "source_id": "x-2137710929789980992",
+   "video_timestamp": "0:13",
+   "title": "Connect your calendar so your dot knows your schedule",
+   "tip": "In Customize, connect your calendar. Your dot can then answer schedule questions in conversation; the demo asks it by voice to check Friday's calendar, look up a movie's running time and suggest three lunch spots.",
+   "tags": [
+    "dots",
+    "calendar",
+    "voice",
+    "video"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137710929789980992-2",
+   "posted_at": "2026-12-29T00:42:57Z",
+   "author": "gabrielchua",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/gabrielchua/status/2137710929789980992",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "source_type": "video",
+   "source_id": "x-2137710929789980992",
+   "video_timestamp": "1:11",
+   "title": "Watch your dot's cloud browser and take over when it's stuck",
+   "tip": "In your dot's settings, open Devices, find the dot's browser and click View to watch it work. When it needs you (for example to log in to a site), click Take over; the banner switches to \"You have control\", and Return control hands it back.",
+   "tags": [
+    "dots",
+    "cloud browser",
+    "take over",
+    "video"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137710929789980992-3",
+   "posted_at": "2026-12-29T00:42:57Z",
+   "author": "gabrielchua",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/gabrielchua/status/2137710929789980992",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "source_type": "video",
+   "source_id": "x-2137710929789980992",
+   "video_timestamp": "1:20",
+   "title": "Fix repeated misses with a standing rule in Instructions",
+   "tip": "When your dot keeps leaving out a detail you care about, add a permanent rule under Instructions in its settings. The example rule: \"For outings, include the last entry time.\"",
+   "tags": [
+    "dots",
+    "instructions",
+    "video"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137710929789980992-4",
+   "posted_at": "2026-12-29T00:42:57Z",
+   "author": "gabrielchua",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/gabrielchua/status/2137710929789980992",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "source_type": "video",
+   "source_id": "x-2137710929789980992",
+   "video_timestamp": "1:34",
+   "title": "Schedule daily and weekly briefings from your dot",
+   "tip": "In your dot's contact info, click Add automation, then Scheduled task, and describe the routine, for example \"At 8 am each day, tell me what's on today and tomorrow.\" @gabrielchua also sets 5 PM tasks on Thursdays and Fridays so the dot looks ahead and summarizes the coming week.",
+   "tags": [
+    "dots",
+    "scheduled task",
+    "automation",
+    "video"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137710929789980992-5",
+   "posted_at": "2026-12-29T00:42:57Z",
+   "author": "gabrielchua",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/gabrielchua/status/2137710929789980992",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "source_type": "video",
+   "source_id": "x-2137710929789980992",
+   "video_timestamp": "2:00",
+   "title": "Let your dot edit files on your Mac through Codex",
+   "tip": "Under Devices in your dot's settings, switch on your computer and click Allow access (ChatGPT has to stay open and the Mac awake and online). Then ask from chat, e.g. \"Ask Codex to edit the invite on my Mac.\", and the dot has Codex make the change to the local file.",
+   "tags": [
+    "dots",
+    "codex",
+    "mac",
+    "local files",
+    "video"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137738061262017009-1",
+   "posted_at": "2026-12-29T02:30:45Z",
+   "author": "gabrielchua",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/gabrielchua/status/2137738061262017009",
+   "topic": "ChatGPT features",
+   "subcategory": "Sites",
+   "source_type": "post",
+   "title": "Have your dot notified of each order a Site receives with MCP Events",
+   "tip": "For a ChatGPT Site that takes orders (the example is a family cookie-ordering app), add MCP Event support so your dot, or another supported MCP client, can subscribe and get notified of every new order. Use Sign in with ChatGPT to whitelist who can use it.",
+   "related_urls": [
+    "https://x.com/gabrielchua/status/2137738165469475104",
+    "https://x.com/gabrielchua/status/2137736084998299807",
+    "https://x.com/i/status/2137718908534837701"
+   ],
+   "tags": [
+    "sites",
+    "mcp events",
+    "dots",
+    "sign in with chatgpt"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29",
+   "source_id": "x-2137738061262017009"
+  },
+  {
+   "id": "x-2137616133540761605-1",
+   "posted_at": "2026-12-28T18:26:15Z",
+   "author": "pvncher",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/pvncher/status/2137616133540761605",
+   "topic": "Codex",
+   "subcategory": "Prompting & reasoning effort",
+   "source_type": "post",
+   "title": "Higher reasoning effort isn't always slower, and keep process prompts light",
+   "tip": "When tuning for speed, cost and quality, try the different levers: token budget, how you shape the prompt, and reasoning effort. Astra xhigh is not always slower than Astra low, because it is smarter about each step and takes fewer of them overall. Also check your pipeline: forcing work into incremental steps can hurt quality, and less is usually more in prompts about process.",
+   "tags": [
+    "reasoning effort",
+    "astra",
+    "prompting",
+    "speed"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29",
+   "source_id": "x-2137616133540761605"
+  },
+  {
+   "id": "x-2137718503365054966-1",
+   "posted_at": "2026-12-29T01:13:02Z",
+   "author": "thsottiaux",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/thsottiaux/status/2137718503365054966",
+   "topic": "OpenAI API",
+   "subcategory": "Caching & cost",
+   "source_type": "post",
+   "title": "Compare cost per completed task, not price per million tokens",
+   "tip": "Token prices don't compare across models: the same 27-byte message (\"お誕生日おめでとう Happy birthday.\") is 14 tokens in GPT-3 and 9 in GPT-4. And even with one tokenizer, one model may need 1,000 tokens for a task, another 10,000, and a third 500 but get it wrong. With reasoning, tool calls and retries added, measure how much it costs to successfully complete the task.",
+   "related_urls": [
+    "https://x.com/thsottiaux/status/2137716780995125550"
+   ],
+   "tags": [
+    "cost",
+    "tokens",
+    "tokenizer",
+    "pricing"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29",
+   "source_id": "x-2137718503365054966"
+  },
+  {
+   "id": "x-2137654333223444732-1",
+   "posted_at": "2026-12-28T20:58:03Z",
+   "author": "steipete",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/steipete/status/2137654333223444732",
+   "topic": "ChatGPT features",
+   "subcategory": "Chat + Work & usage",
+   "source_type": "post",
+   "title": "Top up with credits instead of juggling a second account",
+   "tip": "If you hit the top of your plan's usage, you can buy credits to top up your account; @steipete notes you don't need multiple accounts.",
+   "tags": [
+    "usage",
+    "credits",
+    "plans"
+   ],
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29",
+   "source_id": "x-2137654333223444732"
   }
  ],
  "sources": [
@@ -9683,6 +9943,76 @@
    "date": "2026-12-27",
    "added_at": "2026-12-28T05:08:15-07:00",
    "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137619257206976604",
+   "type": "video",
+   "title": "Build and preview iPhone apps in Codex Cloud",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+   "date": "2026-12-28",
+   "topic": "Codex",
+   "subcategory": "Cloud environments",
+   "duration_s": 15,
+   "summary_status": "done",
+   "summary": "@OpenAIDevs demos Codex Cloud's live iOS preview: a phone prompt (\"Add backflips to my iOS game\") edits the Swift code, the app runs in an interactive phone-frame preview beside the chat, and a Take over button lets you play it yourself. The 14.5s clip is a short demo with no setup steps.",
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137710929789980992",
+   "type": "video",
+   "title": "Getting started with dots",
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2137710929789980992",
+   "date": "2026-12-28",
+   "topic": "ChatGPT features",
+   "subcategory": "Dots",
+   "duration_s": 142,
+   "summary_status": "done",
+   "summary": "@gabrielchua, after 10 days working away from his laptop through his dots, walks through setting one up: voice questions backed by a connected calendar, the Activity view, watching and taking over the dot's cloud browser, Instructions rules, scheduled-task automations, Slack setup, and giving it access to a Mac so it can have Codex edit local files.",
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137738061262017009",
+   "type": "post",
+   "title": null,
+   "author": "gabrielchua",
+   "url": "https://x.com/gabrielchua/status/2137738061262017009",
+   "date": "2026-12-28",
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137616133540761605",
+   "type": "post",
+   "title": null,
+   "author": "pvncher",
+   "url": "https://x.com/pvncher/status/2137616133540761605",
+   "date": "2026-12-28",
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137718503365054966",
+   "type": "post",
+   "title": null,
+   "author": "thsottiaux",
+   "url": "https://x.com/thsottiaux/status/2137718503365054966",
+   "date": "2026-12-28",
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137654333223444732",
+   "type": "post",
+   "title": null,
+   "author": "steipete",
+   "url": "https://x.com/steipete/status/2137654333223444732",
+   "date": "2026-12-28",
+   "added_at": "2026-12-29T05:14:56-07:00",
+   "edition": "2026-12-29"
   }
  ],
  "schema_version": 2

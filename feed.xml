@@ -5,8 +5,81 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-28T05:08:15-07:00</updated>
+  <updated>2026-12-29T05:14:56-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Codex › Cloud environments: Build and preview iPhone apps in Codex Cloud</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137619257206976604"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2137619257206976604"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137619257206976604</id>
+    <published>2026-12-28T18:38:40Z</published>
+    <updated>2026-12-29T05:14:56-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>@OpenAIDevs demos Codex Cloud&#x27;s live iOS preview: a phone prompt (&quot;Add backflips to my iOS game&quot;) edits the Swift code, the app runs in an interactive phone-frame preview beside the chat, and a Take over button lets you play it yourself. The 14.5s clip is a short demo with no setup steps.
+• UIKit apps work in the iOS preview too: The Codex Cloud iOS preview isn&#x27;t limited to SwiftUI: @dkundel confirms UIKit works, and the quoted reply says it handles UIKit and UIViewRepresentable. It&#x27;s meant as a preview, so it won&#x27;t always match native behavior exactly.
+• 0:02 Build and preview iPhone and iPad apps in Codex Cloud, no Xcode needed: Describe the iOS app you want in Codex Cloud (desktop or mobile) and a live, interactive preview of it appears alongside the chat, so you can iterate as you go without any Xcode setup. Previews support iPhone and iPad apps on ChatGPT Plus, Pro and Business: select a cloud environment in Codex to start. In the demo the preview shows &quot;Codex has control&quot; with a Take over button, so you can play-test the app yourself. (Source: https://x.com/OpenAIDevs/status/2137619257206976604)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Sites: Have your dot notified of each order a Site receives with MCP Events</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137738061262017009"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2137738061262017009"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137738061262017009</id>
+    <published>2026-12-29T02:30:45Z</published>
+    <updated>2026-12-29T05:14:56-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• Have your dot notified of each order a Site receives with MCP Events: For a ChatGPT Site that takes orders (the example is a family cookie-ordering app), add MCP Event support so your dot, or another supported MCP client, can subscribe and get notified of every new order. Use Sign in with ChatGPT to whitelist who can use it. (Source: https://x.com/gabrielchua/status/2137738061262017009)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI API › Caching &amp; cost: Compare cost per completed task, not price per million tokens</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137718503365054966"/>
+    <link rel="related" href="https://x.com/thsottiaux/status/2137718503365054966"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137718503365054966</id>
+    <published>2026-12-29T01:13:02Z</published>
+    <updated>2026-12-29T05:14:56-07:00</updated>
+    <author><name>@thsottiaux</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• Compare cost per completed task, not price per million tokens: Token prices don&#x27;t compare across models: the same 27-byte message (&quot;お誕生日おめでとう Happy birthday.&quot;) is 14 tokens in GPT-3 and 9 in GPT-4. And even with one tokenizer, one model may need 1,000 tokens for a task, another 10,000, and a third 500 but get it wrong. With reasoning, tool calls and retries added, measure how much it costs to successfully complete the task. (Source: https://x.com/thsottiaux/status/2137718503365054966)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Dots: Getting started with dots</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137710929789980992"/>
+    <link rel="related" href="https://x.com/gabrielchua/status/2137710929789980992"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137710929789980992</id>
+    <published>2026-12-29T00:42:57Z</published>
+    <updated>2026-12-29T05:14:56-07:00</updated>
+    <author><name>@gabrielchua</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>@gabrielchua, after 10 days working away from his laptop through his dots, walks through setting one up: voice questions backed by a connected calendar, the Activity view, watching and taking over the dot&#x27;s cloud browser, Instructions rules, scheduled-task automations, Slack setup, and giving it access to a Mac so it can have Codex edit local files.
+• 0:13 Connect your calendar so your dot knows your schedule: In Customize, connect your calendar. Your dot can then answer schedule questions in conversation; the demo asks it by voice to check Friday&#x27;s calendar, look up a movie&#x27;s running time and suggest three lunch spots.
+• 1:11 Watch your dot&#x27;s cloud browser and take over when it&#x27;s stuck: In your dot&#x27;s settings, open Devices, find the dot&#x27;s browser and click View to watch it work. When it needs you (for example to log in to a site), click Take over; the banner switches to &quot;You have control&quot;, and Return control hands it back.
+• 1:20 Fix repeated misses with a standing rule in Instructions: When your dot keeps leaving out a detail you care about, add a permanent rule under Instructions in its settings. The example rule: &quot;For outings, include the last entry time.&quot;
+• 1:34 Schedule daily and weekly briefings from your dot: In your dot&#x27;s contact info, click Add automation, then Scheduled task, and describe the routine, for example &quot;At 8 am each day, tell me what&#x27;s on today and tomorrow.&quot; @gabrielchua also sets 5 PM tasks on Thursdays and Fridays so the dot looks ahead and summarizes the coming week.
+• 2:00 Let your dot edit files on your Mac through Codex: Under Devices in your dot&#x27;s settings, switch on your computer and click Allow access (ChatGPT has to stay open and the Mac awake and online). Then ask from chat, e.g. &quot;Ask Codex to edit the invite on my Mac.&quot;, and the dot has Codex make the change to the local file. (Source: https://x.com/gabrielchua/status/2137710929789980992)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Chat + Work &amp; usage: Top up with credits instead of juggling a second account</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137654333223444732"/>
+    <link rel="related" href="https://x.com/steipete/status/2137654333223444732"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137654333223444732</id>
+    <published>2026-12-28T20:58:03Z</published>
+    <updated>2026-12-29T05:14:56-07:00</updated>
+    <author><name>@steipete</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• Top up with credits instead of juggling a second account: If you hit the top of your plan&#x27;s usage, you can buy credits to top up your account; @steipete notes you don&#x27;t need multiple accounts. (Source: https://x.com/steipete/status/2137654333223444732)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Prompting &amp; reasoning effort: Higher reasoning effort isn&#x27;t always slower, and keep process prompts light</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137616133540761605"/>
+    <link rel="related" href="https://x.com/pvncher/status/2137616133540761605"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137616133540761605</id>
+    <published>2026-12-28T18:26:15Z</published>
+    <updated>2026-12-29T05:14:56-07:00</updated>
+    <author><name>@pvncher</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• Higher reasoning effort isn&#x27;t always slower, and keep process prompts light: When tuning for speed, cost and quality, try the different levers: token budget, how you shape the prompt, and reasoning effort. Astra xhigh is not always slower than Astra low, because it is smarter about each step and takes fewer of them overall. Also check your pipeline: forcing work into incremental steps can hurt quality, and less is usually more in prompts about process. (Source: https://x.com/pvncher/status/2137616133540761605)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Use cases &amp; starter prompts: Ask ChatGPT to change a Mac setting you can&#x27;t reach yourself</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137344298022478311"/>
@@ -655,83 +728,5 @@
 • Starter-prompt lines for a big build: His first prompt ended with: &quot;Start in an empty project and leave the neighboring projects alone. Use reference images, inspect what you render, and split up the work among agents where it helps.&quot; The prompt he&#x27;d start with today also asks Astra to &quot;Study real photos for scale, materials, and light&quot; and to &quot;Work out what you can bake ahead of time and what needs to react as I move.&quot;
 • Give Codex a reference image of the place you want: Astra used ChatGPT Images to make a reference picture of the pool, then built the scene to match it. If you already have a picture of the place you want to build, give it to Codex as a reference, for example by taking an Appshot in the ChatGPT desktop app with the image in view.
 • Put dynamic needs in the first prompt: Afterlight&#x27;s sunlight is baked ahead of time, so cutting a new doorway meant re-baking it. If you want a day-night cycle or walls you can knock down, say so in the first prompt: it changes how much lighting Astra can compute ahead of time. Later, point at specific problems (repetitive wall textures, tiles without gloss, a screenshot of odd squares on a wet floor) and check the same spot after the fix. (Source: https://x.com/TheRealAdamG/status/2133046229269406079)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Give your dot its own email address (dotmail)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2130424188087533570"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2130424188087533570</id>
-    <published>2026-12-08T22:08:02Z</published>
-    <updated>2026-12-16T05:17:19-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>• Give your dot its own email address (dotmail): Your dot can now have its own email address: email it a task, forward it a message, or cc it on a thread, and it does the work and replies from its own address. To set it up, ask your dot to do it, or click your dot&#x27;s profile on web or desktop. Rolling out to Pro and Business users, in preview for Enterprise; Plus is listed as coming soon.
-• Have your dot email other people for you: You can now ask your dot to email others on your behalf, for example to contact vendors or coordinate a group event. By default your dot introduces itself and keeps you cc&#x27;d unless you ask otherwise.
-• Plus users can now claim dotmail: dotmail is now open to Plus: ask your dot to help you set up its own email address. Plus, Pro and Business users can also ask their dot to email other people on their behalf, and the dot can receive emails from others. (Source: https://x.com/ChatGPT/status/2130424188087533570)</summary>
-  </entry>
-  <entry>
-    <title>Models › 3D &amp; game workflows: Hand Astra a list of known game-performance costs</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132941147471253768"/>
-    <link rel="related" href="https://x.com/pvncher/status/2132941147471253768"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132941147471253768</id>
-    <published>2026-12-15T20:49:32Z</published>
-    <updated>2026-12-16T05:17:19-07:00</updated>
-    <author><name>@pvncher</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>• Hand Astra a list of known game-performance costs: To optimize a game, look online for lists of things that are expensive in games and tell Astra to optimize them. pvncher&#x27;s examples: per-pixel shading, overdraw, GPU culling, GPU-resident drawing and memory allocations. (Source: https://x.com/pvncher/status/2132941147471253768)</summary>
-  </entry>
-  <entry>
-    <title>OpenAI API › Plugin publishing &amp; analytics: Plugin extensions, publishing, review and analytics</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132935810953728406"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2132935810953728406"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132935810953728406</id>
-    <published>2026-12-15T20:28:20Z</published>
-    <updated>2026-12-16T05:17:19-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>OpenAI&#x27;s Corey Ching demos plugin extensions with WebMCP, the .zip submission flow with automated findings and daily MCP scans, and the new plugin analytics dashboard (installs, retention, activation funnel, per-tool usage).
-• 0:15 Expose plugin tools from your front end with WebMCP: Plugin extensions now support WebMCP, so your plugin&#x27;s UI inside ChatGPT can expose tools directly from the front end and tap native permissions. The demo opens an interactive 3D model viewer in ChatGPT and uses its microphone button to drive a live waveform.
-• 1:41 Package a plugin as one .zip with plugin.json, skills and mcp.json: To submit a ChatGPT/Codex plugin, upload a single .zip holding the plugin metadata (plugin.json), your skills (for example skills/&lt;name&gt;/SKILL.md) and your MCP configuration (mcp.json). Every SKILL.md needs a description; an empty one blocks the submission with &quot;description is required and must not be empty&quot;.
-• 2:18 Paste submission findings into Codex to fix them: The submission page&#x27;s Findings panel checks your metadata and skills before you submit. Click Copy findings and paste them into Codex to work through the blocking issues.
-• 3:00 Hosted MCP server changes don&#x27;t need a new upload: When you change the tools on your hosted MCP server, you don&#x27;t upload a new .zip: the platform scans MCP servers daily, or you can trigger a scan by hand to pick up a change right away. Changes to metadata or skills still need a new .zip.
-• 4:02 Find onboarding drop-off with the activation funnel: In plugin analytics, the Adoption tab shows an activation funnel. If many users connect an account but few reach a first successful use, create a brand-new test account and walk through your own onboarding to find the confusing step or hidden auth error.
-• 4:43 Judge tools by unique users, not just calls: In the Usage tab, compare unique users per MCP tool as well as total calls. A tool called repeatedly in the background, such as one that polls until a video is ready, can lead on calls without being the feature most people use. (Source: https://x.com/OpenAIDevs/status/2132935810953728406)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Wallet &amp; payments: Let your agent do the shopping (Shop spend permissions in dots)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132894465883095056"/>
-    <link rel="related" href="https://x.com/Shopify/status/2132894465883095056"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132894465883095056</id>
-    <published>2026-12-15T17:44:02Z</published>
-    <updated>2026-12-16T05:17:19-07:00</updated>
-    <author><name>@Shopify</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>A dot sets up a monthly wheel order and asks the user to approve a $50/month Shop spend permission for one store; it then orders each month and reports back.
-• 0:05 Let your dot place recurring orders under a Shop spend permission: Ask your dot for a recurring purchase in plain language, such as ordering a different set of skateboard wheels every month. It replies with a link to approve a spend permission in Shop: a monthly limit (the demo uses $50), the store and the saved payment card. After you approve, it buys without checking with you each time and messages you about each order.
-• 0:11 Orders over your spend limit still need your approval: The spend permission page says ChatGPT can buy without asking only up to the limits you approve. Anything over them still needs your approval, and you can change or cancel the permission at any time in Shop. (Source: https://x.com/Shopify/status/2132894465883095056)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Doomscrolling with Skydive</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132653994476720439"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2132653994476720439"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132653994476720439</id>
-    <published>2026-12-15T01:48:29Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Hands-free browsing: opening YouTube and X by voice, going full screen, zooming, changing scroll speed and going back to like a post.
-• 0:45 Control scroll speed and go back by voice: Hands-free browsing: ask Skydive to &quot;slowly scroll&quot;, then speed it up with relative requests like &quot;scroll a bit faster&quot; or &quot;like, 3X faster&quot;. When you spot something it passed, say &quot;go back&quot; and name it, then act on it with a pronoun. (Source: https://x.com/gabrielchua/status/2132653994476720439)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Skydive is in the ChatGPT desktop app for macOS</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132636472658596060"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2132636472658596060"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2132636472658596060</id>
-    <published>2026-12-15T00:38:52Z</published>
-    <updated>2026-12-15T05:10:47-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Screen recording of the Skydive page in ChatGPT settings, opening the Model speed and Mouse speed menus.
-• 0:01 Pick Skydive&#x27;s model and mouse speed in Settings: The Skydive page in ChatGPT settings has a Speed section. Model speed offers Default (&quot;For everyday tasks&quot;) or Fastest (&quot;For latency-sensitive tasks. Drains usage up to 10x faster.&quot;), and a change applies the next time you stop Skydive. Mouse speed offers Deliberate, Balanced or Fast. The same page notes you can press Esc twice within one second to stop. (Source: https://x.com/ChatGPT/status/2132636472658596060)</summary>
   </entry>
 </feed>
