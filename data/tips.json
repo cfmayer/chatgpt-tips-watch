@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-29T05:14:56-07:00",
+ "last_run": "2026-12-30T05:11:37-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -342,6 +342,14 @@
    "window": "2026-12-28/2026-12-29",
    "tips_added": 11,
    "sources_added": 6,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30",
+   "window": "2026-12-29/2026-12-30",
+   "tips_added": 9,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -7858,6 +7866,222 @@
    "added_at": "2026-12-29T05:14:56-07:00",
    "edition": "2026-12-29",
    "source_id": "x-2137654333223444732"
+  },
+  {
+   "id": "x-2137989118311170332-1",
+   "posted_at": "2026-12-29T19:08:22Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/OpenAIDevs/status/2137989118311170332",
+   "source_type": "post",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "source_id": "x-2137989118311170332",
+   "title": "Describe the scene and let Astra write, listen to and retake each sound",
+   "tip": "In ChatGPT or Codex, describe what you want to hear and how it should change as you move through your world. GPT-6.3 Astra writes a separate prompt for each sound, sends them to the sound generation model (high-fidelity stereo clips), then uses audio understanding to listen to each clip, refine its prompt and ask for another take until it matches what you had in mind.",
+   "related_urls": [
+    "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+    "https://x.com/OpenAIDevs/status/2137989116163707147"
+   ],
+   "tags": [
+    "sound generation",
+    "astra",
+    "codex",
+    "3d worlds",
+    "audio"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2137989118311170332-2",
+   "posted_at": "2026-12-29T19:08:22Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/OpenAIDevs/status/2137989118311170332",
+   "source_type": "post",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "source_id": "x-2137989118311170332",
+   "title": "Write sound prompts like a recording brief: mic distance, dry, isolated, loopable",
+   "tip": "The sound prompts that worked spell out the recording setup and what to leave out, e.g. \"Close microphone on the motor housing in a silent dead room... dry mono, constant and already running from first sample to last for looping. No clicks, no voice, no music.\" When the first take of the Astrobee robot's motor came back almost silent, the retake asked for a \"loud, clear, close-up recording\" with the microphone right beside the motor.",
+   "related_urls": [
+    "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+   ],
+   "tags": [
+    "sound generation",
+    "prompting",
+    "foley",
+    "looping"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2137989118311170332-3",
+   "posted_at": "2026-12-29T19:08:22Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/OpenAIDevs/status/2137989118311170332",
+   "source_type": "post",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "source_id": "x-2137989118311170332",
+   "title": "Ask for silence gaps and separate clips so sounds can be split, looped and timed",
+   "tip": "For the wingsuit game, Astra asked for a second of silence between the rain and the thunder so it could split the recording and loop just the rain, and kept the pilot's breathing as separate clips so he could hold his breath until the player cleared a rock arch. For music, Astra listened to a 96-second orchestral score, found a natural break near the end and synced it to the scene's gravity change.",
+   "related_urls": [
+    "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+   ],
+   "tags": [
+    "sound generation",
+    "sync",
+    "music",
+    "game audio"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2137989118311170332-4",
+   "posted_at": "2026-12-29T19:08:22Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/OpenAIDevs/status/2137989118311170332",
+   "source_type": "post",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "source_id": "x-2137989118311170332",
+   "title": "Give plain-language feedback on a take and let Astra swap it",
+   "tip": "You can critique a sound the way you would to a sound designer. When the pilot let out a long sigh on reaching sunlight, the builder told Astra \"The sigh at the end feels a little bit out of place,\" and Astra replaced it with two small breaths.",
+   "related_urls": [
+    "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+   ],
+   "tags": [
+    "sound generation",
+    "feedback",
+    "iteration"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2137989118311170332-5",
+   "posted_at": "2026-12-29T19:08:22Z",
+   "author": "OpenAIDevs",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/OpenAIDevs/status/2137989118311170332",
+   "source_type": "post",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "source_id": "x-2137989118311170332",
+   "title": "Ask Astra for spatial audio in the browser with the Web Audio API",
+   "tip": "Try the published starter prompt: \"Build a first-person, freely explorable International Space Station experience that can run in my browser. Use WebGPU and the Web Audio API. Push the realism of direct, per-source binaural rendering as far as you can...\" In the examples Astra built a WebAssembly binaural renderer inside an AudioWorklet using measured HRTFs, convolution reverb for room acoustics, and an underwater transition that crossfades between surface and underwater recordings with a low-pass filter.",
+   "related_urls": [
+    "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+   ],
+   "tags": [
+    "web audio",
+    "webgpu",
+    "binaural",
+    "spatial audio",
+    "3d"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138008527033835598-1",
+   "posted_at": "2026-12-29T20:25:29Z",
+   "author": "simonw",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/simonw/status/2138008527033835598",
+   "source_type": "post",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "source_id": "x-2138008527033835598",
+   "title": "Edit screencasts in Codex: hand it the .mp4 and .srt and describe the mess",
+   "tip": "GPT-6.3 Astra takes audio input and has a video understanding skill that feeds it frames, and it is skilled with ffmpeg, using contact sheets (a grid of frames in one image) to read a video's layout. Simon's first Codex edit prompt: \"In ~/Dropbox/Presentations/2026/advent/day15 edit Day 15 Fly Sprites.mp4 - use the .srt to help start the process\", followed by a description of the false starts and the re-done segment it should cut.",
+   "related_urls": [
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+   ],
+   "tags": [
+    "video editing",
+    "codex",
+    "ffmpeg",
+    "astra",
+    "subtitles"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138008527033835598-2",
+   "posted_at": "2026-12-29T20:25:29Z",
+   "author": "simonw",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/simonw/status/2138008527033835598",
+   "source_type": "post",
+   "topic": "Codex",
+   "subcategory": "Prompting & reasoning effort",
+   "source_id": "x-2138008527033835598",
+   "title": "Reuse one long-running thread so feedback carries into the next job",
+   "tip": "Instead of a fresh prompt each time, Simon kept one long-running conversation for editing a month of videos and gave feedback on earlier edits. Later he could just say \"edit day 23\" and it knew which folder to look in for the .mp4 and .srt and to apply the feedback from previous days.",
+   "related_urls": [
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+   ],
+   "tags": [
+    "codex",
+    "threads",
+    "feedback",
+    "workflow"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138085313545457866-1",
+   "posted_at": "2026-12-30T01:30:37Z",
+   "author": "simonw",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/simonw/status/2138085313545457866",
+   "source_type": "post",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "source_id": "x-2138085313545457866",
+   "title": "Voice-control your 3D printing software with Skydive",
+   "tip": "On a Mac, Skydive can drive Bambu Studio by voice: describe a simple 3D object out loud and it models it and sends it to the printer.",
+   "related_urls": [
+    "https://x.com/reach_vb/status/2138198992542478669"
+   ],
+   "tags": [
+    "skydive",
+    "3d printing",
+    "voice",
+    "mac"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138090915248165023-1",
+   "posted_at": "2026-12-30T01:52:52Z",
+   "author": "simonw",
+   "date": "2026-12-29",
+   "source_url": "https://x.com/simonw/status/2138090915248165023",
+   "source_type": "post",
+   "topic": "ChatGPT features",
+   "subcategory": "Mobile & voice",
+   "source_id": "x-2138085313545457866",
+   "title": "Use ChatGPT voice mode on iOS to talk you through hardware fixes",
+   "tip": "Simon used voice mode in ChatGPT on iOS to talk him through changing his 3D printer's filament and working through its error messages, hands-free.",
+   "tags": [
+    "voice mode",
+    "ios",
+    "hands-free",
+    "3d printing"
+   ],
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
   }
  ],
  "sources": [
@@ -10013,6 +10237,42 @@
    "date": "2026-12-28",
    "added_at": "2026-12-29T05:14:56-07:00",
    "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137989118311170332",
+   "type": "post",
+   "title": "How to make your 3D worlds sound better",
+   "author": "OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs/status/2137989118311170332",
+   "date": "2026-12-29",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138008527033835598",
+   "type": "post",
+   "title": "Datasette video advent calendar retrospective (editing video with Codex)",
+   "author": "simonw",
+   "url": "https://x.com/simonw/status/2138008527033835598",
+   "date": "2026-12-29",
+   "topic": "Models",
+   "subcategory": "Audio & video understanding",
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138085313545457866",
+   "type": "post",
+   "title": "Skydive + Bambu Studio 3D printing by voice",
+   "author": "simonw",
+   "url": "https://x.com/simonw/status/2138085313545457866",
+   "date": "2026-12-29",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "added_at": "2026-12-30T05:11:37-07:00",
+   "edition": "2026-12-30"
   }
  ],
  "schema_version": 2

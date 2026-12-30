@@ -5,8 +5,47 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-29T05:14:56-07:00</updated>
+  <updated>2026-12-30T05:11:37-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Skydive: Skydive + Bambu Studio 3D printing by voice</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138085313545457866"/>
+    <link rel="related" href="https://x.com/simonw/status/2138085313545457866"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138085313545457866</id>
+    <published>2026-12-30T01:30:37Z</published>
+    <updated>2026-12-30T05:11:37-07:00</updated>
+    <author><name>@simonw</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• Voice-control your 3D printing software with Skydive: On a Mac, Skydive can drive Bambu Studio by voice: describe a simple 3D object out loud and it models it and sends it to the printer.
+• Use ChatGPT voice mode on iOS to talk you through hardware fixes: Simon used voice mode in ChatGPT on iOS to talk him through changing his 3D printer&#x27;s filament and working through its error messages, hands-free. (Source: https://x.com/simonw/status/2138085313545457866)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: Datasette video advent calendar retrospective (editing video with Codex)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138008527033835598"/>
+    <link rel="related" href="https://x.com/simonw/status/2138008527033835598"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138008527033835598</id>
+    <published>2026-12-29T20:25:29Z</published>
+    <updated>2026-12-30T05:11:37-07:00</updated>
+    <author><name>@simonw</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• Edit screencasts in Codex: hand it the .mp4 and .srt and describe the mess: GPT-6.3 Astra takes audio input and has a video understanding skill that feeds it frames, and it is skilled with ffmpeg, using contact sheets (a grid of frames in one image) to read a video&#x27;s layout. Simon&#x27;s first Codex edit prompt: &quot;In ~/Dropbox/Presentations/2026/advent/day15 edit Day 15 Fly Sprites.mp4 - use the .srt to help start the process&quot;, followed by a description of the false starts and the re-done segment it should cut.
+• Reuse one long-running thread so feedback carries into the next job: Instead of a fresh prompt each time, Simon kept one long-running conversation for editing a month of videos and gave feedback on earlier edits. Later he could just say &quot;edit day 23&quot; and it knew which folder to look in for the .mp4 and .srt and to apply the feedback from previous days. (Source: https://x.com/simonw/status/2138008527033835598)</summary>
+  </entry>
+  <entry>
+    <title>Models › Audio &amp; video understanding: How to make your 3D worlds sound better</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137989118311170332"/>
+    <link rel="related" href="https://x.com/OpenAIDevs/status/2137989118311170332"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137989118311170332</id>
+    <published>2026-12-29T19:08:22Z</published>
+    <updated>2026-12-30T05:11:37-07:00</updated>
+    <author><name>@OpenAIDevs</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• Describe the scene and let Astra write, listen to and retake each sound: In ChatGPT or Codex, describe what you want to hear and how it should change as you move through your world. GPT-6.3 Astra writes a separate prompt for each sound, sends them to the sound generation model (high-fidelity stereo clips), then uses audio understanding to listen to each clip, refine its prompt and ask for another take until it matches what you had in mind.
+• Write sound prompts like a recording brief: mic distance, dry, isolated, loopable: The sound prompts that worked spell out the recording setup and what to leave out, e.g. &quot;Close microphone on the motor housing in a silent dead room... dry mono, constant and already running from first sample to last for looping. No clicks, no voice, no music.&quot; When the first take of the Astrobee robot&#x27;s motor came back almost silent, the retake asked for a &quot;loud, clear, close-up recording&quot; with the microphone right beside the motor.
+• Ask for silence gaps and separate clips so sounds can be split, looped and timed: For the wingsuit game, Astra asked for a second of silence between the rain and the thunder so it could split the recording and loop just the rain, and kept the pilot&#x27;s breathing as separate clips so he could hold his breath until the player cleared a rock arch. For music, Astra listened to a 96-second orchestral score, found a natural break near the end and synced it to the scene&#x27;s gravity change.
+• Give plain-language feedback on a take and let Astra swap it: You can critique a sound the way you would to a sound designer. When the pilot let out a long sigh on reaching sunlight, the builder told Astra &quot;The sigh at the end feels a little bit out of place,&quot; and Astra replaced it with two small breaths.
+• Ask Astra for spatial audio in the browser with the Web Audio API: Try the published starter prompt: &quot;Build a first-person, freely explorable International Space Station experience that can run in my browser. Use WebGPU and the Web Audio API. Push the realism of direct, per-source binaural rendering as far as you can...&quot; In the examples Astra built a WebAssembly binaural renderer inside an AudioWorklet using measured HRTFs, convolution reverb for room acoustics, and an underwater transition that crossfades between surface and underwater recordings with a low-pass filter. (Source: https://x.com/OpenAIDevs/status/2137989118311170332)</summary>
+  </entry>
   <entry>
     <title>Codex › Cloud environments: Build and preview iPhone apps in Codex Cloud</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2137619257206976604"/>
@@ -689,44 +728,5 @@
 • 1:18 Pause or redirect a running dot task in chat: Open a task from your dot&#x27;s task list to see its progress checklist, then just tell it what to change: in the video, &quot;Let&#x27;s pause the search until I&#x27;ve seen this place&quot; pauses an apartment search. On desktop, Activity View shows what the dot has done, is doing and has coming up.
 • 1:29 Opt out of model training in Data Controls: To keep your conversations and work with your dot out of model training, turn off &quot;Improve the model for everyone&quot; in Settings &gt; Data Controls. You can also ask your dot what it remembers or tell it not to use certain information.
 • 1:34 Your dot hands sign-ins back to you: For sensitive steps like signing in to a site, your dot hands control back to you, and it cannot see the password you enter. (Source: https://x.com/ChatGPT/status/2133283579195195751)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Sandbox &amp; permissions: &quot;Approve for me&quot; is now the Codex app&#x27;s default</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133268232807358505"/>
-    <link rel="related" href="https://x.com/OpenAIDevs/status/2133268232807358505"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133268232807358505</id>
-    <published>2026-12-16T18:29:15Z</published>
-    <updated>2026-12-17T05:12:54-07:00</updated>
-    <author><name>@OpenAIDevs</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• &quot;Approve for me&quot; is now the Codex app&#x27;s default: &quot;Approve for me&quot; is now the default approval setting in the Codex desktop app. If you or your ChatGPT Business or Enterprise admin already chose an approval setting, it stays as it was. Auto-review doesn&#x27;t count against your usage limits when you sign in with ChatGPT. (Source: https://x.com/OpenAIDevs/status/2133268232807358505)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: ChatGPT&#x27;s Skydive Just Changed How I&#x27;ll Use My Computer (Greg Isenberg podcast)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-7H-_TUMqiQA"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=7H-_TUMqiQA"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-yt-7H-_TUMqiQA</id>
-    <published>2026-12-16T01:18:27Z</published>
-    <updated>2026-12-17T05:12:54-07:00</updated>
-    <author><name>@danshipper</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>Dan Shipper demos Skydive on Greg Isenberg&#x27;s podcast (research-and-pitch by voice, iPhone folders, Illustrator, 3D, Figma, games) and shares how he budgets it: use it when your hands are busy, hand it many-step jobs, and play before optimizing.
-• 2:16 Chain voice requests in one Skydive session: Talk to Skydive and build on each request while it works: Dan asks it to open Greg Isenberg&#x27;s X profile in a new tab, find a tweet worth discussing on the show, then open a new Google Doc and write a Skydive pitch tailored to what Greg usually covers.
-• 5:17 Save Skydive for when your hands are busy: Dan&#x27;s estimate is about 5 hours a week of Skydive on the Pro plan before limits kick in, so all-day use costs too much for now. He uses it when his hands are busy (making dinner, or with a notebook in his lap) and types or dictates the rest of the time.
-• 10:12 Hand Skydive jobs with many fast, detailed steps: Try Skydive on hyper-complex tasks: pick work with many fast, detailed steps that it can run on its own, such as driving Illustrator or a 3D app. Games work too, with the caveat that you may get banned. (Source: https://www.youtube.com/watch?v=7H-_TUMqiQA)</summary>
-  </entry>
-  <entry>
-    <title>Models › 3D &amp; game workflows: Ask for a playable build early and steer in Persistent mode</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133046229269406079"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2133046229269406079"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133046229269406079</id>
-    <published>2026-12-16T03:47:05Z</published>
-    <updated>2026-12-16T05:17:19-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>• Ask for a playable build early and steer in Persistent mode: Run long builds with GPT-6.3 Astra in Persistent mode in Codex, ask for a version you can try locally early, then walk around it and send feedback while it keeps working. Thomas Ricouard changed the whole building this way without starting over; the first playable room arrived 28 minutes after his first prompt.
-• Starter-prompt lines for a big build: His first prompt ended with: &quot;Start in an empty project and leave the neighboring projects alone. Use reference images, inspect what you render, and split up the work among agents where it helps.&quot; The prompt he&#x27;d start with today also asks Astra to &quot;Study real photos for scale, materials, and light&quot; and to &quot;Work out what you can bake ahead of time and what needs to react as I move.&quot;
-• Give Codex a reference image of the place you want: Astra used ChatGPT Images to make a reference picture of the pool, then built the scene to match it. If you already have a picture of the place you want to build, give it to Codex as a reference, for example by taking an Appshot in the ChatGPT desktop app with the image in view.
-• Put dynamic needs in the first prompt: Afterlight&#x27;s sunlight is baked ahead of time, so cutting a new doorway meant re-baking it. If you want a day-night cycle or walls you can knock down, say so in the first prompt: it changes how much lighting Astra can compute ahead of time. Later, point at specific problems (repetitive wall textures, tiles without gloss, a screenshot of odd squares on a wet floor) and check the same spot after the fix. (Source: https://x.com/TheRealAdamG/status/2133046229269406079)</summary>
   </entry>
 </feed>
