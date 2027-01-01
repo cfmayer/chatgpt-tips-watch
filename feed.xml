@@ -5,8 +5,41 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2026-12-30T05:11:37-07:00</updated>
+  <updated>2027-01-01T05:18:42-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>ChatGPT features › Chat + Work &amp; usage: Using your subscription in other harnesses</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138725395637899264"/>
+    <link rel="related" href="https://x.com/steipete/status/2138725395637899264"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138725395637899264</id>
+    <published>2026-12-31T19:54:04Z</published>
+    <updated>2027-01-01T05:18:42-07:00</updated>
+    <author><name>@steipete</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>• Using your subscription in another harness? Don&#x27;t break prompt caching: OpenAI lets you use your subscription with any harness or your own code. Be careful not to break prompt caching when you do, or your usage can drain fast. (Source: https://x.com/steipete/status/2138725395637899264)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Use cases &amp; starter prompts: Year-in-review prompt for ChatGPT</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138693484080988406"/>
+    <link rel="related" href="https://x.com/kagigz/status/2138693484080988406"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138693484080988406</id>
+    <published>2026-12-31T17:47:16Z</published>
+    <updated>2027-01-01T05:18:42-07:00</updated>
+    <author><name>@kagigz</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>• Ask ChatGPT for a retrospective of your year: If you use ChatGPT regularly, ask it: &quot;Based on everything you know about me and all our conversations this year, give me a retrospective of my 2026&quot;. It draws on what it knows about you and your past chats, which is a quick way to recall things you&#x27;ve already forgotten. (Source: https://x.com/kagigz/status/2138693484080988406)</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT features › Skydive: Does Skydive need special hardware?</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138674761072873715"/>
+    <link rel="related" href="https://x.com/TheRealAdamG/status/2138674761072873715"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138674761072873715</id>
+    <published>2026-12-31T16:32:52Z</published>
+    <updated>2027-01-01T05:18:42-07:00</updated>
+    <author><name>@TheRealAdamG</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>• Skydive doesn&#x27;t need a powerful machine: Hardware doesn&#x27;t matter for Skydive: as long as the ChatGPT app runs on your machine, you&#x27;re good to go. The heavy lifting happens on OpenAI&#x27;s backend. (Source: https://x.com/TheRealAdamG/status/2138674761072873715)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Skydive: Skydive + Bambu Studio 3D printing by voice</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138085313545457866"/>
@@ -685,48 +718,5 @@
     <author><name>@reach_vb</name></author>
     <category term="edition-2026-12-18"/>
     <summary>• Tell Codex how to name and organize your sidebar threads: Add a rule in your custom instructions telling Codex how to format thread names and how often to rename them as work evolves. You can also ask Codex or your dot to group threads into named sections so your sidebar stays clean. (Source: https://x.com/reach_vb/status/2133609396383166851)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Skydive: Painting with Skydive as a live coach</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133475644382355720"/>
-    <link rel="related" href="https://x.com/dkundel/status/2133475644382355720"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133475644382355720</id>
-    <published>2026-12-17T08:13:26Z</published>
-    <updated>2026-12-17T05:12:54-07:00</updated>
-    <author><name>@dkundel</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>@covacut points a webcam at a blank canvas and has Skydive guide her through copying a reference photo: color mixing, order of steps, and overlays drawn on the live view. Shared by @dkundel as an educational use case.
-• 0:13 Use Skydive as a live coach for hands-on work: Point your webcam at physical work and ask Skydive for step-by-step guidance as you go. In the demo a beginner painter asks which colors to start with, what to do next and whether to sketch with a pencil or brush, and Skydive answers each question on screen from what the camera sees.
-• 2:45 Ask Skydive to draw on the live camera view: Ask Skydive to mark up what it sees: &quot;Draw where I should put the light and the dark clusters&quot; makes it draw colored lines over the painting on the live feed, with a legend. It can also annotate the palette to show which colors to mix. (Source: https://x.com/dkundel/status/2133475644382355720)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Prompting &amp; reasoning effort: Two 6.3 Astra robot arms draw a Christmas tree</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133443158021460130"/>
-    <link rel="related" href="https://x.com/gabrielchua/status/2133443158021460130"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133443158021460130</id>
-    <published>2026-12-17T06:04:20Z</published>
-    <updated>2026-12-17T05:12:54-07:00</updated>
-    <author><name>@gabrielchua</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Two GPT-6.3 Astra agents, each with a robot arm and camera and no direct channel, draw a tree together; asking for a better second attempt improves the result.
-• 0:18 Tell Astra it can do better and ask for another try: If 6.3 Astra&#x27;s first attempt is weak, say so and ask it to redo the work. In the robot-arm demo the prompt &quot;I think you can do a better job, draw again&quot; produced a noticeably more detailed drawing. (Source: https://x.com/gabrielchua/status/2133443158021460130)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Dots: Your dot, on your terms: privacy in dots</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133283579195195751"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2133283579195195751"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133283579195195751</id>
-    <published>2026-12-16T19:30:14Z</published>
-    <updated>2026-12-17T05:12:54-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>@ChatGPT&#x27;s walkthrough of the privacy and control features in dots: connected apps managed in Plugins, the dot&#x27;s own cloud computer, Behavior instructions, background limits, Auto-review, pausing tasks, Data Controls and handing sign-ins back to you.
-• 0:17 Choose which apps your dot can use: Your dot can use the apps you&#x27;ve connected to ChatGPT, and you choose which new apps to connect. Manage or disconnect them at any time under Plugins (the video shows Gmail connected with read-only permission).
-• 0:31 Your dot works on its own cloud computer: Your dot has its own computer in the cloud and can only access your personal computer if you connect it. While it works in its browser, a &quot;Dot has control&quot; banner shows a Take over button.
-• 0:41 Set boundaries with Behavior instructions: Write rules into your dot&#x27;s Behavior settings to limit what it does and shares. The video&#x27;s example asks the dot to always flag a meeting&#x27;s invite list to you before scheduling it on your calendar.
-• 0:48 Background work can&#x27;t send email or make changes: Between chats your dot can look for helpful information, but it can&#x27;t send emails or make changes while it works in the background. Sends happen in a conversation with you.
-• 1:18 Pause or redirect a running dot task in chat: Open a task from your dot&#x27;s task list to see its progress checklist, then just tell it what to change: in the video, &quot;Let&#x27;s pause the search until I&#x27;ve seen this place&quot; pauses an apartment search. On desktop, Activity View shows what the dot has done, is doing and has coming up.
-• 1:29 Opt out of model training in Data Controls: To keep your conversations and work with your dot out of model training, turn off &quot;Improve the model for everyone&quot; in Settings &gt; Data Controls. You can also ask your dot what it remembers or tell it not to use certain information.
-• 1:34 Your dot hands sign-ins back to you: For sensitive steps like signing in to a site, your dot hands control back to you, and it cannot see the password you enter. (Source: https://x.com/ChatGPT/status/2133283579195195751)</summary>
   </entry>
 </feed>

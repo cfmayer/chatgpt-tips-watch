@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2026-12-30T05:11:37-07:00",
+ "last_run": "2027-01-01T05:18:42-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -349,6 +349,14 @@
    "edition": "2026-12-30",
    "window": "2026-12-29/2026-12-30",
    "tips_added": 9,
+   "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2027-01-01T05:18:42-07:00",
+   "edition": "2027-01-01",
+   "window": "2026-12-31T12:08Z/2027-01-01T12:16Z",
+   "tips_added": 3,
    "sources_added": 3,
    "source_summaries_updated": 0
   }
@@ -8082,6 +8090,68 @@
    ],
    "added_at": "2026-12-30T05:11:37-07:00",
    "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138693484080988406-1",
+   "posted_at": "2026-12-31T17:47:16Z",
+   "author": "kagigz",
+   "date": "2026-12-31",
+   "source_url": "https://x.com/kagigz/status/2138693484080988406",
+   "source_type": "post",
+   "topic": "ChatGPT features",
+   "subcategory": "Use cases & starter prompts",
+   "source_id": "x-2138693484080988406",
+   "title": "Ask ChatGPT for a retrospective of your year",
+   "tip": "If you use ChatGPT regularly, ask it: \"Based on everything you know about me and all our conversations this year, give me a retrospective of my 2026\". It draws on what it knows about you and your past chats, which is a quick way to recall things you've already forgotten.",
+   "tags": [
+    "memory",
+    "prompt",
+    "retrospective",
+    "year in review"
+   ],
+   "added_at": "2027-01-01T05:18:42-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138725395637899264-1",
+   "posted_at": "2026-12-31T19:54:04Z",
+   "author": "steipete",
+   "date": "2026-12-31",
+   "source_url": "https://x.com/steipete/status/2138725395637899264",
+   "source_type": "post",
+   "topic": "ChatGPT features",
+   "subcategory": "Chat + Work & usage",
+   "source_id": "x-2138725395637899264",
+   "title": "Using your subscription in another harness? Don't break prompt caching",
+   "tip": "OpenAI lets you use your subscription with any harness or your own code. Be careful not to break prompt caching when you do, or your usage can drain fast.",
+   "tags": [
+    "subscription",
+    "harness",
+    "prompt caching",
+    "usage"
+   ],
+   "added_at": "2027-01-01T05:18:42-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138674761072873715-1",
+   "posted_at": "2026-12-31T16:32:52Z",
+   "author": "TheRealAdamG",
+   "date": "2026-12-31",
+   "source_url": "https://x.com/TheRealAdamG/status/2138674761072873715",
+   "source_type": "post",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "source_id": "x-2138674761072873715",
+   "title": "Skydive doesn't need a powerful machine",
+   "tip": "Hardware doesn't matter for Skydive: as long as the ChatGPT app runs on your machine, you're good to go. The heavy lifting happens on OpenAI's backend.",
+   "tags": [
+    "skydive",
+    "hardware",
+    "requirements"
+   ],
+   "added_at": "2027-01-01T05:18:42-07:00",
+   "edition": "2027-01-01"
   }
  ],
  "sources": [
@@ -10273,6 +10343,42 @@
    "subcategory": "Skydive",
    "added_at": "2026-12-30T05:11:37-07:00",
    "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138693484080988406",
+   "type": "post",
+   "title": "Year-in-review prompt for ChatGPT",
+   "author": "kagigz",
+   "url": "https://x.com/kagigz/status/2138693484080988406",
+   "date": "2026-12-31",
+   "topic": "ChatGPT features",
+   "subcategory": "Use cases & starter prompts",
+   "added_at": "2027-01-01T05:18:42-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138725395637899264",
+   "type": "post",
+   "title": "Using your subscription in other harnesses",
+   "author": "steipete",
+   "url": "https://x.com/steipete/status/2138725395637899264",
+   "date": "2026-12-31",
+   "topic": "ChatGPT features",
+   "subcategory": "Chat + Work & usage",
+   "added_at": "2027-01-01T05:18:42-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138674761072873715",
+   "type": "post",
+   "title": "Does Skydive need special hardware?",
+   "author": "TheRealAdamG",
+   "url": "https://x.com/TheRealAdamG/status/2138674761072873715",
+   "date": "2026-12-31",
+   "topic": "ChatGPT features",
+   "subcategory": "Skydive",
+   "added_at": "2027-01-01T05:18:42-07:00",
+   "edition": "2027-01-01"
   }
  ],
  "schema_version": 2
