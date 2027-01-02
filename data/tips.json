@@ -8,7 +8,7 @@
   "keep_rule": "ChatGPT and OpenAI-tooling",
   "scope_note": "Only ChatGPT and OpenAI tooling is covered here. Tips about Claude or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names ChatGPT, Codex or an OpenAI product."
  },
- "last_run": "2027-01-01T05:18:42-07:00",
+ "last_run": "2027-01-02T05:06:12-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -357,6 +357,14 @@
    "edition": "2027-01-01",
    "window": "2026-12-31T12:08Z/2027-01-01T12:16Z",
    "tips_added": 3,
+   "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2027-01-02T05:06:12-07:00",
+   "edition": "2027-01-02",
+   "window": "2027-01-01T12:16Z/2027-01-02T12:06Z",
+   "tips_added": 4,
    "sources_added": 3,
    "source_summaries_updated": 0
   }
@@ -8152,6 +8160,91 @@
    ],
    "added_at": "2027-01-01T05:18:42-07:00",
    "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2139095799321813021-1",
+   "posted_at": "2027-01-01T20:25:55Z",
+   "author": "dkundel",
+   "date": "2027-01-01",
+   "source_url": "https://x.com/dkundel/status/2139095799321813021",
+   "source_type": "post",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "source_id": "x-2139095799321813021",
+   "title": "Tell a persistent task to pause when your laptop battery is low",
+   "tip": "When running heavy work like rendering in Persistent mode on a laptop, you can tell it to hold off when the battery is low. It puts the work to sleep and continues later.",
+   "tags": [
+    "persistent mode",
+    "battery",
+    "laptop",
+    "sleep",
+    "rendering"
+   ],
+   "added_at": "2027-01-02T05:06:12-07:00",
+   "edition": "2027-01-02"
+  },
+  {
+   "id": "x-2139159015984931191-1",
+   "posted_at": "2027-01-02T00:37:07Z",
+   "author": "dkundel",
+   "date": "2027-01-01",
+   "source_url": "https://x.com/dkundel/status/2139159015984931191",
+   "source_type": "post",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "source_id": "x-2139095799321813021",
+   "title": "A sleeping persistent task checks back on its own",
+   "tip": "While paused for low battery, the persistent task occasionally wakes up to check whether the laptop is charging.",
+   "tags": [
+    "persistent mode",
+    "battery",
+    "sleep"
+   ],
+   "added_at": "2027-01-02T05:06:12-07:00",
+   "edition": "2027-01-02"
+  },
+  {
+   "id": "x-2139158463448256935-1",
+   "posted_at": "2027-01-02T00:34:55Z",
+   "author": "dkundel",
+   "date": "2027-01-01",
+   "source_url": "https://x.com/dkundel/status/2139158463448256935",
+   "source_type": "post",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "source_id": "x-2139158463448256935",
+   "title": "Give plain visual feedback and let Astra research references",
+   "tip": "Telling GPT-6.3 Astra in Persistent mode that the screw top of a rendered glass bottle didn't look right was enough: it went and looked up technical drawings on its own to fix it.",
+   "tags": [
+    "persistent mode",
+    "gpt-6.3 astra",
+    "rendering",
+    "feedback",
+    "references"
+   ],
+   "added_at": "2027-01-02T05:06:12-07:00",
+   "edition": "2027-01-02"
+  },
+  {
+   "id": "x-2139296645007442392-1",
+   "posted_at": "2027-01-02T09:44:01Z",
+   "author": "reach_vb",
+   "date": "2027-01-02",
+   "source_url": "https://x.com/reach_vb/status/2139296645007442392",
+   "source_type": "post",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "source_id": "x-2139296645007442392",
+   "title": "Skip Blender and have Astra write its own renderer",
+   "tip": "For 3D renders with GPT-6.3 Astra, you may get big gains by not going through Blender and instead having the model create a custom renderer of its own.",
+   "tags": [
+    "gpt-6.3 astra",
+    "blender",
+    "custom renderer",
+    "3d"
+   ],
+   "added_at": "2027-01-02T05:06:12-07:00",
+   "edition": "2027-01-02"
   }
  ],
  "sources": [
@@ -10379,6 +10472,42 @@
    "subcategory": "Skydive",
    "added_at": "2027-01-01T05:18:42-07:00",
    "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2139095799321813021",
+   "type": "post",
+   "title": "Persistent mode pauses on low battery",
+   "author": "dkundel",
+   "url": "https://x.com/dkundel/status/2139095799321813021",
+   "date": "2027-01-01",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "added_at": "2027-01-02T05:06:12-07:00",
+   "edition": "2027-01-02"
+  },
+  {
+   "id": "x-2139158463448256935",
+   "type": "post",
+   "title": "Astra looked up technical drawings to fix a render",
+   "author": "dkundel",
+   "url": "https://x.com/dkundel/status/2139158463448256935",
+   "date": "2027-01-01",
+   "topic": "Codex",
+   "subcategory": "Persistent mode",
+   "added_at": "2027-01-02T05:06:12-07:00",
+   "edition": "2027-01-02"
+  },
+  {
+   "id": "x-2139296645007442392",
+   "type": "post",
+   "title": "Custom renderer instead of Blender",
+   "author": "reach_vb",
+   "url": "https://x.com/reach_vb/status/2139296645007442392",
+   "date": "2027-01-02",
+   "topic": "Models",
+   "subcategory": "3D & game workflows",
+   "added_at": "2027-01-02T05:06:12-07:00",
+   "edition": "2027-01-02"
   }
  ],
  "schema_version": 2

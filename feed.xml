@@ -5,8 +5,42 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/chatgpt-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/"/>
   <id>https://cfmayer.github.io/chatgpt-tips-watch/</id>
-  <updated>2027-01-01T05:18:42-07:00</updated>
+  <updated>2027-01-02T05:06:12-07:00</updated>
   <author><name>ChatGPT Tips Watch</name></author>
+  <entry>
+    <title>Models › 3D &amp; game workflows: Custom renderer instead of Blender</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2139296645007442392"/>
+    <link rel="related" href="https://x.com/reach_vb/status/2139296645007442392"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2139296645007442392</id>
+    <published>2027-01-02T09:44:01Z</published>
+    <updated>2027-01-02T05:06:12-07:00</updated>
+    <author><name>@reach_vb</name></author>
+    <category term="edition-2027-01-02"/>
+    <summary>• Skip Blender and have Astra write its own renderer: For 3D renders with GPT-6.3 Astra, you may get big gains by not going through Blender and instead having the model create a custom renderer of its own. (Source: https://x.com/reach_vb/status/2139296645007442392)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: Persistent mode pauses on low battery</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2139095799321813021"/>
+    <link rel="related" href="https://x.com/dkundel/status/2139095799321813021"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2139095799321813021</id>
+    <published>2027-01-01T20:25:55Z</published>
+    <updated>2027-01-02T05:06:12-07:00</updated>
+    <author><name>@dkundel</name></author>
+    <category term="edition-2027-01-02"/>
+    <summary>• Tell a persistent task to pause when your laptop battery is low: When running heavy work like rendering in Persistent mode on a laptop, you can tell it to hold off when the battery is low. It puts the work to sleep and continues later.
+• A sleeping persistent task checks back on its own: While paused for low battery, the persistent task occasionally wakes up to check whether the laptop is charging. (Source: https://x.com/dkundel/status/2139095799321813021)</summary>
+  </entry>
+  <entry>
+    <title>Codex › Persistent mode: Astra looked up technical drawings to fix a render</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2139158463448256935"/>
+    <link rel="related" href="https://x.com/dkundel/status/2139158463448256935"/>
+    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2139158463448256935</id>
+    <published>2027-01-02T00:34:55Z</published>
+    <updated>2027-01-02T05:06:12-07:00</updated>
+    <author><name>@dkundel</name></author>
+    <category term="edition-2027-01-02"/>
+    <summary>• Give plain visual feedback and let Astra research references: Telling GPT-6.3 Astra in Persistent mode that the screw top of a rendered glass bottle didn&#x27;t look right was enough: it went and looked up technical drawings on its own to fix it. (Source: https://x.com/dkundel/status/2139158463448256935)</summary>
+  </entry>
   <entry>
     <title>ChatGPT features › Chat + Work &amp; usage: Using your subscription in other harnesses</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2138725395637899264"/>
@@ -685,38 +719,5 @@
     <category term="edition-2026-12-18"/>
     <summary>Exa AI explains its agentic web search plugin for ChatGPT and Codex and its ATLAS benchmark (where LLMs without search score 8%), showing Astra generating structured research datasets at a fraction of human cost.
 • 0:07 Use the Exa AI plugin for agentic web search in ChatGPT and Codex: Connect the Exa AI plugin in ChatGPT and Codex when agents need grounded, multi-step web research rather than a single lookup. On Exa&#x27;s ATLAS benchmark for agentic web research, LLMs without search scored 8%; pairing OpenAI&#x27;s Astra model with agentic search turns broad research prompts into structured, verified tables. (Source: https://x.com/OpenAIDevs/status/2133690825628688765)</summary>
-  </entry>
-  <entry>
-    <title>Models › Reviews &amp; evaluations: Use GPT-6.3 Astra Persistent for thorough copy editing</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133657300233748901"/>
-    <link rel="related" href="https://x.com/danshipper/status/2133657300233748901"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133657300233748901</id>
-    <published>2026-12-17T20:15:16Z</published>
-    <updated>2026-12-18T05:10:45-07:00</updated>
-    <author><name>@danshipper</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Use GPT-6.3 Astra Persistent for thorough copy editing: In head-to-head testing across 12 drafts (three runs per model), GPT-6.3 Astra Persistent found 36% more useful copy edits than GPT-6.3 Astra High and GPT-6.2 Astra High. (Source: https://x.com/danshipper/status/2133657300233748901)</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT features › Plugins &amp; work solutions: Auto-connect 20+ team plugins with Managed Authorization</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133638459948724472"/>
-    <link rel="related" href="https://x.com/TheRealAdamG/status/2133638459948724472"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133638459948724472</id>
-    <published>2026-12-17T19:00:24Z</published>
-    <updated>2026-12-18T05:10:45-07:00</updated>
-    <author><name>@TheRealAdamG</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Auto-connect 20+ team plugins with Managed Authorization: Workspace owners and admins on ChatGPT Business and Enterprise can turn on Managed Authorization under Workspace settings &gt; Plugins &gt; Set up &gt; Managed Authorization to auto-connect members to 20+ plugins (including Slack, Notion, Figma, Asana, Jira, GitHub, Datadog, Zendesk, HubSpot, and Sentry) with no extra sign-in. Choose OpenAI-issued identity or Okta Cross App Access (Microsoft Entra Agent ID coming soon); members keep their existing app permissions, and Enterprise admins can roll out by team using role-based access control. (Source: https://x.com/TheRealAdamG/status/2133638459948724472)</summary>
-  </entry>
-  <entry>
-    <title>Codex › Feedback &amp; app: Tell Codex how to name and organize your sidebar threads</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133609396383166851"/>
-    <link rel="related" href="https://x.com/reach_vb/status/2133609396383166851"/>
-    <id>https://cfmayer.github.io/chatgpt-tips-watch/#s-x-2133609396383166851</id>
-    <published>2026-12-17T17:04:55Z</published>
-    <updated>2026-12-18T05:10:45-07:00</updated>
-    <author><name>@reach_vb</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Tell Codex how to name and organize your sidebar threads: Add a rule in your custom instructions telling Codex how to format thread names and how often to rename them as work evolves. You can also ask Codex or your dot to group threads into named sections so your sidebar stays clean. (Source: https://x.com/reach_vb/status/2133609396383166851)</summary>
   </entry>
 </feed>
